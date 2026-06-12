@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Skill(claude-api)",
+      "Bash(curl -sL \"https://cdn.www.gob.pe/uploads/document/file/9902385/8081563-anexo-rm-n-152-2026-pcm-enia%282%29.pdf?v=1778018141\" -o \"/c/Users/harvey/Desktop/Workshop ENIA/Mapa de obligaciones/enia.pdf\")",
+      "PowerShell(curl.exe -sL \"https://cdn.www.gob.pe/uploads/document/file/9902385/8081563-anexo-rm-n-152-2026-pcm-enia%282%29.pdf?v=1778018141\" -o \"C:\\\\Users\\\\harvey\\\\Desktop\\\\Workshop ENIA\\\\Mapa de obligaciones\\\\enia.pdf\"; Get-Item \"C:\\\\Users\\\\harvey\\\\Desktop\\\\Workshop ENIA\\\\Mapa de obligaciones\\\\enia.pdf\" | Select-Object Name, Length)",
+      "PowerShell(python --version; python -c \"import pypdf; print\\('pypdf ok'\\)\")",
+      "PowerShell(pip install *)",
+      "PowerShell(npm install *)",
+      "PowerShell(npm run *)",
+      "PowerShell(git *)"
+    ]
+  }
+}

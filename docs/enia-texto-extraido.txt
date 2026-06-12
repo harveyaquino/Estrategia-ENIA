@@ -1,0 +1,3639 @@
+===== PAGE 1 =====
+ 
+ 
+1 
+ 
+ 
+ESTRATEGIA 
+NACIONAL DE 
+INTELIGENCIA 
+ARTIFICIAL  
+2026-2030  
+  
+===== PAGE 2 =====
+ 
+ 
+2 
+ 
+CONTENIDO 
+ 
+ÍNDICE DE FIGURAS ................................ ................................ ................................ .................3 
+ÍNDICE DE TABLAS ................................ ................................ ................................ ...................4 
+ACRÓNIMOS................................ ................................ ................................ ..............................5 
+RESUMEN EJECUTIVO ................................ ................................ ................................ .............7 
+I. ASPECTOS GENERALES ................................ ................................ ................................  10 
+1.1. Base legal y política de Estado ................................ ................................ .................. 10 
+1.2. Antecedentes y contexto ................................ ................................ ........................... 11 
+1.3. Antecedentes Nacionales ................................ ................................ .......................... 15 
+1.4. Justificación y Alineamiento Estratégico ................................ ................................ .... 22 
+1.5. Alcance................................ ................................ ................................ ...................... 27 
+II. DIAGNÓSTICO ................................ ................................ ................................ .................. 28 
+2.1. Situación del problema público ................................ ................................ .................. 28 
+2.2. Análisis de la situación actual de la inteligencia artificial ................................ ............ 30 
+2.3. Diagnóstico del Centro de Cooperación en Gobierno Digital Perú-Corea (DGCC) .... 35 
+III. MARCO ESTRATÉGICO ................................ ................................ ................................ ... 44 
+3.1. Visión................................ ................................ ................................ ......................... 44 
+3.2. Misión ................................ ................................ ................................ ........................ 45 
+3.3. Principios rectores ................................ ................................ ................................ ..... 45 
+3.4. Objetivo estratégico ................................ ................................ ................................ ... 45 
+IV. NIVELES Y ROLES DE GOBIERNO Y GESTIÓN DE LA INTELIGENCIA ARTIFICIAL.... 46 
+4.1. Roles clave para el gobierno y gestión de inteligencia artificial ................................ .. 46 
+4.2. Instrumentos legislativos, estratégicos y técnicos para el gobierno y gestión de la 
+inteligencia artificial ................................ ................................ ................................ ............... 52 
+V. EJES, LINEAS DE ACCIÓN Y METAS ESTRATÉGICAS ................................ ................. 56 
+5.1. Eje estratégico 1: Desarrollo de talento y capacidades en Inteligencia Artificial ......... 56 
+5.2. Eje estratégico 2: Innovación y emprendimiento basado en inteligencia artificial ....... 59 
+5.3. Eje estratégico 3: Marco ético y regulatorio de la inteligencia artificial ....................... 62 
+5.4. Eje estratégico 4: Participación ciudadana y colaboración en inteligencia artificial .... 66 
+VI. HOJA DE RUTA E IMPLEMENTACIÓN................................ ................................ ............. 68 
+6.1. Asignación de recursos ................................ ................................ ............................. 80 
+VII. SEGUIMIENTO Y EVALUACIÓN ................................ ................................ ....................... 80 
+===== PAGE 3 =====
+ 
+ 
+3 
+ 
+ ÍNDICE DE FIGURAS 
+ 
+Figura 1. Articulación de la ENIA con la PNTD e instrumentos internacionales ......................... 12 
+Figura 2. Enfoque de la ENIA, Centrado en la persona y en la gestión de riesgos .................... 15 
+Figura 3. Evolución del uso de tecnologías digitales en las entidades públicas ........................ 21 
+ 
+  
+===== PAGE 4 =====
+ 
+ 
+4 
+ 
+ÍNDICE DE TABLAS 
+ 
+Tabla 1. Impacto de la IA en el PBI ................................ ................................ ............................ 12 
+Tabla 2. Estrategias Nacionales de IA en América Latina ................................ .......................... 26 
+Tabla 3. Metodología de evaluación del estadio de preparación ................................ ............... 31 
+Tabla 4: Roles para la dirección de política y estratégica nacional de inteligencia artificial ........ 46 
+Tabla 5: Roles para la regulación, supervisión y articulación estratégica ................................ .. 48 
+Tabla 6. Roles para el Gobierno y Gestión Institucional ................................ ............................ 50 
+ 
+  
+===== PAGE 5 =====
+ 
+ 
+5 
+ 
+ACRÓNIMOS 
+ANA: Autoridad Nacional del Agua  
+APEC: Foro de Cooperación Económica Asia-Pacífico 
+CNEB: Currículo Nacional de la Educación Básica 
+CND: Centro Nacional de Datos 
+CNIDIA: Centro Nacional de Innovación Digital e Inteligencia Artificial 
+CONCYTEC: Consejo Nacional de Ciencia, Tecnología e Innovación  
+DGCC: Centro de Cooperación en Gobierno Digital Perú-Corea 
+ENAP: Escuela Nacional de Administración Pública 
+ENIA: Estrategia Nacional de Inteligencia Artificial 2026 – 2030 
+ENGD: Estrategia Nacional de Gobierno de datos 2026 – 2030  
+INACAL: Instituto Nacional de Calidad 
+IA: Inteligencia Artificial 
+JNE: Jurado Nacional de Elecciones 
+LLM: Grandes Modelos de Lenguaje (Large Language Models) 
+MINEDU: Ministerio de Educación 
+MINJUSDH: Ministerio de Justicia y Derechos Humanos 
+MIPYME: Micro, Pequeña y Mediana Empresa 
+PCM: Presidencia del Consejo de Ministros 
+PYME: Pequeña y Mediana Empresa 
+PROCIENCIA: Programa Nacional de Investigación Científica y Estudios Avanzados 
+PROINNÓVATE: Programa Nacional de Desarrollo Tecnológico e Innovación 
+OCDE: Organización para la Cooperación y el Desarrollo Económico 
+OIA: Oficial de Inteligencia Artificial 
+OSITRAN: Organismo Supervisor de la Inversión en Infraestructura de Transporte de Uso               
+Público 
+RNIE: Red Nacional de Investigación y Educación 
+PLN: Procesamiento de Lenguaje Natural 
+PNTD: Política Nacional de Transformación Digital 
+PRODUCE: Ministerio de la Producción 
+SERVIR: Autoridad Nacional del Servicio Civil 
+SGTD: Secretaría de Gobierno y Transformación Digital 
+SINACTI: Sistema Nacional de Ciencia, Tecnología e Innovación 
+SNTD: Sistema Nacional de Transformación Digital 
+===== PAGE 6 =====
+ 
+ 
+6 
+ 
+SUNARP: Superintendencia Nacional de los Registros Públicos 
+UNESCO: Organización de las Naciones Unidas para la Educación, la Ciencia y la Cultura 
+===== PAGE 7 =====
+ 
+ 
+7 
+ 
+RESUMEN EJECUTIVO 
+ 
+La ENIA describe las acciones estratégicas que ha decidido emprender el Perú para alcanzar 
+sus objetivos estratégicos nacionales,  desarrollar sus capacidades nacionales, satisfacer las 
+necesidades de los ciudadanos y transformar la sociedad, asegurando el uso y la aplicación 
+práctica, ética, inclusiva y segura  de la IA en los diversos sectores, modelos de negocios, 
+procesos y servicios de las entidades públicas y actores de la sociedad. 
+ 
+Reconocemos que, en un mundo donde la IA avanza de manera constante y transformadora, la 
+ENIA se erige como un instrumento de gobierno que articula los proyectos sobre IA dispersos en 
+distintos sectores y niveles de gobierno, buscando canalizar esas capacidades y energías hacia 
+el bienestar del ciudadano, desarrollo económico, inclusión social , democratizar el acceso a 
+conocimiento y mejoras significativas en la competitividad y productividad nacional. 
+ 
+Considerando lo anterior, la ENIA , en base a un trabajo participativo con actores del sector 
+público, privado, sociedad civil organizada y la academia , ha planteado como objetivo 
+“Desarrollar y fortalecer el gobierno y gestión de la inteligencia artificial a nivel nacional, 
+promoviendo con ello, su uso inclusivo, seguro y ético que impulse la innovación digital, fortalezca 
+las capacidades humanas y promueva la eficiencia y eficacia en el sector público, privado, 
+académico y la sociedad civil, garantizando e l respeto de los derechos humanos, la 
+transparencia, la privacidad, la seguridad, contribuyendo al desarrollo de las capacidades 
+nacionales, productividad y competitividad del país”, el cual se implementará prioritariamente en 
+cuatro ejes estratégicos con sus correspondientes líneas de acción. 
+ 
+Ahora, más allá de la eficiencia, el valor transformador de la IA radica en que estas herramientas 
+permiten que el funcionario y servidor público dedique más tiempo al análisis crítico y  reflexivo 
+sobre la propuesta de valor para los ciudadanos y la sociedad, y menos a tareas repetitivas.  
+ 
+El primer Eje Estratégico se centra en el desarrollo de capacidades  en inteligencia artificial, se 
+busca preparar a la sociedad para la era digital , en la que la inteligencia humana no es 
+reemplazada, sino potenciada por el uso estratégico y eficiente que se puede hacer de la IA. La 
+ENIA apuesta por una formación que permita a los funcionarios, servidores y personas en general 
+la destreza técnica , juicio crítico y creatividad  para aprovechar las soluciones basadas en IA, 
+asegurando que el talento peruano se a capaz de realizar tareas de alto valor  en sus 
+===== PAGE 8 =====
+ 
+ 
+8 
+ 
+responsabilidades, modelos de negocio y procesos que la tecnología, por sí sola, no puede 
+replicar. La ENIA, resalta el compromiso del Ministerio de Educación y la Escuela Nacional de 
+Administración Pública de la Autoridad Nacional del Servicio Civil para crear una base sólida de 
+capital humano capaz de liderar, aplicar y transformar la IA en beneficio del desarrollo nacional. 
+ 
+Para que este talento emerja y se desarrolle , el segundo Eje Estratégico tiene por propósito 
+impulsar un ecosistema vibrante de innovación y emprendimiento  para el desarrollo de la IA; el 
+enfoque de la ENIA se dirige hacia el aprovechamiento de modelos bajo licencias abiertas  y 
+soluciones especializadas que permitan a l os emprendimientos locales escalar de manera ágil. 
+El ENIA busca que los emprendedores utilicen la IA para resolver problemas específicos de 
+nuestra realidad, convirtiendo la tecnología en un motor de crecimiento económico e incremento 
+de la productividad y competitividad de manera  tangible. Se resalta el compromiso de  
+PRODUCE, a través del PROINNÓVATE, el CONCYTEC y la PCM por fortalecer y orientar 
+mecanismos de financiamiento para el desarrollo de soluciones basadas en IA. 
+ 
+El tercer Eje Estratégico, denominado Marco ético y regulatorio de la IA, provee el paraguas legal; 
+sin el cual c ualquier avance tecnológico se vuelve frágil . Por ello en el marco de la ENIA , 
+considerando las disposiciones establecidas en el Decreto Legislativo N° 1412, Decreto 
+Legislativo que aprueba la Ley de Gobierno Digital (en adelante, Ley de Gobierno Digital), 
+Decreto de Urgencia N° 006 -2020, Decreto de Urgencia que crea el Sistema Nacional de 
+Transformación Digital (en adelante, Ley del Sistema Nacional de Transformación Digital), 
+Decreto de Urgencia N° 007-2020, Decreto de Urgencia que crea el Marco de Confianza Digital 
+y establece medidas para su fortalecimiento (en adelante, Ley del Marco de Confianza Digital) y 
+la Ley Nº 31814, Ley que promueve el uso de la inteligencia artificial en favor del desarrollo 
+económico y social del país (en adelante, Ley de Inteligencia Artificial) , incluyendo sus 
+respectivos reglamentos, la SGTD trabajará de manera coordinada con el INACAL para promover 
+el uso de normas técnicas que permitan establecer reglas claras que garanticen la transparencia 
+y la supervisión humana, protegiendo los derechos fundamentales de las personas. No se busca 
+frenar la innovación con burocracia, sino construir un suelo firme de integridad que permita que 
+la IA se desarrolle de forma ética, segura y responsable, evitando sesgos y protegiendo la 
+privacidad. 
+ 
+Finalmente, la ENIA no la escribe el gobierno en solitario, el éxito de la estrategia depende de la 
+participación ciudadana y la colaboración, un esfuerzo colectivo donde la academia, el sector 
+===== PAGE 9 =====
+ 
+ 
+9 
+ 
+privado y la sociedad civil trabajan en sintonía con los objetivos e intereses nacionales. A través 
+de mecanismos de consulta permanente y un  gobierno efectivo, se asegura que la IA sea una 
+herramienta democrática  que permita sentar las bases para crear un  Gobierno Inteligente, 
+transformar la gestión pública y aumentar la competitividad, asegurando que cada avance 
+tecnológico se traduzca en una mejora real y significativa en la vida de todos los peruanos.  
+===== PAGE 10 =====
+ 
+ 
+10 
+ 
+I. ASPECTOS GENERALES 
+ 
+1.1. Base legal y política de Estado  
+ 
+a. Política 35 del Acuerdo Nacional, sobre Sociedad de la Información y Sociedad del 
+Conocimiento. 
+b. Ley Nº 31814 , Ley que promueve el uso de la inteligencia artificial en favor del 
+desarrollo económico y social del país. 
+c. Ley Nº 29733, Ley de protección de datos personales. 
+d. Decreto Legislativo Nº 1310, Decreto Legislativo que aprueba medidas adicionales de 
+simplificación administrativa. 
+e. Decreto Legislativo Nº 1412 , Decreto Legislativo que aprueba la Ley de Gobierno 
+Digital. 
+f. Decreto de Urgencia Nº 006-2020, Decreto de Urgencia que crea el Sistema Nacional 
+de Transformación Digital. 
+g. Decreto de Urgencia Nº 007 -2020, Decreto de Urgencia que aprueba el Marco de 
+Confianza Digital y dispone medidas para su fortalecimiento. 
+h. Texto Único Ordenado de la Ley Nº 27444 , Ley del Procedimiento Administrativo 
+General, aprobado por Decreto Supremo Nº 004-2019-JUS. 
+i. Texto Único Ordenado de la Ley Nº 27806 , Ley de Transparencia y Acceso a la 
+Información Pública, aprobado por Decreto Supremo Nº 021-2019-JUS. 
+j. Decreto Supremo Nº 029 -2021-PCM, Decreto Supremo que aprueba el Reglamento 
+del Decreto Legislativo Nº 1412, Decreto Legislativo que aprueba la Ley de Gobierno 
+Digital, y establece disposiciones sobre las condiciones, requisitos y uso de las 
+tecnologías y medios electrónicos en el procedimiento administrativo. 
+k. Decreto Supremo Nº 157 -2021-PCM, Decreto Supremo que aprueba el Reglamento 
+del Decreto de Urgencia Nº 006 -2020, Decreto de Urgencia que crea el Sistema 
+Nacional de Transformación Digital. 
+l. Decreto Supremo Nº 085 -2023-PCM, Decreto Supremo que aprueba la Política 
+Nacional de Transformación Digital al 2030. 
+m. Decreto Supremo Nº 126 -2025-PCM, Decreto Supremo que aprueba el Reglamento 
+del Decreto de Urgencia Nº 007 -2020, Decreto de Urgencia que aprueba el marco de 
+confianza digital y dispone medidas para su fortalecimiento. 
+===== PAGE 11 =====
+ 
+ 
+11 
+ 
+n. Decreto Supremo Nº 115-2025-PCM, Decreto Supremo que aprueba el Reglamento 
+de la Ley Nº 31814,  Ley que promueve el uso de la inteligencia artificial en favor del 
+desarrollo económico y social del país. 
+o. Resolución Ministerial Nº 119-2018-PCM, Resolución que dispone la creación de un 
+Comité de Gobierno Digital en cada entidad de la Administración Pública. 
+p. Resolución Ministerial Nº 087 -2019-PCM, Resolución que aprueba  disposiciones 
+sobre la conformación y funciones del Comité de Gobierno Digital. 
+q. Resolución Ministerial Nº 199-2025-PCM, Resolución que aprueba el Texto Integrado 
+del Reglamento de Organización y Funciones de la Presidencia del Consejo de 
+Ministros. 
+ 
+1.2. Antecedentes y contexto 
+ 
+Política Nacional de Transformación Digital al 2030  y regulación en  Inteligencia 
+Artificial 
+ 
+La transformación digital en el Perú se ha consolidado como una política de nacional, orientada 
+al bienestar de la ciudadanía  y desarrollo económico y social . En este marco, la ENIA se 
+constituye como el instrumento político-estratégico que operacionaliza el objetivo prioritario 6 de 
+la PNTD, l a cual esta referida a “ Garantizar el uso ético y adopción de las tecnologías 
+exponenciales y la innovación en la sociedad”. 
+ 
+Asimismo, la ENIA da cumplimiento directo a lo dispuesto en la Ley de Gobierno Digital , en la 
+Ley del Sistema Nacional de Transformación Digital, en la Ley del Marco de Confianza Digital y 
+en la Ley de Inteligencia Artificial; incluyendo sus respectivos reglamentos, los cuales establecen 
+disposiciones para asegurar el despliegue de la IA en los tres niveles de gobierno, asegurando 
+un enfoque de derechos humanos, ético, seguro y basado en una gestión de riesgos. 
+ 
+===== PAGE 12 =====
+ 
+ 
+12 
+ 
+Figura 1. Articulación de la ENIA con la PNTD e instrumentos internacionales 
+ 
+Fuente: Desarrollo propio 
+ 
+Contexto Internacional 
+ 
+En el contexto internacional, Goldman Sachs estimó que la IA generativa podía elevar el Producto 
+Bruto Interno mundial en alrededor de 7% en una década y aumentar el crecimiento anual de la 
+productividad laboral en aproximadamente 1.5 puntos porcentuales en las economías 
+avanzadas, al tiempo que exponía al equivalente de 300 millones de empleos de tiempo completo 
+a automatización1. Asimismo, la OCDE estima que la adopción de  la IA puede elevar la 
+productividad laboral entre 0.2 y 1.3 puntos porcentuales al año en economías avanzadas según 
+el nivel de adopción 2, mientras que estudios recientes para Europa prevén contribuciones 
+modestas de entre 0.3 y 0.4 puntos porcentuales al crecimiento anual de la productividad laboral3. 
+Para Estados Unidos las proyecciones son más optimistas estimando  ganancias en la 
+productividad laboral de hasta 1.5 puntos porcentuales anuales durante la próxima década, 
+impulsadas por una adopción más rápida y mayores capacidades de la IA4. Las proyecciones del 
+Penn Wharton Budget Model estiman que la IA podría incrementar el nivel del PBI mundial en 
+alrededor de 1.5% hacia 2035 y cerca de 3% hacia 2055, concentrando el mayor impulso a la 
+tasa de crecimiento de la productividad en la primera mitad de la década de 20305.  
+ 
+Tabla 1. Impacto de la IA en el PBI 
+Entidad o Reporte Impacto en el %PBI 
+Goldman Sachs 1.5% 
+ 
+1 Goldman Sachs Research. (5 de abril de 2023). Generative AI could raise global GDP by 7% . Goldman Sachs. Recuperado de: 
+https://www.goldmansachs.com/insights/articles/generative-ai-could-raise-global-gdp-by-7-percent 
+2 Chaar, T. et al. (2025), “AI and the global productivity divide: Fuel for the fast or a lift for the laggards?”, OECD Artificial Intelligence Papers , No. 51, 
+OECD Publishing, Paris, https://doi.org/10.1787/c315ea90-en. 
+3 Estimaciones basadas en Misch et al. (2025), "Artificial Intelligence and Productivity in Europe", y Bergeaud, A. (2024), "The Past, Present and Future 
+of European Productivity". Como se cita en: Chaar, T. et al. (2025), “AI and the global productivity divide: Fuel for the fas t or a lift for the laggards?”, 
+OECD Artificial Intelligence Papers, No. 51, OECD Publishing, Paris. https://doi.org/10.1787/c315ea90-en. 
+4 Proyección basada en Briggs, J. y Kodnani, D. (2023), contrastada con estimaciones más conservadoras como las de Acemoglu (20 25), destacando 
+un impacto comparable al de las Tecnologías de la información y comunicaciones  entre 1995 y 2005. Como se cita en: Chaar, T. et al. (2025), “AI and 
+the global productivity divide: Fuel for the fast or a lift for the laggards?”, OECD Artificial Intelligence Papers, No. 51, OECD Publishing, Paris. 
+https://doi.org/10.1787/c315ea90-en. 
+5 Penn Wharton Budget Model. (8 de septiembre de 2025). The P rojected Impact of Generative AI on Future Productivity Growth . Universidad de 
+Pensilvania. Recuperado de: https://budgetmodel.wharton.upenn.edu/issues/2025/9/8/projected -impact-of-generative-ai-on-future-productivity-growth 
+
+===== PAGE 13 =====
+ 
+ 
+13 
+ 
+OCDE 0.2% y 1.3% 
+Briggs, J. y Kodnani, D 1.5% 
+Misch y Bergeaud 0.3% y 0.4% 
+Penn Wharton Budget Model 1.5% hacia 2035 y cerca de 3% al 2055 
+Fuente. Desarrollo propio 
+ 
+Esta tendencia es respaldada por el AI Index Report 2025 de Stanford, el cual destaca que una 
+investigación confirma aumentos de productividad que oscilan entre el 10% y 45%  en tareas 
+técnicas, de atención al cliente y creativas6. Según Goldman Sachs en el 2025 se estima que la 
+adopción plena de la IA generativa podría elevar la productividad laboral en aproximadamente 
+un 15% en Estados Unidos y otras economías desarrolladas, aunque este proceso generará un 
+periodo de transición con un aumento temporal de la tasa de desempleo de 0.5 puntos 
+porcentuales y el desplazamiento de entre el 6% y el 7% de la fuerza laboral estadounidense. A 
+pesar de estos riesgos a corto plazo, se proyecta un efecto neto positivo en el empleo a largo 
+plazo gracias a la creación de nuevas ocupaciones, respaldado por la evidencia histórica de que 
+más del 85% del crecimiento del empleo en los últimos 80 años proviene de roles impulsados 
+por la tecnología; sin embargo, advierte que aunque la adopción general sigue siendo baj a, ya 
+se detectan disrupciones en la demanda laboral de sectores como marketing y diseño, afectando 
+desproporcionadamente a la contratación de trabajadores jóvenes en tecnología7. 
+ 
+Recomendaciones Internacionales sobre Inteligencia Artificial 
+ 
+El diseño y la implementación de la ENIA se fundamentan en la adopción de los estándares 
+internacionales y compromisos multilaterales asumidos por el Estado peruano, garantizando un 
+desarrollo tecnológico competitivo, ético y transparente, articulado con la Agenda Digital Global. 
+ 
+En ese sentido, la recomendación de la OCDE sobre IA enfatiza el principio de rendición de 
+cuentas y la UNESCO subraya la supervisión humana. Estos estándares internacionales 
+evidencian que la gobernanza de la IA no puede ser abstracta; requiere de capacidades 
+institucionales instaladas y responsables técni cos identificables dentro de las organizaciones, 
+capaces de auditar los modelos, gestionar sus riesgos y evaluar las decisiones automatizadas 
+frente a la ciudadanía. 
+ 
+6 Institute for Human -Centered Artificial Intelligence (HAI). (2025). Artificial Intelligence Index Report 2025. Capítulo 4: Economía . Universidad de 
+Stanford. Recuperado de: https://hai.stanford.edu/assets/files/hai_ai-index-report-2025_chapter4_final.pdf 
+7 Goldman Sachs Research. (13 de agosto de 2025). How Will AI Affect the Global Workforce?  Goldman Sachs. Recuperado de: 
+https://www.goldmansachs.com/insights/articles/how-will-ai-affect-the-global-workforce 
+===== PAGE 14 =====
+ 
+ 
+14 
+ 
+ 
+Así, la ENIA se alinea con los más altos estándares globales, adoptando los principios de la 
+Recomendación del Consejo sobre Inteligencia Artificial de la OCDE8, que promueve un enfoque 
+de la IA centrada en las personas.  
+ 
+Asimismo, incorpora medidas alineadas a las recomendaciones y los compromisos de la OCDE 
+y la UNESCO, asegurando coherencia con las buenas prácticas para economías en desarrollo. 
+ 
+De hecho, la ENIA instrumentaliza la recomendación sobre la Ética de la Inteligencia Artificial de 
+la UNESCO9, incorporando sus principios de transparencia, equidad y gobernanza responsable. 
+Este estándar internacional sirve como base operativa para cumplir con los mandatos de la Ley 
+de Gob ierno Digital, Ley del Sistema Nacional de Transformación Digital, Ley del Marco de 
+Confianza Digital y Ley de Inteligencia Artificial, asegurando que el despliegue de la inteligencia 
+artificial en el Perú respete los derechos humanos y prevenga la discriminación algorítmica en 
+los servicios públicos basados en IA. 
+ 
+De otro lado, la Evaluación del Estadio de Preparación de la I nteligencia Artificial en el Perú 
+(RAM, UNESCO 2025), proporcionó un diagnóstico estructurado de las capacidades actuales del 
+país en materia de IA, las cuáles han servido de insumo para la definición de brechas prioritarias 
+en IA y la determinación de acciones estratégicas que deben ser atendidas  por el Estado  en 
+forma integral y prioritaria. 
+ 
+Asimismo, la ENIA ha tomado como referente estratégico los compromisos asumidos por el Perú 
+en espacios de cooperación internacional, en particular la Declaración Ministerial sobre 
+Inteligencia Artificial y Digitalización del APEC 2025 10, la cual promueve el desarrollo de la IA 
+centrado en las personas, inclusivo y orientado al crecimiento económico sostenible. Esta 
+alineación refuerza la coherencia de la ENIA con los estándares globales, manteniendo su 
+pertinencia y aplicabilidad al contexto peruano y fortaleciendo su proyección internacional. 
+ 
+ 
+8 Las recomendaciones del Consejo sobre Inteligencia Artificial de la Organización para la Cooperación y el Desarrollo Económic os (OCDE, 2019), que 
+establece principios y orientaciones de política pública para promover una inteligencia artificial confiable, centrada en las personas y basada en la 
+gestión de riesgos, la transparencia, la seguridad y la supervisión humana. La Recomendación del Consejo sobre Inteligencia Artificial de la OCDE 
+pueden ser revisado en el siguiente enlace: https://legalinstruments.oecd.org/api/download/?uri=/public/db5053b5 -93e0-4cf5-a7cf-edce5ee6e893.pdf  
+9 La Recomendación sobre la Ética de la Inteligencia Artificial de la UNESCO puede ser revisada en el siguiente enlace:  
+https://www.unesco.org/es/articles/recomendacion-sobre-la-etica-de-la-inteligencia-artificial  
+10 Declaración Ministerial sobre Inteligencia Artificial y Digital de APEC 2025  puede ser revisada en el siguiente enlace:  https://www.apec.org/meeting-
+papers/sectoral-ministerial-meetings/telecommunicationsandinformation/2025-apec-digital-and-ai-ministerial-statement  
+===== PAGE 15 =====
+ 
+ 
+15 
+ 
+Adicionalmente, la ENIA considera en su formulación la Guía para el Desarrollo de una Estrategia 
+de Inteligencia Artificial (Naciones Unidas, 2020), instrumento diseñado específicamente para 
+garantizar la viabilidad de la IA en países en vías de desarrollo.  
+ 
+Este enfoque ha permitido estructurar la ENIA sobre un diagnóstico real de  las capacidades 
+nacionales, priorizando sectores productivos estratégicos y asegurando un proceso multisectorial 
+que integra la ética y la sostenibilidad como pilares de desarrollo, transitando de un enfoque 
+meramente tecnológico hacia uno estratégico y político. 
+ 
+Figura 2. Enfoque de la ENIA, Centrado en la persona y en la gestión de riesgos 
+ 
+Fuente: Desarrollo propio 
+ 
+Finalmente, la ENIA también ha considerado el Marco para el  Desarrollo de una Estrategia 
+Nacional de Inteligencia Artificial del Foro Económico Mundial, el cual propone un enfoque 
+estructurado en torno a siete componentes clave: (01) diagnóstico del contexto local, (02) 
+formulación de una visión nacional, (03) establecimiento de principios rectores, (04) definición de 
+prioridades estratégicas, (05) implementación mediante hojas de ruta, (06) gobernanza 
+institucional y (07) mecanismos de monitoreo y ajuste. Este marco sirvió como referencia para la 
+arquitectura general de la ENIA, asegurando una estrategia alineada con estándares globales y 
+adaptada a la realidad peruana. 
+ 
+1.3. Antecedentes Nacionales 
+ 
+Documento de trabajo: Estrategia Nacional de Inteligencia Artificial 2021-2025 
+ 
+El gobierno peruano inició en el 2020 el desarrollo de una propuesta de Estrategia Nacional de 
+Inteligencia Artificial para el período 2021 -2025, buscando promover la investigación, el 
+
+===== PAGE 16 =====
+ 
+ 
+16 
+ 
+desarrollo y la adopción de la IA en varios sectores. Este proyecto pasó por varias fases de diseño 
+y consultas, pero no llegó a ser aprobada formalmente ni a entrar en aplicación. Es importante 
+destacar que en dicho momento no se había aprobado la Ley de Inteligencia Artificial , ni su 
+reglamento.  
+ 
+La experiencia del periodo 2021-2025 evidenció que la formulación de documentos estratégicos 
+de alcance nacional resulta insuficiente si no se acompaña su implementación con una estructura 
+operativa dentro de las entidades. La ausencia de roles funcionales específicos dedicados a 
+gestionar los riesgos en el ciclo de vida de los sistemas basados en IA impidió que las iniciativas 
+piloto escalaran, manteniendo la adopción de estas tecnologías como esfuerzos aislados, 
+heterogéneos y carentes de sostenibilidad t écnica en el tiempo, en lugar de convertirse en una 
+capacidad institucional permanente. 
+ 
+Para preparar el borrador del precitado proyecto de estrategia, el gobierno peruano realizó una 
+encuesta sobre el estado de la IA del sector público peruano. Esta encuesta recopiló respuestas 
+de 454 entidades públicas y reveló que la IA y la ciencia de datos ya se estaban utilizando en 
+entidades públicas en diversas aplicaciones, incluida la predicción de actos delictivos y el 
+reconocimiento facial para recibir asistencia e identificar tipos de cultivos utilizando imágenes 
+satelitales en la agricultura.  
+ 
+Finalmente, el proyecto de Estrategia Nacional de Inteligencia Artificial  propuso establecer un 
+plan de acción con asesorías, asistencia técnica y apoyo a entidades públicas de todos los 
+niveles de gobierno; más aún, se propuso que la Estrategia debía ser actualizada cada dos años 
+para adaptarse a los avances tecnológicos y a las circunstancias nacionales.   
+ 
+Recomendaciones del taller de Inteligencia Artificial  
+ 
+En base a la asistencia técnica en transformación digital para el Perú, financiado por la Unión 
+Europea, se realizó un taller el día 12 de diciembre del 2024, con el objetivo de validar el  contexto 
+de la IA en el Perú, identificar oportunidades y acciones requeridas para avanzar en IA con miras 
+a coadyuvar al proceso de adhesión del Perú a la OCDE y apoyar en la implementación del 
+objetivo prioritario 6 de la PNTD con miras a garantizar el aprovechamiento y el uso ético de las 
+tecnologías exponenciales en la sociedad con énfasis en impulsar la innovación digital y el 
+aprovechamiento de las tecnologías emergentes como la IA. Los participantes invitados 
+===== PAGE 17 =====
+ 
+ 
+17 
+ 
+incluyeron funcionarios públicos d e las entidades públicas, organizaciones del sector privado , 
+academia y sociedad civil, todo ellos integrantes del SNTD. 
+ 
+Los resultados del referido taller permitieron entender la naturaleza multidimensional de la IA. A 
+continuación, los principales hallazgos: 
+1. Mejorar el Gobierno  de la IA a nivel nacional, en línea con dicha materia se ha 
+recomendado que la ENIA considere: 
+ 
+a. Crear un grupo de trabajo multisectorial para la implementación de la IA en diversos 
+sectores. Dicha comisión puede tener sus fundamentos legales e institucionales en el 
+Comité de Alto Nivel por un Perú Digital, Innovador y Competitivo , creado mediante 
+Decreto Supremo N° 118-2018-PCM. 
+b. Mejorar los roles y mecanismos que tiene la entidad pública para integrar la IA en su 
+modelo de negocio, procesos y servicios.  Un aspecto crucial es considerar la 
+definición de un rol específico para la integración de IA en los procesos y servicios. 
+c. Incorporar de forma clara los principios y recomendaciones de la OCDE, como 
+transparencia y rendición de cuentas. 
+d. Establecer procedimientos y mecanismos para evaluar los avances y logros de la 
+ENIA; así como medidas para su actualización periódica. 
+e. Establecer un solo punto de contacto, “Catálogo”, para acceder a conjuntos de datos 
+y hacer accesibles datos, modelos y soluciones basadas en IA. 
+ 
+2. Para el desarrollo, implementación y uso de soluciones basadas en IA se debe fortalecer 
+las c apacidades de las personas ; por lo tanto, las recomendaciones reflejaron la 
+necesidad de: 
+a. Fortalecer el capital humano del sector público mediante Programas para el 
+fortalecimiento de capacidades. 
+b. Promover programas de mejora de competencias laborales de los jóvenes y 
+ciudadanos adaptados a la economía y transformación digital. 
+ 
+3. Otro tópico de especial interés fue la gestión de riesgos en las soluciones basadas en IA, 
+las recomendaciones de política pública giraron en torno a las siguientes reflexiones: 
+===== PAGE 18 =====
+ 
+ 
+18 
+ 
+a. El Estado debe d efinir marcos de referencia o mecanismos institucionales para la 
+adecuada gestión de los riesgos asociados al desarrollo, implementación y uso de 
+sistemas basados en IA. 
+b. El Estado debe desarrollar capacidades en la sociedad para convivir con agentes 
+computacionales. 
+c. El Estado debe supervisar y asegurarse que las entidades públicas e stablezcan 
+mecanismos de evaluación para los proyectos de IA, con la finalidad de que estos  
+puedan verificar el alineamiento de las funcionalidades de la solución basada en IA 
+con los principios éticos, estándares, objetivos estratégicos y regulación vigente en el 
+sector o ámbito de análisis. 
+d. La ENIA debe incorporar la ciberseguridad como parte integral de su desarrollo.  
+e. El Estado debe supervisar y asegurarse que las entidades  públicas se encuentren 
+habilitadas para evaluar el uso riesgoso de algoritmos y establecer responsabilidades 
+claras. 
+ 
+4. Una demanda de los participantes fue imperiosa necesidad de que la IA debe ser un motor 
+para promover la inclusión social, específicamente para personas con diversidad étnica, 
+lingüística y con discapacidad. 
+ 
+5. Las recomendaciones  y comentarios también giraron alrededor de los mecanismos 
+disponibles para promover la Innovación e investigación para el desarrollo de soluciones 
+basadas en IA. En esa línea, se espera que la ENIA pueda: 
+ 
+a. A través de PROCIENCIA y PROINNÓVATE, fomentar la investigación y desarrollo en 
+IA más allá de concursos puntuales o de bajo alcance e impacto. 
+b. Tanto PROCIENCIA, PROINN ÓVATE como la PCM,  a través de  la SGTD, deben 
+promover convenios para financiar eventos de investigación, desarrollo e innovación 
+tecnológica relacionada con IA. 
+c. Crear una categoría específica sobre IA en el Portal de Software Público Peruano o 
+crear un Catálogo de Conjunto de datos y modelos para IA. 
+d. Impulsar la innovación abierta y la transferencia tecnológica de soluciones basadas 
+en IA hacia sectores productivos y/o estratégicos para el país. 
+e. Fomentar el emprendimiento en tecnologías digitales, considerando las 
+características y brechas en el ecosistema empresarial. 
+===== PAGE 19 =====
+ 
+ 
+19 
+ 
+f. Evaluar experiencias internacionales en incentivos para el sector TI. 
+ 
+Si bien los aportes estuvieron dirigidos principalmente al reglamento de la Ley de Inteligencia 
+Artificial, varios de ellos fueron identificados como relevantes para los objetivos y líneas de acción 
+de la ENIA, y han sido incorporados en su estructura estratégica. Estas contribuciones han 
+enriquecido distintos componentes de la estrategia, permitiendo reforzar  el enfoque 
+multisectorial, ético y centrado en las personas. 
+Entre los aportes más significativos se incluyen: propuestas para fortalecer la formación y 
+certificación de talento técnico en IA; recomendaciones para establecer mecanismos de consulta 
+permanente con la ciudadanía, a fin de garantizar una gobernanza inclusiva y participativa; la 
+necesidad de brindar apoyo técnico y financiero a MYPE s para facilitar su incorporación a la 
+transformación digital IA; y la importancia de promover estándares internacionales y buenas 
+prácticas para el diseño, desarrollo e implementación responsable de sistemas basados en IA. 
+Estos insumos han sido incorporados en los ejes estratégicos y líneas de acción de la ENIA, 
+contribuyendo a su legitimidad social y a su alineamiento con las necesidades y expectativas 
+expresadas por diversos sectores de la ciudadanía. 
+ 
+- Recomendaciones de la OCDE sobre gobernanza de datos11  
+ 
+Las recomendaciones de la OCDE en materia de gobernanza de datos buscan maximizar los 
+beneficios de la gestión y el intercambio de datos, al tiempo que se protegen los derechos 
+individuales y organizacionales, así como otros intereses legítimos. Estas dire ctrices cubren 
+datos de los sectores público y privado, incluidos los datos de investigación, de salud y los 
+relacionados con estrategias de gobierno digital. 
+ 
+- Recomendación relativa a las Directrices que rigen la Protección de la Privacidad y los 
+Flujos Transfronterizos de Datos Personales [OECD/LEGAL/0188] 
+ 
+Esta recomendación, adoptada en 1980 y revisada en 2013, representa el primer conjunto de 
+principios de privacidad acordados internacionalmente, consolidándose como el estándar mínimo 
+global para la privacidad y protección de datos. Su doble propósito es p roteger las libertades 
+individuales y, a su vez, abordar los riesgos económicos derivados de las restricciones al flujo 
+ 
+11 Mas información sobre el análisis de recomendaciones de la OCDE sobre gobernanza de datos, disponible en 
+https://docs.google.com/document/d/1SDWyD7K5wulSE9Nglu-APLURxzFEZ8jxSsES8q3TI00/edit?usp=sharing  
+===== PAGE 20 =====
+ 
+ 
+20 
+ 
+transfronterizo de datos personales, fomentando así el desarrollo de relaciones económicas y 
+sociales entre los países miembros de la OCDE. Además, estas directrices son tecnológicamente 
+neutras y han demostrado su adaptabilidad a los constantes cambios tecnológicos y sociales. 
+ 
+- Recomendación del consejo sobre el acceso a los datos de investigación de financiación 
+pública [OECD/LEGAL/0347] 
+ 
+Adoptada inicialmente en 2006 y revisada en 2021, esta recomendación tiene como objetivo 
+ayudar a los gobiernos, organizaciones de investigación e investigadores a mejorar el 
+intercambio internacional de objetos digitales relevantes para la investigación. La revisión de 
+2021 amplió su alcance para cubrir no solo los datos de investigación financiados con fondos 
+públicos, sino también metadatos, algoritmos personalizados, flujos de trabajo, modelos y 
+software (incluido el código). 
+ 
+- Recomendación del consejo para un mayor acceso y un uso más eficaz de la información 
+del sector público [OECD/LEGAL/0362] 
+ 
+Adoptada en 2008, esta recomendación busca aumentar el retorno de las inversiones públicas 
+en Información (ISP) y maximizar los beneficios económicos y sociales derivados de un mejor 
+acceso, uso y reutilización de dicha información. Su objetivo es promover una distribución más 
+eficiente de la información y el contenido, así como el desarrollo de nuevos productos y servicios 
+de información, particularmente a través de la competencia en el mercado. 
+ 
+- Recomendación del consejo sobre estrategias de gobierno digital [OECD/LEGAL/0406] 
+ 
+Adoptada en 2014, su objetivo es guiar a los adherentes a adoptar enfoques más estratégicos 
+en el gobierno digital, utilizando tecnologías digitales y datos para lograr gobiernos más abiertos, 
+participativos e innovadores. Propone un cambio del "e -gobierno" al "gobierno digital", que 
+implica una transformación más profunda que simplemente transferir procesos analógicos a 
+plataformas en línea. El "gobierno digital" se define como el uso de tecnologías digitales como 
+parte integral de las estrategias o reformas que buscan la transformación del Estado para crear 
+valor público. 
+===== PAGE 21 =====
+ 
+ 
+21 
+ 
+Figura 3. Evolución del uso de tecnologías digitales en las entidades públicas 
+ 
+Fuente: Desarrollo propio 
+ 
+- Recomendación del consejo sobre la gobernanza de datos de salud [OECD/LEGAL/0433] 
+ 
+Adoptada en 2016, esta recomendación tiene como fin guiar a los adherentes en la creación de 
+marcos para la disponibilidad y el uso de datos personales de salud. Reconoce el enorme 
+potencial de los datos de salud para mejorar los servicios sanitarios, la v igilancia, prevención y 
+control de enfermedades, apoyar la innovación científica y gestionar eficientemente los recursos, 
+pero también contempla los desafíos de que los datos se encuentran en estanco o silos, además 
+del balance necesario en la inherente ne cesidad de preservar la seguridad y proteger la 
+privacidad de datos sensibles de salud. 
+ 
+- Recomendación del consejo sobre la mejora del acceso y el intercambio de datos 
+[OECD/LEGAL/0463] 
+ 
+Adoptada en 2021, esta recomendación actúa como un pilar fundamental en el conjunto de 
+instrumentos jurídicos de la OCDE sobre gobernanza de datos, es el primer conjunto de principios 
+acordados internacionalmente sobre cómo maximizar los beneficios intersectoriales de todos los 
+tipos de datos con confianza, incluyendo datos del sector público y privado, y los modelos de IA. 
+Su objetivo es establecer principios generales y orientación política sobre cómo los gobiernos 
+pueden maximizar los beneficios del uso de datos, al mejorar los acuerdos de acceso y el 
+intercambio de datos, al tiempo que protegen los derechos de individuos y organizaciones. 
+ 
+
+===== PAGE 22 =====
+ 
+ 
+22 
+ 
+Lineamientos interamericanos de gobernanza de datos e inteligencia artificial12 
+ 
+Es un documento de trabajo que se enfoca en establecer un marco de referencia sólido para la 
+gobernanza de datos y la IA en los países de la región. Su visión estratégica subraya que una 
+gobernanza adecuada de la IA es fundamental para hacer realidad la transformación digital del 
+Estado, fomentar el aprovechamiento de las tecnologías digitales y de datos como motor para el 
+desarrollo sostenible, asegurando al mismo tiempo la protección y garantía de los derechos 
+humanos de todas las personas. El marco también es crucial para maximizar las ventajas de la 
+IA mientras se abordan sus riesgos. El objetivo es promover la armonización de políticas, 
+prácticas y estándares en la región, asegurando que las tecnologías emergentes se implementen 
+de conformidad con los p rincipios interamericanos de transparencia, acceso a la información, 
+seguridad de la información, protección de datos y privacidad. Además, busca fomentar la 
+colaboración entre los sectores público, privado, académico y la sociedad civil para construir un 
+ecosistema digital inclusivo y equitativo. 
+ 
+1.4. Justificación y Alineamiento Estratégico  
+ 
+Justificación Normativa 
+ 
+La ENIA se desarrolla en cumplimiento del marco normativo vigente para dirigir, evaluar y 
+supervisar el uso y la promoción del desarrollo de la IA y las tecnologías emergentes en el país. 
+Su aprobación constituye el instrumento necesario para materializar la rectoría del SNTD y 
+garantizar que la adopción de estas tecnologías se realice en un entorno seguro, ético y 
+respetuoso de los derechos fundamentales.  
+ 
+En ese contexto, la formulación de la ENIA se sustenta en la rectoría transversal que ejerce la 
+PCM, establecida en la Ley de Gobierno Digital, la cual designa a la SGTD como el ente rector 
+en la materia.  Esta competencia se consolida mediante la Ley del Sistema Nacional de 
+Transformación Digital, la cual señala a la SGTD como el ente rector del referido Sistema y la  
+autoridad técnico -normativa a nivel nacional responsable de promover, dirigir, coordinar, 
+supervisar y evaluar la transformación digital13.  
+ 
+12Mas información sobre el análisis de los Lineamientos Interamericanos de Gobernanza de Datos e Inteligencia Artificial, dispo nible en 
+https://www.oas.org/ext/es/democracia/marco-interamericano-de-gobernanza-de-datos-e-inteligencia-artificial-migdia 
+13 El artículo 7 del Decreto de Urgencia N° 006 -2020, Decreto de Urgencia que crea el Sistema Nacional de Transformación Digital , señala que “ La 
+Presidencia del Consejo de Ministros, a través de la Secretaría de Gobierno Digital, es el ente rector de l Sistema Nacional Transformación Digital, 
+constituyéndose en la autoridad técnico-normativa a nivel nacional sobre la materia.”. El Decreto de Urgencia puede ser revisado en el siguiente enlace: 
+https://cdn.www.gob.pe/uploads/document/file/1671822/Decreto%20Urgencia%20N%C2%B0006 -2020.pdf.pdf?v=1613166781  
+===== PAGE 23 =====
+ 
+ 
+23 
+ 
+Sobre esta base, la Ley de Inteligencia Artificial, establece a la SGTD como la autoridad técnico-
+normativa a nivel nacional responsable de dirigir, evaluar y supervisar el uso y la promoción del 
+desarrollo de la IA y las tecnologías emergentes 
+ 
+Para materializar dicha competencia, el Reglamento de la Ley de Inteligencia Artificial 14, se 
+dispone que la SGTD elabora la propuesta de la ENIA para su aprobación por la PCM, 
+estableciendo así el marco articulador que viabiliza la progresiva aplicación de la Ley. 
+ 
+Asimismo, la ENIA operacionaliza los objetivos de desarrollo nacional establecidos en la Política 
+Nacional de Transformación Digital al 2030 ; en específico permite cumplir con el Objetivo 
+Prioritario 6, enfocado en garantizar el uso ético y la adopción responsable de las tecnologías 
+exponenciales y la innovación en la sociedad. Además, hace efectivo su Lineamiento de Acción 
+6.2, el cual compromete al Estado a articul ar la implementación de las estrategias nacionales 
+para la transformación digital. 
+ 
+Para asegurar que este despliegue de la tecnología se realice en un entorno seguro, la estrategia 
+se sujeta a la Ley del Marco de Confianza Digital, la cual establece que las entidades públicas y 
+privadas deben promover y asegurar el uso ético de las tecnologías digitales y el 
+aprovechamiento intensivo de datos, como la IA, a través de un enfoque sistémico e integral que 
+asegure el fortalecimiento de la confianza en los servicios digitales por parte de los ciudadanos. 
+ 
+Justificación estratégica y alineamiento Internacional  
+ 
+La justificación estratégica de la ENIA se fundamenta en la visión de consolidar  el bienestar de 
+las personas, promover la competitividad global del Perú y asegurar su integración efectiva en 
+los principales foros de desarrollo económico. Para materializar esta visión, la adopción de la 
+estrategia garantiza el alineamiento del Estado peruano con los más altos estándares glo bales, 
+adoptando específicamente los principios de la Recomendación del Consejo sobre Inteligencia 
+Artificial de la OCDE, la Recomendación sobre la Ética de la Inteligencia Artificial de la UNESCO 
+y los compromisos de la Declaración Ministerial sobre Inteligencia Artificial y Digital del Foro de 
+Cooperación Económica Asia-Pacífico 2025.  
+ 
+ 
+14 El Decreto Supremo N' 115 -2025-PCM que aprueba el Reglamento de la Ley de Inteligencia Artificial puede ser revisado en el siguiente enlace: 
+https://www.gob.pe/institucion/pcm/normas-legales/7133522-115-2025-pcm  
+===== PAGE 24 =====
+ 
+ 
+24 
+ 
+La necesidad de implementar este marco articulador se sustenta al contrastar la realidad nacional 
+con los principales índices de verificación internacional, si bien el país destaca en el Índice de 
+Madurez GovTech 15 debido a su sólido entorno habilitador digital, debe consolidar este progreso. 
+Ahora bien, p ara maximizar el valor público y evitar la fragmentación de sus avances, el país 
+necesita desarrollar una infraestructura compartida, escalar el gobierno y gestión  de datos 
+explorando tecnologías como la IA16; en esa línea, el Government Al Readiness Index17 advierte 
+que, a pesar de los avances institucionales, existe una brecha crítica en infraestructura 
+tecnológica, dicho diagnóstico refleja la realidad del país, aunque el Perú destaca regionalmente 
+por contar con un marco normativo  solido sobre gobierno digital e IA, aun presenta rezagos 
+importantes en su infraestructura de IA y difusión tecnológica. Para capitalizar la  gobernanza 
+eficiente de la IA y escalar las soluciones digitales desarrolladas, el país necesita cerrar dicha 
+brecha. En consecuencia, la ausencia de la ENIA limitaría la superación de estas brechas y 
+restringiría las acciones estratégicas requeridas para coadyuvar al proceso de adhesión del Perú 
+a la OCDE. 
+ 
+Justificación socioeconómica 
+ 
+La implementación de la ENIA se justifica en la necesidad de transformar la gestión pública y la 
+economía del país mediante el uso estratégico y eficiente de las tecnologías digitales y datos. En 
+el sector público , la adopción de esta estrategia es el motor que permitirá transitar de una 
+administración pública que opera mayoritariamente de forma reactiva hacia la efectiva 
+generación de valor público mediante servicios predictivos y empáticos, anticipándose a las 
+necesidades de los ciudadanos  en sectores crí ticos como la salud , educación  y seguridad 
+ciudadana.  
+ 
+Así, la IA aplicada bajo un marco ético y estratégico facilitará el cierre de brechas sociales, 
+permitiendo identificar y atender con mayor precisión a las poblaciones vulnerables, optimizando 
+la asignación de recursos de los programas sociales y garantizando la inclusión de l os 
+ciudadanos en el entorno digital. 
+ 
+ 
+15 Grupo Banco Mundial. (2025). GovTech Maturity Index (GTMI). Banco Mundial. Recuperado de: https://www.worldbank.org/en/programs/govtech/gtmi-
+Intro 
+16 Banco Mundial (2023). GovTech Maturity Index 2022 Update - Regional Brief: Latin America and the Caribbean . Recuperado de: 
+https://openknowledge.worldbank.org/entities/publication/aadb2217 -52d2-4ae3-bf09-d5366dda3e79 
+17 Oxford Insights. (2025). Government AI Readiness Index 2025 . Recuperado de: https://oxfordinsights.com/ai-readiness/government-ai-readiness-
+index-2025/ 
+===== PAGE 25 =====
+ 
+ 
+25 
+ 
+La transformación digital en el país avanza de la mano con el propósito de dinamizar la 
+competitividad y el crecimiento del sector privado. A nivel regional, el Índice Global de Innovación 
+(GII) 2025 advierte sobre el desafío de superar la “brecha entre insumos y resultados ” (input-
+output gap): economías que invierten en educación y políticas públicas, pero fallan en traducir 
+esto en innovación debido a la debilidad de sus vínculos 18. El Perú es un claro reflejo de esta 
+asimetría estructural, ya que muestra un gran esfuerzo formativo: ocupa el puesto 42 a nivel 
+mundial en Capital Humano según el Índice Global de Innovación , y destaca en capacitación 
+dentro de las empresas (puesto 11) y aprendizaje continuo (puesto 17) según el Índice Global de 
+Competitividad del Talento 2025 19; s in embargo, el sector productivo evidencia severas 
+limitaciones para incorporar esta tecnología, relegando al país a los puestos 120 en sofisticación 
+empresarial y 119 en vínculos de innovación 20. En este escenario, la ENIA cumple un rol 
+económico estratégico al orientar las acciones del Estado para articular la investigación, el 
+emprendimiento y la inversión, promoviendo un ecosistema autosostenible que convierta estas 
+capacidades aisladas en impacto económico y social tangible. 
+ 
+Para asegurar la competitividad frente a la brecha internacional de productividad advertida, 
+resulta imperativo superar las barreras estructurales que limitan la madurez tecnológica  hacia 
+una economía impulsada por las tecnologías como la IA.  En ese sentido, e l Índice Global de 
+Competitividad del Talento 2025 revela un panorama crítico para el Perú en esta adaptación, el 
+país ocupa el rezagado puesto 99 a nivel mundial en “Habilidades Adaptativas Generales” y el 
+puesto 103 en “Habilidades de Alto Nivel”. Esta deficiencia de competencias especializadas se 
+agrava con la baja preparación digital del mercado21. Según el Ranking de Competitividad Digital 
+Mundial 2025, el país se ubica en el puesto 64 a nivel global, lastrado por deficiencias críticas en 
+áreas corporativas habilitadoras , ocupa el puesto 67 en Formación Laboral, el puesto 65 en 
+Integración de tecnologías de la información y el puesto 63 en disponibilidad de Fondos para el 
+Desarrollo Tecnológico22.   
+ 
+18 Organización Mundial de la Propiedad Intelectual (OMPI). (2025). Global Innovation Index 2025 . Ginebra: OMPI. El reporte señala que diversas 
+economías de la región permanecen atrapadas en la “brecha de insumos-resultados” (input-output gap) debido a vínculos débiles en su ecosistema, lo 
+que provoca que las inversiones en educación y reformas no se conecten con resultados efectivos de innovación. Recuperado de:  
+https://www.wipo.int/en/web/global-innovation-index 
+19 INSEAD. (2025). Global Talent Competitiveness Index (GTCI) 2025 . Fontainebleau: Instituto Europeo de Administración de Empresas (INSEAD). 
+Recuperado de: https://www.insead.edu/global-talent-competitiveness-index 
+20 Organización Mundial de la Propiedad Intelectual (OMPI). (2024). Global Innovation Index 2025: Innovation at a Crossroads . Ginebra: OMPI. En el 
+perfil económico detallado para el Perú, el índice evidencia las brechas estructurales del sector productivo, ubicando al paí s en el puesto 120 a nivel 
+global en el pilar de “Sofisticación Empresarial ” (Business sophistication ) y en el puesto 119 en el subpilar de “Vínculos de Innovación ” (Innovation 
+linkages). 
+21 INSEAD y Portulans Institute. (2025). Global Talent Competitiveness Index 2025 . Fontainebleau: Instituto Europeo de Administración de Empresas 
+(INSEAD). En el perfil detallado del Perú, el reporte evidencia una vulnerabilidad crítica en el capital humano frente a las nuevas tecnologías, ubicando 
+al país en el puesto 99 a nivel global en Habilidades Adaptativas Generalistas ( Generalist Adaptive Skills ) y en el puesto 103 en Habilidades de Alto 
+Nivel (High-level Skills). Recuperado de: https://www.insead.edu/global-talent-competitiveness-index 
+22 Institute for Management Development (IMD) y CENTRUM PUCP . (2024). Ranking de Competitividad Digital Mundial 2025 . Lausana y Lima: IMD 
+World Competitiveness Center / CENTRUM PUCP . El informe advierte el rezago estructural del Perú (puesto 64 a nivel global), señalando la urgencia 
+===== PAGE 26 =====
+ 
+ 
+26 
+ 
+Asimismo, se suma una grave desconexión en el Sistema Nacional de Ciencia, Tecnología e 
+Innovación, constatada por el Índice Global de Innovación  2025 que relega al país al crítico 
+puesto 112 en colaboración de investigación y desarrollo entre universidades y empresas, y al 
+119 en vínculos de innovación23.  
+ 
+En este escenario, la ENIA asume un rol económico, actuando como el mecanismo que corrija 
+estas fallas, impulsando el financiamiento tecnológico, promoviendo la actualización laboral y 
+forzando la articulación entre la academia y la industria para evitar que el país quede excluido de 
+las cadenas de valor global que, con el desarrollo de las tecnologías se convierte y transforman 
+en cadenas de valor digitales. 
+ 
+Justificación técnica y de oportunidad  
+ 
+La justificación técnica y de oportunidad de la ENIA radica en el sentido de urgencia frente a una 
+tecnología que ya se encuentra desplegada, democratizada y en constante aceleración.  
+Actualmente, Argentina24, Brasil (2020)25, Chile (2021) 26, Colombia (2025)27, México y Uruguay 
+(2024)28 cuentan con un instrumento de nivel de política o Estrategia para promover y coordinar 
+acciones y desarrollar la IA en un ámbito nacional. 
+ 
+Tabla 2. Estrategias Nacionales de IA en América Latina 
+País Nombre Breve descripción 
+Chile 
+Política Nacional de 
+Inteligencia Artificial 
+(Actualización 2024-2025) 
+Busca insertar a Chile en la vanguardia global mediante un 
+ecosistema de investigación, desarrollo e innovación 
+tecnológica que mejore la calidad de vida y la productividad 
+bajo principios éticos y de seguridad. 
+Brasil 
+Estrategia Brasileira de 
+Inteligencia Artificial 
+(EBIA) 
+Orientar las acciones del Estado para estimular la 
+investigación, innovación y soluciones de IA, promoviendo el 
+uso ético en sectores productivos y servicios públicos. 
+Uruguay 
+Estrategia Nacional de IA 
+para el Desarrollo 
+Sostenible (2024-2030) 
+Aprovechar la IA como motor de crecimiento inclusivo, 
+fortaleciendo la competitividad del sector privado y 
+mejorando la gestión pública con un enfoque en derechos. 
+ 
+de mejorar factores críticos habilitadores para la adopción tecnológica, ubicando al país en el puesto 67 en Formación Labora l, 65 en Integración de TI, 
+y 63 en Fondos para el Desarrollo Tecnológico. Recuperado de: https://centrumthink.pucp.edu.pe/indices/indice-de-competitividad-digital-mundial-2025/ 
+23 Organización Mundial de la Propiedad Intelectual (OMPI). (2025). Global Innovation Index 2025: Innovation at a Crossroads . Ginebra: OMPI, p. 196 
+(Perfil de Perú). El índice ratifica la baja capacidad del sector productivo para absorber la innovación, ubicando al país en  el puesto 112 a nivel global 
+en la colaboración de I+D entre universidades y la industria ( University–industry R&D collaboration ), y reafirmando el puesto 119 en Vínculos de 
+Innovación (Innovation linkages). Recuperado de: https://www.wipo.int/en/web/global-innovation-index 
+24 https://oecd-opsi.org/wp-content/uploads/2021/02/Argentina-National-AI-Strategy.pdf  
+25 https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/transformacaodigital/estrategia-brasileira-de-inteligencia-artificial  
+26 https://www.minciencia.gob.cl/areas/inteligencia-artificial/politica-nacional-de-inteligencia-artificial/  
+27 https://colaboracion.dnp.gov.co/CDT/Conpes/Econ%C3%B3micos/4144.pdf  
+28https://www.gub.uy/agencia-gobierno-electronico-sociedad-informacion-conocimiento/comunicacion/publicaciones/estrategia -nacional-inteligencia-
+artificial-uruguay-2024-2030-6  
+===== PAGE 27 =====
+ 
+ 
+27 
+ 
+Colombia 
+Política Nacional de IA 
+(CONPES 4144) 
+Generar capacidades para la investigación, adopción y 
+aprovechamiento ético de la IA para impulsar la 
+transformación social y económica del país. 
+Argentina 
+Plan Nacional de 
+Inteligencia Artificial 
+Maximizar el impacto económico y el bienestar social a 
+través de la evolución científico-tecnológica, garantizando la 
+protección de datos personales. 
+Fuente: Desarrollo propio 
+ 
+A nivel global, la adopción corporativa de IA alcanzó un nivel sin precedentes del 78% en 2024, 
+según el Al Index Report 2025.  
+ 
+El mercado peruano no es ajeno a este fenómeno; por el contrario, evidencia un dinamismo 
+excepcional. Según el Índice Latinoamericano de Inteligencia Artificial 2025, el Perú lidera la 
+región en intensidad de tráfico web hacia plataformas de IA, obteniendo el puntaje máximo 
+(100/100) y duplicando el promedio regional de visitas por usuario. Esta adopción masiva se 
+complementa con el esfuerzo corporativo local, donde las empresas peruanas invirtieron más de 
+cincuenta millones de dólares en servicios de IA durante el 2024, evidenciando un drástico 
+crecimiento interanual cercano al 40%, Paralelamente, en el sector público ya se evidencia el 
+uso práctico de IA generativa y analítica predictiva; el Índice Latinoamericano de Inteligencia 
+Artificial 2025 destaca al Perú entre las naciones que ya implementan soluciones de NLP y visión 
+computacional para agilizar la toma de decisiones, la sistematización de consultas ciudadanas y 
+la optimización de procesos electorales. Es decir, la tecnología ya está operando 
+transversalmente en la realidad nacional desde el ciudadano hasta las instituciones por lo que la 
+inacción estatal ha dejado de ser una opción viable. 
+ 
+Así, l a implementación de la ENIA se justifica en la necesidad de transformar el modelo de  
+negocio de las entidades públicas centrad o en el papel y normas, a uno que aproveche la 
+tecnología para generar y crear soluciones de valor, emprendimientos, servicios digitales o 
+nuevos modelos de negocio. 
+ 
+1.5. Alcance 
+La ENIA es de aplicación obligatoria para: 
+ 
+a. Las entidades de la Administración Pública establecidas en el artículo I del Título 
+Preliminar del Texto Único Ordenado de la Ley Nº 27444, Ley del Procedimiento 
+Administrativo General, aprobado mediante Decreto Supremo Nº 004-2019-JUS, 
+===== PAGE 28 =====
+ 
+ 
+28 
+ 
+con excepción de las personas jurídicas señaladas en el numeral 8 del citado 
+artículo. 
+b. Las empresas públicas de los gobiernos regionales y locales, y aquellas que se 
+encuentran en el ámbito del Fondo Nacional de Financiamiento de la Actividad 
+Empresarial del Estado. 
+ 
+Cuando en la ENIA se menciona a entidades públicas, se debe entender a aquellas referidas en 
+los precitados literales a) y b).  
+ 
+Las organizaciones del sector privado pueden tomar como referencia lo establecido en la ENIA 
+en cuanto les genere valor, para el desarrollo e implementación de  iniciativas, proyectos o 
+sistemas basados en IA. 
+ 
+II. DIAGNÓSTICO  
+ 
+2.1. Situación del problema público  
+ 
+El problema público central que aborda la ENIA se alinea estructuralmente con la causa directa 
+6 de la Política Nacional de Transformación Digital al 2030: “ Incipiente cultura de innovación 
+digital y gestión ética e inteligente de los datos, las tecnologías digitales y la Inteligencia Artificial”. 
+ 
+Esta situación limita la capacidad del Estado para generar valor público, caracterizándose por 
+una oferta de servicios reactiva y poco predictiva frente a las necesidades de los ciudadanos, así 
+como una baja adopción de tecnologías emergentes en los sectores productivos que frena la 
+competitividad y productividad nacional. 
+ 
+Asimismo, consistente con los diagnósticos nacionales e internacionales analizados, la ENIA 
+responde a una necesidad pública crítica, la urgencia de establecer un instrumento estratégico 
+integral que permita mejorar el gobierno y gestión de la IA a nivel nacional, buscando el 
+desarrollo, adopción y uso responsable, ético y seguro de la IA en el país. 
+ 
+Así, considerando lo analizado, el problema público central identificado es el ineficiente gobierno 
+y gestión de la inteligencia artificial , evidenciándose en  la frágil institucionalidad de las 
+tecnologías digitales en el Perú, la adopción fragmentada, desigual y no adecuadamente dirigida 
+===== PAGE 29 =====
+ 
+ 
+29 
+ 
+y supervisada de la IA en el Estado, lo que limita su capacidad para generar valor público, mejorar 
+la calidad de los servicios, incrementar la  eficiencia y  productividad y fortalecer la toma de 
+decisiones en las entidades públicas. 
+ 
+Evidencia de madurez institucional insuficiente 
+ 
+Los indicadores internacionales revisados , entre ellos, el Índice de Preparación del Gobierno 
+para la Inteligencia Artificial 2025, el Índice Latinoamericano de IA y el Network Readiness Index 
+muestran que el Perú se encuentra en una posición intermedia, con avances relevantes en 
+adopción pública y marcos normativos, pero con limitaciones estructurales para escalar la IA de 
+manera transversal y sostenible . En particular, se evidencian brechas en infraestructura, 
+capacidades técnicas especializadas y articulación institucional, que impiden pasar de 
+experiencias piloto a implementaciones de impacto nacional. 
+ 
+ Fragmentación tecnológica y operativa 
+ 
+En la práctica, el desarrollo y uso de soluciones basadas en IA en las entidades públicas se 
+realiza de manera aislada y heterogénea, sin la aplicación del estándar de gestión del ciclo de 
+vida de los sistemas basados en IA, evaluación de riesgos, supervisión humana o rendición de 
+cuentas. Esta fragmentación reduce la eficiencia del gasto público en tecnología, dificulta la 
+interoperabilidad entre sistemas y limita la reutilización de capacidades desarrolladas por 
+distintas entidades. 
+ 
+Falla de coordinación y gobernanza de la IA 
+ 
+Si bien el país cuenta con un marco normativo fundacional, encabezado por la Ley de Gobierno 
+Digital, Ley del Sistema Nacional de Transformación Digital  y Ley de Inteligencia Artificial y sus 
+respectivos reglamentos, los diagnósticos evidencian que la sola existencia de normas resulta 
+insuficiente para asegurar una implementación coherente y homogénea de la inteligencia artificial 
+en el Estado. La ausencia de una estrategia nacional que operativice las decisiones estratégicas 
+y lo establecido en la regulaci ón digital  ha derivado en una ejecución no cohesionada, con 
+inversiones tecnológicas desarticuladas, duplicidades funcionales , inversión ineficiente en 
+tecnología, corrupción y ausencia de mecanismos efectivos de seguimiento y evaluación del 
+impacto de la IA. 
+ 
+===== PAGE 30 =====
+ 
+ 
+30 
+ 
+Riesgos éticos y de confianza pública 
+ 
+El despliegue de sistemas basados en IA sin lineamientos claros de transparencia, explicabilidad, 
+trazabilidad y supervisión humana incrementa el riesgo de sesgos algorítmicos, opacidad en 
+decisiones automatizadas y vulneración de derechos fundamentales, tal como advierten la OCDE 
+y la UNESCO. Esta situación compromete la confianza ciudadana y puede generar resistencia al 
+uso de tecnologías emergentes en la sociedad, económica y Estado. 
+ 
+Brechas en talento humano y cultura organizacional 
+ 
+Persiste una brecha significativa en capacidades especializadas en IA, tanto a nivel técnico como 
+directivo, así como una limitada cultura institucional para el uso estratégico de estas tecnologías. 
+La falta de perfiles especializados, estructuras organizacionales dedicadas y presupuestos 
+explícitos limita la capacidad del Estado para diseñar, implementar y supervisar soluciones 
+basadas en IA de manera sostenida y responsable.  Para lo indicado, se requiere que los roles 
+para la transformación digital intera ctúen entre ellos de manera clara para promover el uso, 
+desarrollo e implementación de soluciones basadas en IA seguras y confiables. 
+ 
+En ese sentido, estas condiciones configuran un escenario en el cual la IA no es aún utilizada 
+como un activo estratégico del Estado, sino como una tecnología aplicada de forma puntual , 
+ineficiente, reactiva y sin una estrategia clara . Esta situación impide al Perú aprovechar 
+plenamente el potencial transformador de la IA para fortalecer la gestión pública, impulsar la 
+innovación, mejorar los servicios a los ciudadanos y cerrar brechas sociales y territoriales. 
+ 
+2.2. Análisis de la situación actual de la inteligencia artificial 
+ 
+Evaluación del Estadio de Preparación de la Inteligencia Artificial en el Perú  
+ 
+En el 2025 como parte del proceso de elaboración de la ENIA, se utilizó como insumo clave la 
+Evaluación del Estadio de Preparación de la Inteligencia Artificial en el Perú, desarrollada por la 
+UNESCO.  
+ 
+La metodología de evaluación del estadio de preparación es una herramienta de diagnóstico que 
+permite analizar de manera estructurada el grado de preparación de un país frente al desarrollo, 
+uso y gobernanza de tecnologías de IA. Este enfoque se basa en principios de derechos 
+===== PAGE 31 =====
+ 
+ 
+31 
+ 
+humanos, ética, inclusión, sostenibilidad y desarrollo responsable, alineados con la 
+Recomendación sobre la Ética de la IA adoptada por los 193 Estados Miembros de la UNESCO. 
+ 
+La siguiente tabla resume la evaluación realizada por la UNESCO sobre el estadio de preparación 
+de Perú en materia de IA, según la metodología de evaluación del estadio de preparación . Se 
+presentan cinco dimensiones clave, junto con los aspectos evaluados: 
+ 
+Tabla 3. Metodología de evaluación del estadio de preparación 
+Dimensión ¿Qué se evaluó? Recomendación Evaluación 
+Jurídica 
+Marco legal, políticas 
+públicas, protección de 
+datos, rendición de 
+cuentas, ética. 
+Aprobar el Reglamento de 
+la Ley de IA con enfoque 
+participativo y sustantivo. 
+Etapa inicial de 
+consolidación 
+Social y 
+Cultural 
+Inclusión, diversidad, 
+brechas de género, 
+participación ciudadana, 
+sostenibilidad. 
+Implementar políticas para 
+cerrar la brecha de género 
+digital. 
+Etapa inicial 
+Científica y 
+Educativa 
+Investigación en IA, oferta 
+educativa, talento 
+humano, ética en IA. 
+Actualizar la Competencia 
+28 del Currículo Nacional de 
+la Educación Básica29. 
+Etapa inicial 
+Económica 
+Adopción de  la IA en 
+empresas, inversión, 
+impacto laboral, 
+exportaciones/importacion
+es. 
+Promover certificaciones 
+para proveedores de 
+sistemas basados en IA. 
+Etapa inicial 
+Técnica y de 
+Infraestructura 
+Conectividad, centros de 
+datos, 
+supercomputadoras, 
+interoperabilidad, normas. 
+Desarrollar políticas de 
+infraestructura de IA 
+(centros de datos, nube, 
+Cómputo de Alto 
+Rendimiento). 
+Etapa 
+intermedia 
+        Fuente: Desarrollo propio 
+ 
+La evaluación del estadio de preparación de la inteligencia artificial  proporciona una línea base 
+cualitativa y metodológicamente robusta para la implementación de la ENIA. Esta herramienta 
+permite identificar fortalezas, brechas y oportunidades en el ecosistema nacional de IA, y orientar 
+ 
+29 En concordancia con lo señalado en el Reglamento de IA. Art. 13.2 , dicha recomendación se está adoptando en el Sector Educación mediante la 
+implementación de estrategias para la promoción del uso responsable, ético e inclusivo de la IA en el marco de l CNEB  
+===== PAGE 32 =====
+ 
+ 
+32 
+ 
+la formulación de políticas públicas alineadas con estándares internacionales de ética, derechos 
+humanos y desarrollo sostenible. 
+ 
+Aunque la región latinoamericana avanza de manera más gradual que otras economías en la 
+integración de la IA, el caso peruano destaca por su dinamismo y avances normativos iniciales 
+como la promulgación de la Ley de Gobierno Digital, Política Nacional de Transformación Digital 
+y Ley de Inteligencia Artificial, los que aprueban la designación de un ente rector (SGTD) y una 
+creciente articulación con iniciativas regionales e internacionales, como la Recomendación de la 
+UNESCO y el Convenio Marco sobre IA del Consejo de Europa. 
+ 
+Pese a estos avances, persisten retos como la ausencia de consenso nacional sobre políticas 
+prioritarias, falta de continuidad en la implementación de los marcos regulatorios y un ecosistema 
+local de IA todavía incipiente s. Estos desafíos evidencian la necesidad de consolidar una 
+estrategia nacional que articule los esfuerzos públicos y privados, fortalezca las capacidades 
+institucionales, promueva el talento humano especializado y potencie el desarrollo científico y 
+tecnológico en el campo de la IA. 
+ 
+Tras revisar el panorama global, en esta sección se presentan los a vances y oportunidades 
+específicos del ecosistema de inteligencia artificial  en el Perú . El análisis se sustenta en 
+indicadores recientes de inversión y adopción, en proyectos emblemáticos implementados por 
+entidades públicas y privadas, así como en el marco normativo y las brechas de talento digital 
+identificadas. 
+- Inversión y adopción: Según el International Data Corporation 30 (2025), las empresas 
+peruanas invirtieron US$ 50,1 millones en servicios de IA en 2024, un aumento interanual 
+del 38,4 %. Se proyecta una tasa de crecimiento anual compuesta de 20,1 % hasta 2027.  
+- Automatización y transformación: La automatización de procesos es una prioridad en 
+las áreas de TI, orientada a la eficiencia operativa, calidad del servicio y ahorro de costos. 
+- Sectores en adopción de la IA: En el Perú, diversos sectores han comenzado a integrar 
+soluciones de IA con distintos niveles de madurez tecnológica:  
+a) Educación: Proyectos que emplean IA para personalizar el aprendizaje, monitorear 
+el progreso estudiantil y ofrecer asistencia pedagógica inteligente, facilitando la toma 
+de decisiones por parte de los docentes. 
+ 
+30 International Data Corporation, líder en investigación y consultoría de mercado en tecnología.   
+===== PAGE 33 =====
+ 
+ 
+33 
+ 
+Más de 87 000 docentes fueron capacitados en IA durante 2025 mediante cursos 
+virtuales y talleres presenciales orientados a su integración en la práctica pedagógica, 
+según el Ministerio de Educación (MINEDU, 2025). 
+Asimismo, la educación superior y otros niveles formativos vienen incorporando IA en 
+procesos académicos, investigación e innovación, fortaleciendo el talento digital y 
+consolidando el ecosistema nacional de IA. 
+b) Comercio y servicios: Según PRODUCE, los sectores de comercio y servicios 
+concentran 85,8 % de las MYPE del país, mostrando una acelerada adopción de 
+herramientas digitales y automatización - habilitadores clave para la expansión de 
+soluciones de IA - (PRODUCE, 2025). Este crecimiento ha impulsado la incorporación 
+de soluciones basadas en IA tanto en procesos internos como en la interacción con 
+los clientes.  En particular, en el comercio y retail, las grandes empresas han 
+comenzado a implementar herramienta s de IA para mejorar la atención al cliente 
+mediante chatbots y asistentes de voz, así como para potenciar sus capacidades de 
+análisis predictivo, incluyendo la personalización de ofertas, la segmentación 
+avanzada y la priorización de leads. Estas aplicaciones permiten optimizar la 
+experiencia del usuario, mejorar l a conversión comercial y fortalecer la toma de 
+decisiones en tiempo real. 
+c) Financiero: En el sector bancario y asegurador peruano, la adopción de  la IA se 
+encuentra en fase de consolidación, especialmente en grandes empresas. Su uso se 
+orienta principalmente a mejorar la experiencia del usuario mediante chatbots y 
+asistentes de voz que permiten resolver consultas frecuentes y agilizar trámites 
+básicos. Paralelamente, se han incorporado soluciones de analítica predictiva para 
+optimizar operaciones internas, detectar fraudes, evaluar riesgos y personalizar 
+productos en función del comportamiento del cliente. 
+Estas iniciativas permiten acelerar la toma de decisiones y mejorar la eficiencia 
+operativa, y se proyecta que la adopción evolucione hacia modelos más avanzados 
+que transformen los procesos centrales del negocio financiero (Cisneros & García, 
+BCRP, 2025). 
+d) Pequeña y Mediana Empresa y servicios empresariales: El Sondeo de Adopción 
+Digital Pymes 2025 evidencia que 65 % de las pymes planea integrar IA para optimizar 
+operaciones, mejorar la atención al cliente y fortalecer la toma de decisiones 
+estratégicas (Movistar Empresas, 2025).  Además de los sectores mencionados, 
+existen ámbitos adicionales que vienen desarrollando iniciativas importantes de IA en 
+===== PAGE 34 =====
+ 
+ 
+34 
+ 
+el país, con avances significativos en aplicaciones emergentes, experiencias piloto y 
+casos de uso institucionales. Entre ellos destacan: 
+e) Salud: Desarrollo de herramientas y despliegue de modelos de predicción y apoyo a 
+decisiones para diagnóstico asistido por IA, seguimiento epidemiológico, análisis de 
+imágenes médicas y atención remota. 
+f) Agricultura: Implementación de sistemas de monitoreo satelital, predicción climática 
+e IA para la gestión sostenible de cultivos y recursos hídricos, detección temprana de 
+enfermedades en plantas, selección automática de granos como del café, entre otros. 
+g) Transporte y logística: Optimización de rutas, mantenimiento predictivo de flotas y 
+análisis de tránsito en tiempo real. 
+h) Medio ambiente:  Aplicación de la IA, a través del enfoque de economía circular en 
+la promoción del uso de energías limpias, para el fortalecimiento de la sostenibilidad 
+ambiental, tales como, monitoreo de la calidad ambiental y fiscalización efectiva, en 
+consonancia con la integración de la política ambiental en el Sistema Nacional de 
+Gestión Ambiental y los sistemas que lo integran 
+i) Gobierno digital : Se está adoptando un enfoque estructurado de IA, integrando 
+modelos analíticos, agentes de inteligencia para transformar de la gestión pública, 
+siempre con supervisión humana. 
+j) Seguridad ciudadana: Uso emergente de IA en CHATBOTS para servicios públicos, 
+análisis de datos masivos para la toma de decisiones y sistemas predictivos en 
+seguridad ciudadana. 
+k) Seguridad y Control Migratorio: Se considera necesario que el sector migratorio y 
+fronterizo sea reconocido como ámbito prioritario de aplicación de  la IA, por su 
+impacto directo en seguridad nacional, control fronterizo y servicios al ciudadano. 
+l) Manufactura: Uso de IA para el mantenimiento predictivo  mediante el análisis de 
+datos y la mejora de procesos operativos para optimizar cortes, por ejemplo. 
+m) Recursos Humanos : El uso de IA en los sistemas de recursos humanos facilita 
+evaluaciones continuas y personalizadas del rendimiento de los servidores civiles, la 
+identificación temprana de brechas de competencias, la generación automatizada de 
+planes de mejora y el desarrollo de modelos  predictivos para la retención y gestión 
+del talento. 
+ 
+===== PAGE 35 =====
+ 
+ 
+35 
+ 
+2.3. Diagnóstico del Centro de Cooperación en Gobierno Digital Perú-Corea (DGCC)31 
+ 
+Diagnóstico de Brechas de Infraestructura, talento y presupuesto  
+ 
+El análisis técnico proporcionado por el DGCC ha permitido caracterizar con precisión las 
+limitaciones del ecosistema digital actual frente a las demandas de la IA. Este diagnóstico no se 
+limita a señalar la falta de equipos, sino que fundamenta la necesidad de una arquitectura 
+dedicada, diferenciando entre la infraestructura de gobierno digital tradicional y la de IA, asimismo 
+identifica una disparidad crítica entre la intención estratégica y la capacidad operativa real. 
+ 
+El diagnóstico técnico del DGCC revela que el estancamiento en la adopción de la IA en el Estado 
+no responde a una única causa, sino a un bloqueo estructural multidimensional . Si bien existe 
+una clara voluntad política el 59% de las entidades tiene planes de introducir IA, la capacidad de 
+ejecución es mínima, con apenas un 9% de instituciones operando servicios reales32. El análisis 
+estadístico demuestra que esta brecha se debe a la identificación de tres barreras críticas, cada 
+una ponderada con un 25% de incidencia, lo que obliga a la ENIA a intervenir simultáneamente 
+en tres frentes: 
+ 
+Brecha de Infraestructura Tecnológica  
+ 
+La infraestructura actual del Estado es incompatible con l os requerimientos técnicos para el 
+desarrollo de soluciones basadas en IA. El diagnóstico confirma que la Plataforma Nacional de 
+Gobierno Digital (PNGD), basada en arquitectura de nube estándar (CPU), “ carece de los 
+recursos informáticos necesarios para el aprendizaje y análisis de IA ”. Para desbloquear est a 
+limitación, la estrategia técnica del DGCC prescribe la transición hacia un Centro de Computación 
+de Alto Rendimiento, especificando la necesidad de clústeres de GPU y redes de baja latencia 
+para permitir el entrenamiento de modelos soberanos, capacidades inexistentes hoy en el sector 
+público33. 
+ 
+ 
+31 Mas información sobre los resultados de la revisión de documentos del DGCC, disponible en 
+https://docs.google.com/document/d/1C839DGppMJLsFLlaNxRoC9Wy -Bmo6YL5w34fpbP6Oms/edit?usp=sharing  
+32 Centro de Cooperación en Gobierno Digital Corea-Perú, Estrategia de implementación de IA para el gobierno digital del Perú, pp. 99-100 (Figura 36), 
+Presidencia del Consejo de Ministros, 23 de abril de 2025. Disponible en:  
+https://www.gob.pe/institucion/pcm/informes-publicaciones/6701585-informes-finales-sobre-la-estrategia-estandares-y-guias-de-la-ia-para-gobierno-
+digital-en-el-peru 
+33 Ibid., pp. 100 y 256. Véase la Figura 37: "Resultados de la encuesta sobre barreras para la adopción". El gráfico circular desglos a los obstáculos 
+exactos: Falta de infraestructura de hardware (25%), Falta de presupuesto (25%) y Escasez de talento en desarrollo  de IA (25%). Asimismo, para el 
+análisis técnico sobre la insuficiencia de la nube actual frente a la demanda de IA, véase la Sección 6.2.21.  
+===== PAGE 36 =====
+ 
+ 
+36 
+ 
+Brecha de Capital Humano Especializado  
+ 
+La inversión en hardware será estéril sin capital humano que la opere. El estudio alerta que la 
+escasez de talento especializado ( científicos de datos, ingenieros de ML ) es una barrera tan 
+grave como la falta de equipos.  
+ 
+Esto se refleja en los indicadores de competitividad global: mientras Perú obtiene un puntaje 
+aceptable en “Gobierno” (70.15/100), su puntaje en el pilar de “Tecnología” se desploma a 
+32.29/10034. Este déficit de casi 40 puntos valida la urgencia de los programas de capacitación 
+masiva y reconversión de perfiles STEM (Ciencia, Tecnología, Ingeniería y Matemáticas) 
+propuestos en la ENIA, ello con miras a dotar al Estado de una fuerza laboral competente. 
+ 
+Brecha de Financiamiento y Sostenibilidad 
+ 
+Finalmente, la “falta de presupuesto” se identifica como el tercer componente. El informe técnico 
+advierte que la IA requiere una inversión inicial significativa y costos operativos continuos que las 
+entidades no pueden cubrir con sus presupuestos ordinarios actuales.  
+ 
+La evidencia señala que el gasto en software y la inversión institucional en nuevas tecnologías 
+son insuficientes (puntajes de 46.95 en gasto de software y 0.4 en inversión institucional en 
+nuevas tecnologías sobre 100 respectivamente en indicadores de inn ovación), justificando la 
+creación de mecanismos financieros específicos o fondos concursables para proyectos de IA, tal 
+como se plantea en la hoja de ruta de inversión al 203035. 
+ 
+Valor económico y madurez de los datos 
+ 
+El análisis econométrico del DGCC fundamenta la ENIA no solo en la transformación digital, sino 
+en su impacto fiscal directo. El estudio desglosa este impacto en dos (02) componentes 
+financieros diferenciados que justifican la inversión: 
+ 
+ 
+34 Ibid., pp. 44, 100 y 107. Véase la Figura 40 y la Tabla 14, donde el informe analiza los resultados del Government AI Readiness Index 2023 de Oxford 
+Insights. Se evidencia la disparidad crítica entre la madurez institucional (Gobierno: 70.15) y la precariedad técnica (Tecno logía: 33.41), confirmando la 
+brecha de capital humano señalada en la encuesta de barreras (Figura 37, p. 100).  
+35 Ibid., pp. 100 y 106. Véase la Tabla 50: “Resultados de la Simulación del Índice en el Aspecto Tecnológico”, donde el sub -indicador “Inversión 
+institucional en nuevas tecnologías” registra una puntuación de 0.4, evidenciando una nula capacidad de inversión actual frente a las necesidades de la 
+Estrategia Nacional. Para la ponderación del bloqueo presupuestal (25%), véase la Figura 37.  
+===== PAGE 37 =====
+ 
+ 
+37 
+ 
+Escenarios de ahorro en gasto público  
+ 
+Basándose en la metodología del Banco Mundial, se proyecta una reducción de costos 
+administrativos mediante la automatización y uso de datos. El reporte del DGCC  plantea dos 
+escenarios de eficiencia sobre el gasto corriente: un escenario conservador (reducción del 3%) 
+que generaría ahorros acumulados de 1,800 millones de dólares, y un escenario optimista 
+(reducción del 5%) que alcanzaría los 3,000 millones de dólares al 2030. Estos recursos liberados 
+permitirían al Estado reinvertir en áreas críticas sin aumentar la presión tributaria36. 
+ 
+Para la generación de nuevos ingresos reflejados en el valor agregado al PBI, se aplica el 
+estándar de la OCDE que estima que un ecosistema de datos abiertos maduro aporta un valor 
+adicional de entre el 0.05% y el 0.1% al PBI nacional anualmente. Este crecimiento no es inercial, 
+sino producto de la creación de nuevos servicios y mercados de datos que hoy no existen en el 
+Perú37. Para activar estos porcentajes de crecimiento, es imperativo cerrar la brecha de calidad.  
+ 
+El Perú, en el 2023 registró un puntaje de 0.52 en “Disponibilidad de Datos” (Índice OURdata), 
+inferior al promedio de la OCDE (0.60). Sin elevar este indicador mediante los Sandboxes 
+regulatorios propuestos, los porcentajes de impacto económico descritos arriba n o podrán 
+materializarse38. 
+ 
+Seguridad digital y responsabilidad legal 
+ 
+El diagnóstico realizado por el DGCC identifica que la barrera identificada para el despliegue de 
+la IA no solo es tecnológica, sino también la incertidumbre institucional; los reportes indican que 
+las cuestiones de responsabilidad legal y seguridad surgen como obstáculos más importantes 
+que la infraestructura física. El 69% de los funcionarios públicos reporta riesgos no técnicos como 
+sus principales preocupaciones: el 29% señala la responsabilidad legal derivada de la IA como 
+su mayor freno, seguido por las vulnerabilidades de ciberseguridad (22%) y el temor a decisiones 
+ 
+36 Centro de Cooperación en Gobierno Digital Corea-Perú, Estrategias y acciones para optimizar los datos abiertos en el Perú, Presidencia del Consejo 
+de Ministros, 27 de enero de 2025. Véase la Sección 5.1.3 (p. 64), donde el informe aplica el estándar del Banco Mundial que estima una reducción de 
+costos operativos del 3% al 5% mediante la activación de datos abiertos. Sobre un a base de gasto administrativo proyectada, esto equivaldría a un 
+ahorro acumulado estimado de hasta 3,000 millones USD al 2030, sujeto a variaciones del tipo de cambio. Disponible en:  
+https://www.gob.pe/institucion/pcm/informes-publicaciones/6412417-informe-final-sobre-datos-abiertos-del-centro-de-cooperacion-en-gobierno-digital-
+corea-peru-2025 
+37 Ibid., pp. 62-64.Véase la Sección 5.1.2 
+38 Centro de Cooperación en Gobierno Digital Corea-Perú, Evaluación de la Madurez de los Datos Abiertos en Perú, pp. 8-9 (Figuras 6 y 7), Presidencia 
+del Consejo de Ministros, diciembre de 2024. El diagnóstico comparativo evidencia una brecha estructural: la puntuación de Di sponibilidad de datos de 
+Perú (0.52) y de Reutilización de datos (0.56) es inferior al promedio de la OCDE (0.55 y 0.61, respectivamente). Esta disparidad confirma que, sin una 
+mejora en la calidad de los datasets, el ecosistema no alcanzará la masa crítica necesaria para detonar el valor económico. D isponible en:  
+https://www.gob.pe/institucion/pcm/informes-publicaciones/6412417-informe-final-sobre-datos-abiertos-del-centro-de-cooperacion-en-gobierno-digital-
+corea-peru-2025 
+===== PAGE 38 =====
+ 
+ 
+38 
+ 
+erróneas (18%). Ante la ausencia de reglas claras, esto deriva en una inacción administrativa, 
+dado que muchas entidades públicas y organizaciones carecen de estrategias o marcos éticos 
+establecidos39. 
+ 
+En este contexto, la ENIA se posiciona como el instrumento de planificación necesario que 
+permite establecer los lineamientos de gobernanza para reducir dicha incertidumbre. La ENIA no 
+elimina el riesgo inherente a la innovación  digital, sino que articula los estándares técnicos y 
+directrices de gestión para la planificación y control responsable del uso y desarrollo de la IA a 
+través de líneas de acción. 
+ 
+Respecto a la adopción de estándares técnicos para abordar la problemática de gestión, la ENIA 
+establece como objetivo estratégico la adopción de la NTP - ISO/IEC 42001:2025 Requisitos para 
+los Sistemas de Gestión de I nteligencia Artificial como el estándar de referencia para las 
+entidades públicas. Al integrar este estándar en la planificación institucional, la estrategia brinda 
+a los funcionarios un protocolo validado internacionalmente. Esto permite demostrar la debida 
+diligencia técnica, reduciendo la discrecionalidad y ofreciendo un marco de actuación auditable 
+y transparente ante los órganos de control. 
+ 
+Competitividad Internacional y brecha de innovación 
+ 
+La evaluación de la competitividad peruana se sustenta en tres evaluaciones internacionales de 
+alto nivel, las cuales exponen una asimetría estructural. En primer lugar, el Global Al Index 2024, 
+elaborado por Tortoise Intelligence, sitúa al Perú en el puesto 61 de 138 países, con un puntaje 
+total de 16.4/100, destacando un desempeño crítico en Innovación y Desarrollo fren te a líderes 
+regionales como Brasil o Chile. De manera complementaria, el Government Al Readiness Index 
+2023 de Oxford Insights posiciona al país en el puesto 58 de 193 economías; si bien se reconoce 
+una fortaleza relativa en el pilar de gobierno, ello se ve mermado por el pilar de tecnología que 
+evidencia la falta de madurez del sector tecnológico nacional. Asimismo, según el Índice Nacional 
+de Investigación en IA (2020) desarrollado por el Software Policy & Research Institute, el Perú 
+ocupa la posición 78 entre 91 países, con un puntaje de 17.71. Dicha información se puede 
+relacionar con las métricas de producción académica de 2023, donde el promedio de citas por 
+artículo de investigación peruano es de apenas 3.42, muy por debajo de las 13.88 citas de Chile. 
+ 
+39 Centro de Cooperación en Gobierno Digital Corea-Perú, Estrategia de implementación de IA para el gobierno digital del Perú, pp. 100-102, Presidencia 
+del Consejo de Ministros, 23 de abril de 2025. Disponible en:  
+https://www.gob.pe/institucion/pcm/informes-publicaciones/6412417-informe-final-sobre-datos-abiertos-del-centro-de-cooperacion-en-gobierno-digital-
+corea-peru-2025 
+===== PAGE 39 =====
+ 
+ 
+39 
+ 
+Esto confirma que la producción de conocimiento local carece de impacto global y relevancia 
+industrial. 
+ 
+Ante la evidencia de las asimetrías detectadas, la ENIA establece que la intervención pública 
+debe abandonar la pasividad del Estado y otros interesados claves en el SNTD para asumir un 
+rol promotor hacia el año 2030 , con ello se espera  lograr reducir la brecha con los estándares 
+globales tanto en competitividad y productividad de mercado como en digitalización estatal. La 
+estrategia no solo busca una mejora cuantitativa, sino un salto cualitativo que posicione al país 
+como un referente regional. Para materializar este cambio estructural, la planificación establece 
+la inversión en activos estratégicos habilitantes, como la implementación del CNIDIA y el 
+despliegue de instrumentos de financiamiento para la aceleración de startups y empresas de 
+base tecnológica.  
+ 
+Estas medidas están diseñadas técnicamente para corregir la s fallas de mercado identificadas 
+en los diagnósticos, inyectando los recursos necesarios para elevar los subindicadores de 
+investigación y desarrollo que actualmente lastran el posicionamiento y la soberanía tecnológica 
+del país frente a sus pares de la OCDE. 
+ 
+Análisis descriptivo de los Proyectos destacados de inteligencia artificial 
+ 
+A partir de las evaluaciones realizadas , la SGTD, pudo relevar la siguiente lista de soluciones 
+basadas en IA desarrollándose en las entidades públicas.  
+ 
+a. Plataforma de Asistentes de Supervisión para la gestión de riesgos de la 
+Superintendencia de Banca, Seguros y Administradoras Privadas de Fondos de 
+Pensiones: La iniciativa es una plataforma, desarrollada con servicios de nube, que 
+integra distintos casos de uso para la supervisión de la gestión de riesgos en las 
+empresas del sector financiero, seguros y AFP .  Estos casos de uso tienen la 
+característica común de que se analizan evidencias documentarias o información 
+no estructurada, de una forma estándar, re duciendo las revisiones manuales y 
+optimizando los tiempos de revisión. Asimismo, con los casos de uso, cuya 
+implementación se va escalando, se busca ir cubriendo de forma gradual 
+evaluaciones realizadas en el marco de las inspecciones, supervisión extra -situ, 
+autorizaciones y licenciamiento, enfocadas en la supervisión de la gestión de 
+===== PAGE 40 =====
+ 
+ 
+40 
+ 
+riesgos. Entre los DESAFÍOS consideramos: financiamiento, para las dos primeras 
+fases del proyecto se está avanzando con financiamiento proveniente de 
+cooperación; necesidad de “expertise” no solo en temas de IA, sino en metodologías 
+de trabajo para desarrollar soluciones SUPTECH (uso de tecnologías innovadoras 
+-inteligencia artificial,  machine learning , big data - por parte de autoridades 
+reguladoras); la necesidad de una infraestructura adecuada  y la identificación de 
+PARTNERS adecuados. LECCIONES APRENDIDAS, en coordinación con nuestro 
+PARTNER se definió una metodología de trabajo y roles iniciales que hagan viable 
+la implementación de los casos de uso. Asimismo, se realizaron pruebas de 
+concepto, de forma previa a iniciar la implementación de un caso de uso para 
+reducir incertidumbre  y aterrizar la idea de lo que se desea implementar. 
+Adicionalmente, se han sostenido reuniones con otras autoridades de similar rol y 
+naturaleza, para mostrar lo avanzado en la plataforma y recibir su retroalimentación. 
+ 
+b. EleccIA del Jurado Nacional de Elecciones (JNE): Es una herramienta de apoyo 
+para la toma de decisiones de la justicia electoral de Perú. EleccIA utiliza modelos 
+de IA generativa y técnicas de análisis de imágenes para automatizar el 
+cumplimiento de requisitos y la generación de proyectos de pronunciamientos para 
+la atención de los expedientes electorales. Su desarrollo atiende la necesidad de 
+contar con una justicia electoral más rápida y confiable. Con EleccIA actividades 
+que tardaban horas, pueden culmin ar en minutos beneficiando a los funcionarios 
+electorales, a las organizaciones políticas y a la ciudadanía, otorgando más tiempo 
+de análisis para un juicio más detallado. En la implementación de EleccIA se 
+identificaron como DESAFÍOS la delimitación de tareas a automatizar con IA, el 
+preprocesamiento de expedientes desde sistemas administrativos externos y la 
+adopción cultural al uso de EleccIA. Frente a dichos desafíos, se adoptó una 
+arquitectura híbrida con procesamiento seguro on -premise desarrollado in-house, 
+así como capacitaciones programadas para promover el uso de EleccIA.  Entre las 
+LECCIONES APRENDIDAS  identificamos que el desarrollo de herramientas 
+tecnológicas debe ir de la mano con políticas que garanticen y faciliten su uso, la 
+apertura de los usuarios acelera el desarrollo de nuevas iniciativas y que la 
+clasificación y estandarización documental so n prerrequisitos para un análisis 
+automatizado y que la IA debe operar como herramienta de apoyo bajo supervisión 
+humana significativa.   Condiciones necesarias para el éxito es contar con una 
+===== PAGE 41 =====
+ 
+ 
+41 
+ 
+gobernanza clara para el uso de este tipo de desarrollo, fortalecer las habilidades 
+del personal para tener una fácil adopción tecnológica e iterar el desarrollo de la 
+herramienta a fin de mejorar la confiabilidad de las funcionalidades. 
+ 
+c. ANALIA del Organismo Supervisor de la Inversión en Infraestructura de 
+Transporte de Uso Público (OSITRAN): Es una solución basada en IA para la 
+extracción y análisis de datos para la supervisión de infraestructuras de transporte. 
+ANALIA automatiza el proceso de extracción, procesamiento y estructuración de 
+datos desde documentos manuscritos y digitales en formato PDF, presentados ante 
+el OSITRAN como parte del procedimiento de supervisión del mantenimiento de 
+infraestructura vial. La iniciativa permite la c aptura automática de datos, 
+integrándolos a una estructura previamente definida, aplicar criterios técnicos de 
+forma automática y generar información para la toma de decisiones regulatorias, 
+reduciendo tareas manuales y mejorando la eficiencia operativa en el procedimiento 
+de supervisión. Los principales DESAFÍOS en la implementación de ANALIA 
+estuvieron relacionados con la adaptación del equipo operativo a nuevas 
+herramientas digitales y la gestión del cambio desde un proceso manual hacia uno 
+automatizado. Asimismo, el tratamiento de documentos heterogéneos, incluyendo 
+registros manuscritos, representó un reto técnico inicial. La experiencia permitió 
+identificar la importancia de diseñar soluciones alineadas al flujo operativo real y de 
+acompañar activament e a los usuarios durante el proceso de adopción. 
+LECCIONES APRENDIDAS, la experiencia demostró que la automatización es 
+viable y sostenible cuando se parte de un conocimiento profundo del proceso 
+operativo y se utilizan herramientas institucionales disponi bles. Asimismo, se 
+evidenció que entrenar modelos de IA específicos por tipo de documento mejora 
+significativamente la precisión de los resultados y que la adopción tecnológica es 
+más efectiva cuando genera beneficios concretos y visibles para los usuarios40. 
+ 
+d. JULIO de la Superintendencia Nacional de los Registros Públicos (SUNARP): 
+Es un sistema basado en IA que busca transformar décadas de servicios y 
+jurisprudencia registral en conocimiento estructurado y accesible mediante 
+ 
+40 Reporte de OSITRAN en el marco de la recopilación de iniciativas de proyectos para el repositorio OECD 2026. Publicación e información sobre 
+ANALIA puede ser también revisado en los canales digitales de OSITRAN: https://www.linkedin.com/posts/ositranoficial_buenaspraercticas2025-
+innovaciaejn-gestiaejnpaeqblica-activity-7375668621521473536-
+hmt_?utm_source=share&utm_medium=member_desktop&rcm=ACoAAE3AfswB6ROCAF_iAigAiQJwJogI7Q9K8G4   
+===== PAGE 42 =====
+ 
+ 
+42 
+ 
+Procesamiento de Lenguaje Natural (PLN) y Grandes Modelos de Lenguaje (LLM). 
+Se estructura en tres (03) pilares fundamentales: 
+a. Módulos de consulta especializada  de las Resoluciones de la Dirección 
+Técnica Registral (DTR), Precedentes de Observancia Obligatoria y 
+Acuerdos Plenarios y Resoluciones del Tribunal Registral. 
+b. Centro de aprendizaje y estudio registral, comprendiendo instructivos de 
+IA, biblioteca de PROMPTS optimizados, biblioteca de plantillas IA, otros. 
+c. Espacios para el acceso directo a principales aplicaciones de IA, con 
+guías especializadas que orientan su uso efectivo en contextos registrales 
+concretos.  
+ 
+Entre los principales DESAFÍOS que se tuvieron podemos señalar: (01) resistencia al cambio, 
+superar la desconfianza inicial hacia tecnologías disruptivas mediante estrategias de adopción 
+voluntaria y colaborativa; (02) falta de competencias digitales, se tuvo que formar a más de 1,000 
+servidores distribuidos en 14 zonas registrales, con diferentes niveles de familiaridad tecnológica. 
+De otro lado, se tuvo que desarrollar metodologías para que el personal aprenda a "conversar" 
+con la IA, desarrollar PROMPTS,  y obtener respuestas técnicamente correctas.  Entre las 
+LECCIONES APRENDIDAS  tenemos: (01) la adopción voluntaria funciona mejor que la 
+imposición vertical, los primeros usuarios fueron voluntarios entusiastas que luego se convirtieron 
+en formadores informales de sus colegas; (02) el factor humano es insustituible, la tecnología 
+potencia, pero el criterio jurídico del registrador permanece en el centro de la función registral; 
+(03) la formación continua es clave, no basta con entregar herramientas; se requi ere 
+acompañamiento, instructivos y espacios de aprendizaje autodirigido; (04) la experimentación 
+colaborativa genera innovación, los usuarios identificaron aplicaciones que los diseñadores 
+iniciales no habían previsto; (05) la retroalimentación sistemática, organizada y continua mejora 
+los productos; y (06) los resultados visibles aceleran la adopción, cuando los servidores 
+comprueban el ahorro de tiempo y la mejora en calidad, se convierten en los mejores promotores 
+del cambio. 
+ 
+e. ANDREA de la Autoridad Nacional del Agua (ANA) , la plataforma interactiva 
+Análisis de Datos y Recursos Estadísticos del Agua es una plataforma administrada 
+por la  ANA, desarrollada en el marco del Sistema Nacional de Información de 
+Recursos Hídricos (SNIRH), que facilita el análisis, procesamiento y evaluación de 
+datos hidrometeorológicos mediante herramientas estadísticas, espaciales y de 
+===== PAGE 43 =====
+ 
+ 
+43 
+ 
+aprendizaje automático, apoyando la gestión y planificación de los recursos hídricos 
+sin reemplazar el criterio técnico del especialista.  ANDREA ya incorpora 
+componentes de machine learning (Random Forest y Clustering), que se 
+complementan con este fortalecimiento metodológico y de datos41. El desarrollo de 
+la plataforma ANDREA ha permitido importantes avances en el análisis de datos 
+hidrometeorológicos; no obstante, la incorporación y escalamiento de metodologías 
+de machine learning enfrenta DESAFÍOS relevantes. Entre los principales se 
+encuentran la calidad y continuidad de las series de datos, la heterogeneidad 
+espacial y temporal de la información a nivel nacional y la necesidad de procesos 
+robustos de preprocesamiento y validación para asegurar modelos confiables . 
+Asimismo, la aplicación de modelos más avanzados plantea retos en términos de 
+interpretabilidad, infraestructura computacional y fortalecimiento de capacidades 
+técnicas, aspectos fundamentales para su int egración efectiva en una plataforma 
+institucional. Superar estos desafíos permitirá consolidar a ANDREA como una 
+herramienta estratégica para la gestión de los recursos hídricos y la toma de 
+decisiones basadas en datos. LECCION APRENDIDA , la experiencia en el 
+desarrollo de ANDREA ha demostrado que la calidad y estandarización de los datos 
+son fundamentales para el éxito de las herramientas de análisis de datos. Asimismo, 
+se ha evidenciado la importancia de integrar metodologías progresiva s, 
+comenzando con e nfoques estadísticos y algoritmos de aprendizaje automático 
+clásicos, antes de incorporar modelos más complejos. Finalmente, ANDREA ha 
+resaltado el valor de contar con usuarios capacitados, procesos claros y una 
+plataforma flexible que complemente y no sustituya el criterio técnico en la gestión 
+de los recursos hídricos. 
+ 
+Las iniciativas descritas (SBS, JNE, OSITRAN, SUNARP y ANA) son señales claras de una 
+transformación, se evidencia el tránsito desde un Gobierno digital hacia un Gobierno inteligente. 
+Los casos explicados evidencian la necesidad de rediseñar la Arquitectura del Estado, de un 
+estado enfocado en la norma y digitalización sin estrategia, a un modelo de gobierno predictivo 
+y empático, sustentado en un uso estratégico de las tecnologías digitales, datos, algoritmos e IA. 
+ 
+Las experiencias descritas muestran que el Perú ya integra de manera práctica: 
+ 
+ 
+41 Mayor información puede ser obtenida en el siguiente enlace: https://snirh.ana.gob.pe/ANDREA  
+===== PAGE 44 =====
+ 
+ 
+44 
+ 
+a. IA Generativa y LLM para asistencia jurídica, generación de proyectos de resoluciones y 
+estructuración de conocimiento institucional. 
+b. Visión por Computadora y Reconocimiento Óptico de Caracteres (OCR) para automatizar 
+el procesamiento de expedientes y documentos heterogéneos. 
+c. Machine Learning analítico y estadístico para supervisión basada en riesgos, análisis 
+predictivo y gestión de recursos naturales. 
+d. PLN para convertir décadas de jurisprudencia y normativa en conocimiento accesible y 
+accionable. 
+ 
+Las soluciones basadas en IA presentadas cumplen dos funciones fundamentales dentro del 
+proceso de transformación digital de las entidades públicas: 
+ 
+1. Optimización operativa y regulatoria : Reducen tiempos, estandarizan procesos, 
+fortalecen la supervisión basada en riesgos y elevan la calidad técnica de las decisiones 
+públicas. 
+2. Democratización del conocimiento y mejora del servicio público : Facilitan el acceso a 
+información compleja, fortalecen la transparencia y mejoran la oportunidad de respuesta 
+al ciudadano. 
+ 
+Finalmente, más allá de la eficiencia, el valor transformador radica en que estas herramientas 
+permiten que el funcionario y servidor público dedique más tiempo al análisis crítico y menos a 
+tareas repetitivas.  
+ 
+III. MARCO ESTRATÉGICO 
+ 
+3.1. Visión 
+ 
+Al 2030, el Perú aprovechará el potencial transformador de la inteligencia artificial para fortalecer 
+sus capacidades nacionales42, promoviendo una sociedad más inclusiva, productiva, competitiva 
+y sostenible, que lidere en la región la investigación, la innovación y la adopción ética de la IA, 
+garantizando el respeto a los derechos humanos, la equidad social y la protección del medi o 
+ 
+42 Se entiende por capacidad nacional a “(…) la aptitud o suficiencia que tiene la Nación de utilizar los recursos tangibles e i ntangibles, infraestructuras 
+y sistemas para satisfacer sus necesidades vitales, como: salud, integridad física, seguridad, bienest ar social y económico de la población, servicios 
+públicos, así como el eficaz funcionamiento de las instituciones del Estado y la administración pública, con el fin de alcanz ar y mantener sus objetivos 
+nacionales.”, de conformidad al numeral 3.2 del artículo 3 del Reglamento para la Identificación, Evaluación y Gestión de Riesgos de los Activos Críticos 
+Nacionales (ACN), aprobado mediante Decreto Supremo Nº 106 -2017-PCM. 
+===== PAGE 45 =====
+ 
+ 
+45 
+ 
+ambiente, así como la consolidación de un entorno de confianza ciudadana en el uso de estas 
+tecnologías.  
+ 
+Esta visión refleja el compromiso de consolidar un ecosistema de inteligencia artificial que genere 
+valor público, mejore la vida de los ciudadanos y contribuya al desarrollo sostenible del país, 
+asegurando un desarrollo, implementación y uso ético, transp arente, seguro y centrado en las 
+personas, integrando la productividad, la innovación y la transformación de los servicios públicos 
+como pilares del progreso nacional. 
+ 
+La ENIA orienta este propósito mediante ejes estratégicos y líneas de acción que buscan iniciar 
+el tránsito de un gobierno digital a un gobierno inteligente, mejorar la calidad de vida de l os 
+ciudadanos, reducir brechas sociales y territoriales, transformar digitalmente el Estado y elevar 
+la competitividad y productividad de las empresas, incluyendo a las micro y pequeñas empresas 
+de todo el país. 
+ 
+3.2. Misión 
+ 
+La misión de la ENIA es constituirse en un instrumento de gobierno que permitirá d irigir y 
+supervisar el gobierno y gestión de la inteligencia artificial a nivel nacional que asegure su uso 
+estratégico y eficiente en el sector público y sociedad. 
+ 
+3.3. Principios rectores 
+ 
+La ENIA se desarrolla considerando los principios establecidos en la Ley de Gobierno Digital, Ley 
+del Sistema Nacional de Transformación Digital, Ley del Marco de Confianza Digital y la Ley de 
+Inteligencia Artificial; incluyendo sus respectivos reglamentos. 
+ 
+3.4. Objetivo estratégico 
+ 
+La ENIA tiene como objetivo estratégico “ Desarrollar y fortalecer el gobierno y gestión de la 
+inteligencia artificial a nivel nacional, promoviendo con ello, su uso inclusivo, seguro y ético que 
+impulse la innovación digital, fortalezca las capacidades humanas y promueva la eficiencia y 
+eficacia en el sector público, privado, académico y la sociedad civil, garantizando el respeto de 
+===== PAGE 46 =====
+ 
+ 
+46 
+ 
+los derechos humanos, la transparencia, la privacidad, la seguridad, contribuyendo al desarrollo 
+de las capacidades nacionales, productividad y competitividad del país”. 
+ 
+Para alcanzar dicho objetivo, la ENIA plantea cuatro (04) objetivos específicos: 
+ 
+1. Fortalecer la gobernanza de la inteligencia artificial en el Perú mediante la adopción de 
+estándares internacionales que promuevan el desarrollo de sistemas seguros, éticos y 
+transparentes. 
+2. Fortalecer el talento humano mediante el desarrollo de capacidades digitales orientadas 
+al uso de la inteligencia artificial 
+3. Impulsar la adopción estratégica de la inteligencia artificial en el Perú, promoviendo la 
+innovación, el emprendimiento y el desarrollo de soluciones de impacto. 
+4. Consolidar al Perú en el uso estratégico de inteligencia artificial, fortaleciendo la 
+cooperación internacional, la innovación sostenible y la participación ciudadana en su 
+gobernanza. 
+ 
+IV. NIVELES Y ROLES DE GOBIERNO Y GESTIÓN DE LA INTELIGENCIA ARTIFICIAL 
+ 
+4.1. Roles clave para el gobierno y gestión de inteligencia artificial 
+ 
+El marco normativo peruano establece un  arreglo institucional para el gobierno y gestión de la 
+inteligencia artificial en el país . Dicho arreglo sigue un enfoque de "Todo el Gobierno" ("Whole -
+of-Government"), garantizando la coordinación transversal y la alineación de las políticas y 
+regulación en materia de IA. 
+ 
+Roles para la Dirección Política y Estrategia Nacional 
+ 
+Conformado por las máximas instancias de la política y estratégica digital del país, responsables 
+de definir la visión país, emitir la normativa rectora y articular la decisión política -estratégica de 
+carácter multisectorial en materia de IA. 
+ 
+Tabla 4: Roles para la dirección de política y estratégica nacional de inteligencia artificial 
+Rol Clave Función Principal 
+Comité de Alto Nivel por un Órgano político-estratégico encargado de la articulación multisectorial 
+===== PAGE 47 =====
+ 
+ 
+47 
+ 
+Perú Digital, Innovador y 
+Competitivo. 
+entre el Estado, el sector privado, la sociedad civil y la academia, para el 
+impulso, desarrollo y consolidación de las materias del SNTD y de una 
+sociedad digital43. 
+PCM, a través de la SGTD. Es la Autoridad Nacional Técnico -Normativa responsable de dirigir, 
+evaluar y supervisar el uso y la promoción del desarrollo de la inteligencia 
+artificial y las tecnologías emergentes, en su calidad de ente rector del 
+SNTD44. Sus funciones principales incluyen: 
+- Normatividad: Aprobar lineamientos, estándares, guías, entre otras 
+disposiciones normativas complementarias para el desarrollo, implementación 
+y uso de la IA45. 
+- Supervisión: Realiza las gestiones conducentes para hacer  efectiva la 
+responsabilidad de los funcionarios de las entidades de la Administración 
+Pública ante el incumplimiento en la implementación del presente Reglamento, 
+para lo cual reporta a la Contraloría General de la República, para las acciones 
+correspondientes.46. 
+- Monitoreo y evaluación de Riesgos: Monitorear y evaluar el uso de sistemas 
+basados en inteligencia artificial, específicamente aquellos de riesgo indebido y 
+alto riesgo, a través del Centro Nacional de Seguridad Digital47. 
+Fuente: Desarrollo de la Subsecretaria de Políticas y Regulación Digital 
+ 
+Roles para la articulación, regulación y supervisión de inteligencia artificial 
+ 
+Este nivel agrupa a las entidades públicas responsables de generar un entorno habilitante 
+basado en la confianza y la competitividad. Su función es armonizar el desarrollo tecnológico con 
+la protección de los derechos fundamentales, asegurar la calidad técnica de las soluciones, 
+fomentar la investigación y liderar la integración estratégica del Perú en la agenda digital global 
+sobre IA. 
+ 
+ 
+ 
+43 Decreto Supremo N° 157-2021-PCM, Decreto Supremo que aprueba el Reglamento del Decreto de Urgencia N° 006 -2020, Decreto de Urgencia que 
+crea el Sistema Nacional de Transformación Digital. Artículo 8, numeral 8.1 
+44 Ley N° 31814, Ley que promueve el uso de la inteligencia artificial en favor del desarrollo económico y social del país. Artí culo 4: “La Presidencia del 
+Consejo de Ministros, a través de la Secretaría de Gobierno y Transformación Digital, en su calidad de ente rector del Sistem a Nacional de 
+Transformación Digital, es la autoridad técnico-normativa a nivel nacional, responsable de dirigir, evaluar y supervisar el uso y la promoción del desarrollo 
+de la inteligencia artificial y las tecnologías emergentes ”. 
+45 Reglamento de la Ley N° 31814, Ley que promueve el uso de la inteligencia artificial en favor del desarrollo económico y soci al del país, aprobado 
+por Decreto Supremo N° 115 -2025-PCM. Artículo 8, literal b): “Aprobar lineamientos, estándares, guías, entre otras disposiciones normativas 
+complementarias para el desarrollo, implementación y uso de la IA ”. 
+46 Ibid., Artículo 8, literal g) y Artículo 34, numeral 34.1 
+47 Ibid., Artículo 35: La SGTD, a través de la Subsecretaría de Tecnologías y Seguridad Digital (SSTSD), que administra el Centro Nacional de Seguridad 
+Digital (CNSD), realiza acciones de monitoreo, con un enfoque preventivo, sobre el desarrollo e implementación de sistemas ba sados en IA, 
+consideradas de uso indebido y riesgo alto. 
+===== PAGE 48 =====
+ 
+ 
+48 
+ 
+Tabla 5: Roles para la regulación, supervisión y articulación estratégica 
+Rol Clave Función Principal 
+Ministerio de Relaciones 
+Exteriores  
+En su calidad de responsable de la diplomacia digital o ciber-diplomacia, 
+actúa como el aliado estratégico para proyectar los intereses nacionales  
+en materia de IA en la Agenda Digital Global.  
+Su función es gestionar la adhesión a tratados internacionales, liderar la 
+negociación de instrumentos multilaterales sobre IA y facilitar la 
+cooperación técnica transfronteriza, aprovechando las oportunidades y 
+gestionando los riesgos del entorno internacional en materia digital. 
+Autoridad Nacional de 
+Protección de Datos 
+Personales del Ministerio de 
+Justicia y Derechos Humanos  
+Norma, dirige, supervisa y evalúa la materia de protección de datos 
+personales en el entorno digital. En materia de IA: 
+- Supervisa y evalúa el cumplimiento de la normativa sobre protección de 
+datos personales y privacidad 48 en el desarrollo, entrenamiento y uso 
+de sistemas basados en IA.  
+- Inicia fiscalizaciones, de oficio o por denuncia de parte, ante la presunta 
+afectación de datos personales 49. 
+Instituto Nacional de Defensa 
+de la Competencia y de la 
+Protección de la Propiedad 
+Intelectual  
+En su calidad de Autoridad Nacional de Protección del Consumidor 50 es 
+responsable de n ormar, dirig ir, supervisa r y eval uar la materia de 
+protección al consumidor en el entorno digital.  En materia de inteligencia 
+artificial:  
+- Supervisa el cumplimiento de las normas sobre protección al 
+consumidor y velar por la idoneidad de los bienes y servicios que utilizan 
+inteligencia artificial, en función de la información brindada a los 
+consumidores.51.  
+- Atiende denuncias de personas afectadas negativamente por sistemas 
+basados en inteligencia artificial en relaciones de consumo.  
+ 
+48 Decreto de Urgencia N° 007-2020, Decreto de Urgencia que aprueba el Marco de Confianza Digital y dispone medidas para su fortalecimiento. Artículo 
+4, numeral 4.2, literal a): “Protección de datos personales y transparencia. - El Ministerio de Justicia y De rechos Humanos (MINJUSDH), quien ejerce 
+las autoridades nacionales de Transparencia, Acceso a la Información Pública y Protección de Datos Personales, en el marco de  sus funciones y 
+competencias, norma, dirige, supervisa y evalúa la materia de transparenci a y protección de datos personales”. 
+49 Reglamento de la Ley N° 31814, Ley que promueve el uso de la inteligencia artificial en favor del desarrollo económico y soci al del país, aprobado 
+por Decreto Supremo N° 115-2025-PCM. Artículo 36, numeral 36.2: “Las personas que se consideren afectadas neg ativamente por sistemas basados 
+en IA pueden comunicar los hechos o denunciar, según sea el caso, a las siguientes entidades de la Administración Pública: In stituto Nacional de 
+Defensa de la Competencia y de la Protección de la Propiedad Intelectual (INDEC OPI), División de Investigación de Ciberdelincuencia, Autoridad 
+Nacional de Protección de Datos Personales (ANPDP) del Ministerio de Justicia y Derechos Humanos u otras entidades en el ámbi to de sus 
+competencias”. 
+50 Decreto de Urgencia N° 007-2020, Decreto de Urgencia que aprueba el Marco de Confianza Digital y dispone medidas para su fortalecimiento. Artículo 
+4, numeral 4.2, literal b): “Protección del consumidor. - El Instituto Nacional de Defensa de la Competencia y de la Protección de la Propiedad Intelectual 
+(INDECOPI), en el marco de sus funciones y competencias, norma, dirige, supervisa y evalúa la materia de protección al consum idor”. 
+51 Ley N° 29733, Ley de Protección de Datos Personales. Sétima disposición complementaria final: “Sin perjuicio de ello, en materia de infracción a los 
+derechos de los consumidores en general mediante la prestación de los servicios e información brindados por las Cepirs o similares, en el marco de las 
+relaciones de consumo, son aplicables las normas so bre protección al consumidor, siendo el ente competente de manera exclusiva y excluyente para 
+la supervisión de su cumplimiento la Comisión de Protección al Consumidor del Instituto Nacional de Defensa de la Competencia  y de la Protección de 
+la Propiedad Intelectual (Indecopi), la que debe velar por la idoneidad de los bienes y servicios en función de la información brindada a los consumidores”. 
+===== PAGE 49 =====
+ 
+ 
+49 
+ 
+- Vigila las prácticas de competencia desleal o afectación a la libre 
+competencia mediante el uso de algoritmos. 
+INACAL Es el rector y máxima autoridad técnico-normativa del Sistema Nacional 
+para la Calidad. En materia de inteligencia artificial, articula con la SGTD 
+la formulación de Normas Técnicas Peruanas (NTP) que adopten u 
+homologuen estándares internacionales (como la ISO/IEC 42001) para 
+la gestión, riesgos y calidad de los sistemas basados de inteligencia 
+artificial, los cuales resultan idóneos para las condiciones vigentes en el 
+país52. 
+El CONCYTEC (Ente Rector 
+del SINACTI) 
+En su calidad de ente rector del Sistema Nacional de Ciencia, Tecnología 
+e Innovación (SINACTI): 
+- Articula con la SGTD  acciones e iniciativas  para promover las 
+actividades científicas, tecnológicas y de innovación  en inteligencia 
+artificial. Sus funciones incluyen.  
+a. Promover el financiamiento de proyectos de investigación, 
+desarrollo e innovación en inteligencia artificial.  
+b. Fomentar la formación de capital humano especializado 
+(investigadores) en inteligencia artificial. Impulsar la creación de 
+grupos de investigación y la transferencia tecnológica hacia los 
+sectores productivos53. 
+PRODUCE 
+A través de PROINNÓVATE 
+y programas conexos 
+Fomento Productivo y Empresarial de la IA 
+Articula con la SGTD para impulsar el uso y desarrollo de la IA en el 
+sector empresarial. Sus funciones incluyen: 
+- Financiamiento: Promueve mecanismos de financiamiento y apoyo para la 
+adopción de la IA en las Micro, Pequeñas y Medianas Empresas (MIPYME) y el 
+desarrollo de IA en emprendimientos innovadores (Startups).  
+- Infraestructura: Promueve la creación de laboratorios y áreas de investigación, 
+desarrollo e innovación tecnológica en organizaciones del sector privado para 
+facilitar el desarrollo tecnológico54. 
+- Digitalización Empresarial: Fortalece la Red de Centros de Transformación 
+ 
+52 Reglamento de la Ley N° 31814, Ley que promueve el uso de la inteligencia artificial en favor del desarrollo económico y soci al del país, aprobado 
+por Decreto Supremo N° 115 -2025-PCM. Artículo 20, numeral 20.2: “La SGTD, articula con el INACAL, la aprobaci ón de Normas Técnicas Peruanas 
+que adopten estándares técnicos mediante los cuales opere una efectiva transmisión de conocimientos en IA y que resulten idóneos para las condiciones 
+vigentes en el país, incluyendo aquellos referidos a la gestión y la implem entación responsable de sistemas basados en IA”.  
+53 Ibid., Artículo 18, numeral 18.3: “La SGTD, articula con PRODUCE y el CONCYTEC, a fin de que promuevan mecanismos de financiamiento y apoyo 
+a las MIPYME y Emprendimientos Innovadores en el uso y adopción (en el caso de MIPYMEs) y desarrollo y adaptación (en el caso de Emprendimientos 
+Innovadores) de sistemas basados en IA, tales como el diseño y creación de instrumentos e intervenciones o la adopción y fort alecimientos de los ya 
+existentes para priorizar el financiamiento de iniciativas de uso, desarrollo o adap tación de sistemas basados en IA con impacto estratégico”. 
+54 Ibid., Artículo 16, numeral 16.3: “La SGTD, en articulación con el PRODUCE, promueven la creación de laboratorios y áreas de I+D+ i en las 
+organizaciones del sector privado para facilitar el desarrollo de tecnologías de IA” . 
+===== PAGE 50 =====
+ 
+ 
+50 
+ 
+Digital Empresarial incorporando soluciones de IA para elevar la productividad. 
+Autoridad Nacional de 
+Transparencia y Acceso a la 
+Información Pública  
+Garante de la transparencia y acceso a la información pública en el 
+entorno digital 
+Norma, dirig e, supervisa y evalúa las acciones relacionadas con la 
+materia de transparencia en el entorno digita55. 
+Fuente: Desarrollo de la Subsecretaría de Políticas y Regulación Digital 
+ 
+Roles para el Gobierno y Gestión de la inteligencia artificial a nivel Institucional 
+ 
+Este nivel agrupa a los responsables de la toma de decisiones estratégicas, la implementación 
+técnica y el cumplimiento normativo dentro de cada entidad pública. Su función es garantizar que 
+la adopción de la IA se realice alineada a los objetivos institucionales,  política de inteligencia 
+artificial institucional y cumpliendo con los estándares de seguridad, ética y protección de datos. 
+ 
+Tabla 6. Roles para el Gobierno y Gestión Institucional 
+Rol Clave Función Principal 
+Titular de la entidad - Aprobar y supervisar la política institucional del uso seguro, responsable 
+y ético de la IA56. 
+Comité de Gobierno y 
+Transformación Digital 
+Máximo Órgano de Gobierno Digital Institucional 
+Es responsable de liderar, dirigir, evaluar y supervisar los proyectos de 
+sistemas basados en inteligencia artificial estratégicos para la entidad  
+pública, siguiendo lo dispuesto en el reglamento de la Ley de Inteligencia 
+Artificial57 y las normas vigentes en materia de gobierno, transformación, 
+confianza digital e inteligencia artificial del SNTD. Sus obligaciones 
+incluyen:  
+- Aprobar una Política institucional del uso seguro, responsable y ético de 
+los sistemas basados en IA, que contenga como mínimo, los principios 
+establecidos en el Reglamento  de la Ley de Inteligencia Artificial , para 
+ 
+55 Decreto Supremo N° 126-2025-PCM, Decreto Supremo que aprueba el Reglamento del Decreto de Urgencia N° 007 -2020, Decreto de Urgencia que 
+aprueba el Marco de Confianza Digital y dispone medidas para su fortalecimiento. Artículo 6, numeral 6.1, literal a)  
+56 Ibid., Artículo 28, numeral 28.1: “Aprobar una Política institucional del uso seguro, responsable y ético de los sistemas basados en IA, que contenga 
+como mínimo, los principios establecidos en el presente Reglamento, para asegurar su desarrollo, implementación y uso bajo un enfoque en la protección 
+de los derechos fundamentales y el bienestar social”. 
+57 Reglamento de la Ley N° 31814, Ley que promueve el uso de la inteligencia artificial en favor del desarrollo económico y soci al del país, aprobado 
+por Decreto Supremo N° 115 -2025-PCM. Artículo 9, numeral 9.3: “Los Comités de Gobierno y Transformación Digital (CGTD) de las entidades de la 
+Administración Pública son responsables de liderar, dirigir, evaluar y supervisar los proyectos de sistemas basados en IA est ratégicos para la entidad,  
+siguiendo lo dispuesto en el presente Reglamento y las normas vigentes en materia de gobierno y transformación digital, y otr as complementarias que 
+emita la SGTD de la PCM”. 
+===== PAGE 51 =====
+ 
+ 
+51 
+ 
+asegurar su desarrollo, implementación y uso bajo un enfoque en la 
+protección de los derechos fundamentales y el bienestar social 58. 
+- Incluir los proyectos de sistemas basados en IA en su Plan de Gobierno 
+Digital 59. 
+- Conformar equipos técnicos de trabajo multidisciplinarios, en base a la 
+necesidad y complejidad de la materia o problema público a evaluar, 
+para el desarrollo o uso de un sistema basado en IA 60. 
+Líder de Gobierno y 
+Transformación Digital 
+Articulador Estratégico  
+- Miembro del Comité responsable de articular la implementación de las 
+iniciativas y proyectos priorizados por este, coordinando con los 
+responsables de las unidades de organización y dueños de procesos 
+de la entidad. 
+- Actúa como el nexo oficial entre la alta dirección y los equipos técnicos 
+para asegurar el cumplimiento del Sistema Nacional de Transformación 
+Digital. 
+- Responsable de articular la implementación de iniciativas y proyectos 
+priorizados por el Comité de Gobierno y Transformación Digital. 
+Oficial de Inteligencia Artificial  Es el rol responsable de identificar, diseñar y planificar casos de uso y 
+soluciones basadas en inteligencia artificial que se puedan integrar en 
+los procesos y servicios de una entidad pública; asimismo es responsable 
+de supervisar estratégicamente su eficiente y eficaz ejecución, conforme 
+a su contexto institucional y/o sectorial, las necesidades de los 
+ciudadanos y requerimientos identificados en el marco de sus 
+competencias.  
+Es responsable de formular y proponer el Plan de Acción de Inteligencia 
+Artificial asegurando su integración al Plan de Gobierno Digital.  
+Reporta los avances al Comité de Gobierno y Transformación Digital. 
+Oficial de Gobierno de Datos  Es el rol responsable de coordinar la implementación de las políticas, 
+normas y directivas vinculadas a gobierno de datos; coordina y promueve 
+las condiciones habilitantes para la implementación del Plan de Acción 
+de Inteligencia Artificial en la entidad pública. 
+ 
+58 Ibid., Artículo 28, numeral 28.1: “Aprobar una Política institucional del uso seguro, responsable y ético de los sistemas basados en IA, que contenga 
+como mínimo, los principios establecidos en el presente Reglamento, para asegurar su desarrollo, implementación y uso bajo un enfoque en la protección 
+de los derechos fundamentales y el bienestar social”. 
+59 Ibid., Artículo 28, numeral 28.10: “Incluir los proyectos de sistemas basados en IA en su Plan de Gobierno Digital (PGD)”. 
+60 28.3 Conformar equipos técnicos de trabajo multidisciplinarios, en base a la necesidad y complejidad de la materia o problema público a evaluar, para 
+el desarrollo o uso de un sistema basado en IA.  
+===== PAGE 52 =====
+ 
+ 
+52 
+ 
+Oficial de Seguridad y 
+Confianza Digital 
+Es el rol responsable de coordinar la implementación de las políticas, 
+normas y directivas vinculadas a seguridad digital; incluyendo las 
+relacionadas a la ciberseguridad o seguridad digital de soluciones 
+basadas en inteligencia artificial.  
+Oficial de Datos Personales  Es la persona designada por el titular de banco de datos personales, 
+responsable o encargado del tratamiento, para la verificación, 
+asesoramiento e implementación del cumplimiento del régimen jurídico 
+sobre protección de datos personales; incluyendo aquell os vinculados 
+con el diseño, desarrollo, implementación y uso de soluciones basadas 
+de inteligencia artificial. 
+Dueños de los Procesos o 
+responsables de Unidades de 
+Organización 
+Son los responsables de las unidades orgánicas (ej. Logística, RRHH, 
+Presupuesto) donde se originan los datos. Según el artículo 68 del 
+Reglamento de la Ley de Gobierno Digital, sus funciones son 61: 
+- Son legalmente los propietarios de los datos que están bajo su 
+responsabilidad y ámbito funcional 
+- Se encargan de cumplir con los estándares de calidad que aplican a sus 
+datos, siendo esto crítico para evitar sesgos en la inteligencia artificial. 
+- Son responsables de asegurar que los datos de su área cumplan con la 
+regulación vigente antes de ser procesados 
+- Coordinan con el OIA y el Oficia l de Gobierno de Datos toda iniciativa 
+de mejora en sus procesos basada en el uso de inteligencia artificial.  
+Fuente: Desarrollo de la Subsecretaría de Políticas y Regulación Digital 
+ 
+ 
+4.2. Instrumentos legislativos, estratégicos y técnicos para el  gobierno y gestión de la 
+inteligencia artificial 
+ 
+Los instrumentos legislativos y políticos para el gobierno y gestión de la inteligencia artificial son 
+los mecanismos técnicos, normativos y operativos que regulan y norman la inteligencia artificial 
+a nivel nacional: 
+ 
+ 
+ 
+ 
+61 Decreto Supremo N° 029-2021-PCM, Decreto Supremo que aprueba el Reglamento del Decreto Legislativo N° 1412, Decreto Legislativo que aprueba 
+la Ley de Gobierno Digital, y establece disposiciones sobre las condiciones, requisitos y uso de las tecnologías y medios electrónicos en el procedimiento 
+administrativo. Artículo 68, numeral 68.5: “Los dueños de los procesos o en su defecto los responsables de las unidades de or ganización de la entidad 
+son los propietarios de los datos que están bajo su responsabilidad , en cumplimiento de sus funciones o responsabilidades, y se encargan de cumplir 
+con la regulación y los estándares de calidad que les aplican, así como coordinar con el Oficial de Gobierno de Datos toda in iciativa de mejora en su 
+proceso basada en datos”. 
+===== PAGE 53 =====
+ 
+ 
+53 
+ 
+Instrumentos legislativos y estratégicos  
+ 
+a. Ley de Inteligencia Artificial: instrumento legislativo primario que declara de interés 
+nacional el desarrollo de la inteligencia artificial, define los principios rectores y designa 
+a la PCM-SGTD como la Autoridad Nacional competente. 
+b. Reglamento de la Ley de Inteligencia Artificial : instrumento reglamentario que 
+operacionaliza la Ley. Establece las obligaciones específicas para las entidades 
+públicas, clasifica los riesgos de la inteligencia artificial y regula el funcionamiento de 
+los centros de infraestructura. 
+c. Política Nacional de Transformación Digital: Instrumento marco que operacionaliza 
+los objetivos nacionales, donde la inteligencia artificial es un componente transversal 
+para la generación de valor público. 
+d. ENIA: Instrumento estratégico que establece la visión, principios, objetivos prioritarios 
+y la hoja de ruta para el desarrollo del ecosistema de inteligencia artificial. 
+e. ENGD: Instrumento estratégico habilitador que garantiza la disponibilidad de datos de 
+calidad e infraestructura para el entrenamiento de modelos de inteligencia artificial. 
+ 
+Instrumentos Operativos y de Infraestructura  
+ 
+a. Centro Nacional de Innovación Digital e Inteligencia Artificial:  Espacio físico y 
+digital que impulsa las acciones para el despliegue y uso de las tecnologías 
+emergentes, en especial la inteligencia artificial . Es el instrumento creado para 
+fortalecer la confianza digital y la innovación62. Actúa como el centro especializado para 
+impulsar el desarrollo y uso de tecnologías emergentes, siendo reconocido formalmente 
+como un actor clave en el reglamento de la Ley de Inteligencia Artificial63. 
+b. Centro Nacional de Datos:  Espacio físico y digita l que permite facilitar el 
+procesamiento, visualización y análisis avanzado de datos para impulsar la 
+transformación digital. Su gestión incluye la priorización de proyectos transversales que 
+usen servicios de analítica avanzada, inteligencia artificial y a prendizaje de máquinas 
+(Machine Learning). 
+ 
+62 Decreto Supremo N° 157-2021-PCM, Decreto Supremo que aprueba el Reglamento del Decreto de Urgencia N° 006 -2020, Decreto de Urgencia que 
+crea el Sistema Nacional de Transformación Digital. Artículo 18, numeral 18.1, literal c): “Los instrumentos para fortalecer la confianza digital, en el marco 
+del Sistema Nacional de Transformación Digital, son: (…) c) El Centro Nacional de Innovación Digital e Inteligencia Artificial” 
+63 Reglamento de la Ley N° 31814, Ley que promueve el uso de la inteligencia artificial en favor del desarrollo económico y soci al del país, aprobado 
+por Decreto Supremo N° 115-2025-PCM. Artículo 10, numeral 10.1, literal f): “Son instrumentos para la promoción, desarrollo, implementación y uso de 
+la IA, de manera enunciativa más no limitativa: (…) f) El Centro Nacional de Innovación Digital e Inteligencia Artificial (CNIDIA)”.  
+===== PAGE 54 =====
+ 
+ 
+54 
+ 
+c. Laboratorio de Gobierno y Transformación Digital: Es el mecanismo de gobernanza 
+e innovación abierta para co -crear, producir, innovar, prototipar y diseñar plataformas 
+digitales, soluciones tecnológicas y servicios digitales con las entidades públicas, el uso 
+de tecnologías emergentes, disruptivas y el imp ulso de una sociedad digital, de la 
+información y el conocimiento con la colaboración de la academia, el sector privado, la 
+sociedad civil y los ciudadanos64.  
+d. Centro Nacional de Seguridad Digital: Plataforma digital que gestiona, dirige, articula 
+y supervisa la operación de la seguridad digital a nivel nacional 65. En el marco de la 
+gobernanza de la inteligencia artificial, su función principal es monitorear y gestionar 
+los riesgos asociados al desarrollo e implementación de sistemas basados en IA y 
+gestionar cualquier incidente que afecte la seguridad de los algoritmos , modelos o la 
+infraestructura de datos, garantizando un entorno digital confiable66.  
+e. Plataforma Nacional de Inteligencia Artificial: Es la plataforma que permite diseñar, 
+implementar y desplegar soluciones basadas en IA y, al mismo tiempo servir de 
+repositorio central de datos, modelos y algoritmos de IA en código abierto y 
+componentes reutilizables. 
+f. Catálogo Nacional de Conjuntos de Datos  y Modelos para Inteligencia Artificial  
+(Catálogo IA): Es un componente de la Plataforma Nacional de Inteligencia Artificial 
+que se constituye en el repositorio central de algoritmos de IA en código abierto y 
+componentes reutilizables. Pone a disposición de las entidades públicas datos o 
+conjunto de datos multimodal,  modelos, librerías , algoritmos  y códigos fuentes 
+auditados por la SGTD. Su objetivo es acelerar el desarrollo de soluciones y garantizar 
+que el software público cumpla con estándares establecidos.  
+ 
+ 
+ 
+ 
+ 
+64 Decreto Supremo N° 029-2021-PCM, Decreto Supremo que aprueba el Reglamento del Decreto Legislativo N° 1412, Decreto Legislativo que aprueba 
+la Ley de Gobierno Digital, y establece disposiciones sobre las condiciones, requisitos y uso de las tecnologías y medios electrónicos en el procedimiento 
+administrativo. Artículo 4, numeral 4.3. 
+65 Decreto de Urgencia N° 007-2020, Decreto de Urgencia que aprueba el Marco de Confianza Digital y dispone medidas para su fortalecimiento. Artículo 
+7, numeral 7.1: “ (…) plataforma digital que gestiona, dirige, articula y supervisa la operación, educación, promoción, colaboración y cooperación de la 
+Seguridad Digital a nivel nacional como componente integrante de la seguridad nacional, a fin de fortalecer la confianza digi tal”. 
+66 Reglamento de la Ley N° 31814, Ley que promueve el uso de la inteligencia artificial en favor del desarrollo económico y socia l del país, aprobado 
+por Decreto Supremo N° 115 -2025-PCM. Artículo 35: “La SGTD, a través de la Subsecretaría de Tecnologías y Segu ridad Digital (SSTSD), que 
+administra el Centro Nacional de Seguridad Digital (CNSD), realiza acciones de monitoreo, con un enfoque preventivo, sobre el  desarrollo e 
+implementación de sistemas basados en IA, consideradas de uso indebido y riesgo alto (...)” 
+ 
+===== PAGE 55 =====
+ 
+ 
+55 
+ 
+Instrumentos de Gobierno y Gestión de la IA a nivel Institucional  
+ 
+a. Política Institucional de uso seguro, responsable y ético de la IA : Documento 
+aprobado por el titular de la entidad que define los lineamientos internos para el uso 
+seguro, responsable y ético de la IA67. 
+b. Plan de Gobierno Digital: Es el instrumento oficial mediante el cual las entidades de 
+la Administración Pública gestionan y planifican su proceso de transformación digital. 
+En el marco del ecosistema de inteligencia artificial, las entidades incluyen los 
+proyectos de sistemas basados en esta tecnología dentro de su P lan de Gobierno 
+Digital68. Para operativizar este mandato, las entidades elaboran un Plan de Acción de 
+Inteligencia Artificial, el cual se integra formalmente como parte del Portafolio de 
+Proyectos del Plan de Gobierno Digital , previa validación del Comité de Gobierno y 
+Transformación Digital. 
+c. Plan de Acción de Inteligencia Artificial: Instrumento de planificación específico con 
+un horizonte mínimo de tres (3) años. Aunque forma parte del portafolio del Plan de 
+Gobierno Digital, es un documento que debe contener: 
+- Diagnóstico de la situación de la IA en la entidad (brechas, datos, capacidades). 
+- Objetivos específicos alineados a la ENIA.  
+- Proyectos priorizados con cronograma y presupuesto. 
+ 
+Instrumentos de normalización y estandarización  
+ 
+La ENIA considera que una adopción de estándares y normas técnicas permitirá inserción de los 
+procesos y servicios provistos por entidades públicas y organizaciones del sector privado en la 
+cadena de valor global, por lo tanto, la ENIA promueve la adopción de las siguientes normas 
+técnicas, marcos de referencia o mejores prácticas en el gobierno y gestión de la IA: 
+ 
+a. NTP - ISO/IEC 42001:2025 (Sistema de Gestión de IA): Estándar técnico de adopción 
+obligatoria para las entidades públicas que desarrollen o usen IA69. 
+ 
+67 Ibid., Artículo 28, numeral 28.1: “Aprobar una Política institucional del uso seguro, responsable y ético de los sistemas basados en IA, que contenga 
+como mínimo, los principios establecidos en el presente Reglamento, para asegurar su desarrollo, implementación y uso bajo un enfoque en la protección 
+de los derechos fundamentales y el bienestar social”.  
+68 Ibid., Artículo 28, numeral 28.10: “Incluir los proyectos de sistemas basado en IA en su Plan de Gobierno Digital (PGD)”.  
+69 Reglamento de la Ley N° 31814, Ley que promueve el uso de la inteligencia artificial en favor del desarrollo económico y soci al del país, aprobado 
+por Decreto Supremo N° 115 -2025-PCM. Artículo 28, numeral 28.2: “Para el desarrollo de sistemas basados en I A, deben usar la NTP -ISO/IEC 
+42001:2025 Tecnología de la información. Inteligencia artificial. Sistema de gestión (SGIA)”. 
+===== PAGE 56 =====
+ 
+ 
+56 
+ 
+b. Evaluación de Impacto:  Instrumento obligatorio previo a la implementación de 
+sistemas de IA clasificados como de “alto riesgo ” (por ejemplo, salud, justicia), 
+destinado a identificar y mitigar sesgos o afectaciones a derechos fundamentales70. 
+c. Lineamientos de Transparencia  y Explicabilidad  Algorítmica: Disposiciones 
+emitidas por la SGTD para garantizar que las decisiones tomadas por IA sean 
+explicables a los ciudadanos 71. 
+d. Otras normas o guías que se adopten en el Sistema Nacional de Transformación 
+Digital. 
+ 
+V. EJES, LINEAS DE ACCIÓN Y METAS ESTRATÉGICAS 
+ 
+La ENIA busca alcanzar su visión y cumplir con sus objetivos mediante el desarrollo de acciones 
+estratégicas en cuatro (04) Ejes estratégicos que orienten las acciones del Estado hacia un 
+desarrollo, implementación y uso responsable, ético, seguro, transparente e inclusivo de la IA en 
+el Perú.  
+ 
+Los referidos Ejes, se desarrollan en  líneas de acción específicas , destinadas a resolver las 
+causas del problema público identificado, fortalecer las capacidades nacionales, fomentar la 
+innovación, el emprendimiento, y consolidar un ecosistema  nacional de IA sostenible. Su 
+implementación busca generar valor público, elevar la productividad y garantizar el bienestar de 
+los ciudadanos en el entorno digital.  
+ 
+Considerando lo anterior, se desarrollan y especifican los Ejes estratégicos de la ENIA: 
+ 
+5.1. Eje estratégico 1: Desarrollo de talento y capacidades en Inteligencia Artificial 
+Este eje estratégico tiene el propósito de operacionalizar el Objetivo Específico 2 de la ENIA, 
+orientado a “Fortalecer el talento humano mediante el desarrollo de capacidades digitales 
+orientadas al uso de la inteligencia artificial”. 
+ 
+ 
+70 Ibid., Artículo 30, numeral 30.1: “Cuando un sistema basado en IA, se considere de riesgo alto, previo al desarrollo o implementación, se debe realizar 
+un análisis de impacto a fin de identificar y minimizar los riesgos potenciales, garantizando que el sistema evite la afectación a los derechos 
+fundamentales y asegurando que no perpetúen desigualdades o sesgos”.  
+71 Ibid., Artículo 25, numeral 25.4: “La SGTD aprueba los lineamientos sobre Transparencia Algorítmica en concertación, cuando corres ponda, con las 
+entidades competentes del SNTD”. 
+===== PAGE 57 =====
+ 
+ 
+57 
+ 
+En concordancia con ello, el eje estratégico 1 se alinea con el Objetivo Prioritario 4: “Fortalecer 
+el talento digital en todas las personas” de la PNTD. Asimismo, a través de este alineamiento, la 
+ENIA contribuye al Objetivo Nacional 3 del PEDN, orientado a elevar la competitividad y 
+productividad del país mediante el aprovechamiento del capital humano, el uso intensivo de la 
+ciencia y tecnología, y la tra nsformación digital72. De manera específica, este eje impacta en el 
+Objetivo Específico 3.2, el cual busca la adecuación de la fuerza laboral a las tecnologías 
+emergentes73. De esta manera, se asegura la coherencia con la visión de desarrollo nacional, 
+focalizando los esfuerzos en cerrar la brecha de talento digital necesaria para la competitividad 
+del país. 
+ 
+Adicionalmente, permite dar cumplimiento con lo establecido en el artículo 13.1 del Reglamento 
+de la Ley de Inteligencia Artificial, aprobado mediante Decreto Supremo N° 115 -2025-PCM, el 
+mismo que señala que la SGTD promueve y articula con las entidades de la Administración 
+Pública, organizaciones de la sociedad civil, la academia y el sector privado, la identificación y 
+provisión de cursos, programas, talleres y otras modalidades formativas para crear capacidades 
+en IA, a través de la Plataforma Nacional de Talento Digital. 
+ 
+Consistente con lo anterior, la ENIA reconoce que el capital humano constituye el pilar 
+fundamental para desarrollar y consolidar un ecosistema nacional de IA inclusivo y sostenible. 
+En consecuencia, este eje busca cerrar la brecha de talento digital fortaleciendo las capacidades 
+en todas las regiones del país, garantizando que el acceso a la formación tecnológica sea 
+equitativo, descentralizado y con enfoque territorial. 
+ 
+En este marco, la ENIA, resalta el compromiso del Ministerio de Educación (MINEDU) y la ENAP 
+de la SERVIR, para crear una base sólida de capital humano capaz de liderar, aplicar y 
+transformar la IA en beneficio del desarrollo nacional, para lo cual plantean las siguientes líneas 
+de acción: 
+ 
+ 
+ 
+ 
+72 Objetivo Nacional 3 del PEDN al 2050: “Elevar los niveles de competitividad y productividad con empleo decente y en base al aprovechamiento 
+sostenible de los recursos, el capital humano, el uso intensivo de la ciencia y tecnología, y la transformación digital del p aís” 
+73 Objetivo Específico 3.2 del PEDN al 2050: “Incrementar los niveles de empleo decente, productivo y formal en el país, en base a la garantía de los 
+derechos laborales de las y los trabajadores, y con énfasis en grupos en condición de vulnerabilidad y de especial protección . Y su adecuación a las 
+tecnologías emergentes y el fortalecimiento del sistema inspectivo ” 
+===== PAGE 58 =====
+ 
+ 
+58 
+ 
+Línea de acción 1.1 Fortalecer las competencias de los docentes  de la educación 
+básica  
+ 
+El MINEDU implementará programas de fortalecimiento de capacidades dirigidos a los 
+docentes de educación básica en sus diferentes áreas de desempeño. Esta intervención 
+tiene como finalidad asegurar el aprovechamiento pedagógico de la IA con sentido crítico, 
+responsable y ético, en el marco del desarrollo e implementación del Currículo Nacional 
+de la Educación Básica (CNEB) y el cierre de la brecha digital educativa. 
+ 
+Línea de acción 1.2 Fortalecer las capacidades de los docentes de los centros de 
+educación técnico -productiva e institutos y escuelas de educación superior 
+tecnológica y artística en inteligencia artificial 
+ 
+El MINEDU conducirá el diseño e implementación de programas especializados de 
+actualización pedagógica, con énfasis en el uso de herramientas de IA Generativa (IAG). 
+Esta línea de acción parte de un diagnóstico territorial de necesidades formativas y busca 
+dotar a los docentes de institutos y escuelas de educación superior de las herramientas 
+necesarias para mejorar la empleabilidad de los estudiantes en un mercado laboral. 
+ 
+Línea de acción 1.3 Fortalecer las competencias de los servidores públicos en 
+inteligencia artificial 
+ 
+SERVIR, a través de la ENAP , diseñará y desarrollará acciones de capacitación en 
+inteligencia artificial para servidores públicos, orientadas a su aplicación en la gestión 
+pública. En ese sentido se busca capacitar a directivos y servidores públicos con las 
+competencias necesarias para utilizarla de manera responsable, así como la aplicación 
+práctica de la IA en la gestión pública. 
+ 
+Línea de acción 1.4 Implementar el Programa de Inteligencia Artificial 
+ 
+La PCM, a través de la SGTD, promoverá el desarrollo de capacidades en IA en los 
+servidores y funcionarios públicos a nivel nacional mediante capacitaciones periódicas y 
+asistencia técnica especializada procurando que puedan fortalecer sus competencias en 
+el diseño de soluciones basadas en IA.  
+===== PAGE 59 =====
+ 
+ 
+59 
+ 
+De otro lado, se establecerán espacios de diálogo y reflexión para el intercambio y 
+difusión del conocimiento sobre IA, tales como foros, seminarios o encuentros nacionales 
+e internacionales; articulando acciones con actores públicos y organizaciones del sector 
+privado. 
+ 
+5.2. Eje estratégico 2: Innovación y emprendimiento basado en inteligencia artificial 
+Este eje estratégico tiene el propósito de operacionalizar el Objetivo Específico 3 de la ENIA, 
+orientado a “Impulsar la adopción estratégica de la inteligencia artificial en el Perú, promoviendo 
+la innovación, el emprendimiento y el desarrollo de soluciones de impacto”. 
+ 
+En concordancia con ello, el eje estratégico 2 se alinea con el Objetivo Prioritario 2: “Vincular la 
+economía digital a procesos productivos sostenibles del país” de la PNTD. Asimismo, contribuye 
+al Objetivo Nacional 3 del PEDN al 2050, articulándose específicamente con el Objetivo 
+Específico 3.4, enfocado en el desarrollo productivo y sostenible de las MIPYMES74. En este 
+contexto, la ENIA impulsa la adopción de tecnologías digitales para incrementar la productividad 
+empresarial, priorizando el financiamiento de la innovación y la transferencia tecnológica hacia 
+los sectores productivos estratégicos. 
+ 
+De otro lado, este Eje promueve la adopción estratégica de la IA, impulsando proyectos de alto 
+impacto que fortalezcan la investigación, la innovación, el emprendimiento y la colaboración entre 
+sector público, privado, académico y sociedad civil. 
+ 
+Asimismo, se promoverá el aprovechamiento estratégico de herramientas de IA ya disponibles 
+en el Estado, incluyendo los diversos tipos de sistemas basados en IA: generativa, analítica, 
+interactiva y autónoma, siempre que cumplan con estándares de calidad, seguridad y ética  
+definidos por la Autoridad Nacional. Esta práctica permitirá dinamizar el aprendizaje en entornos 
+reales y escalar el uso de soluciones tecnológicas con un enfoque de eficiencia y valor público. 
+ 
+En este marco, la ENIA resalta el compromiso de PRODUCE , a través del PROINNÓVATE, 
+CONCYTEC y la PCM por fortalecer y orientar mecanismos de financiamiento para el desarrollo 
+de soluciones basadas en IA. 
+ 
+74 OE 3.4 del PEDN al 2050: “Elevar los niveles de desarrollo productivo y sostenible de las micro, pequeñas y medianas empresas, en base al fomento 
+del emprendimiento, la creatividad y la innovación, el acceso a servicios financieros y a entornos digitales habilitantes ”. 
+===== PAGE 60 =====
+ 
+ 
+60 
+ 
+Línea de acción 2.1 Fomentar proyectos de innovación en los diversos gremios  y 
+sectores productivos 
+ 
+PRODUCE, a través del PROINNÓVATE, impulsará medidas para consolidar un 
+ecosistema de IA que beneficie a las MIPYMES. Esta línea se enfoca en estructurar 
+esquemas de financiamiento (fondos concursables) para proyectos de innovación y 
+adopción tecnológica, así como en fortalecer los servicios de extensión y transferencia 
+tecnológica para elevar la productividad empresarial. Asimismo, se promoverá la 
+actualización del Modelo de Madurez Digital para incorporar variables que permitan a las 
+empresas auto diagnosticar su preparación para la IA. El mismo que estará diseñado en 
+base a estándares y marcos de referencia ampliamente reconocidos. 
+ 
+Línea de acción 2.2 Fomentar el incremento de proyectos  de investigación en 
+Inteligencia Artificial  
+ 
+El CONCYTEC, como ente rector del SINACTI, articulará los fondos de PROCIENCIA 
+para priorizar el financiamiento de proyectos de investigación, desarrollo e innovación en 
+IA. Esta intervención busca fortalecer la producción científica nacional y asegurar la 
+infraestructura habilitadora mediante el fortalecimiento de la RNIE, facilitando así la 
+transferencia de conocimientos avanzados hacia los sectores sociales y productivos. 
+ 
+En esa misma línea, CONCYTEC se compromete a fortalecer la implementación de la 
+RNIE. 
+ 
+Línea de acción 2.3 Implementar la Plataforma Nacional de Inteligencia Artificial  
+ 
+La SGTD implementará y gestionará la Plataforma Nacional de Inteligencia Artificial como 
+el instrumento central de transparencia y gobernanza. Esta línea asegura el despliegue 
+de sus dos componentes funcionales: el Módulo de casos de uso  y recursos 
+computacionales, destinado a documentar y reutilizar experiencias exitosas en el sector 
+público y proveer recursos computacionales a proyectos estratégicos para la 
+transformación digital; y el Catálogo de IA, diseñado para el registro obligatorio de datos 
+o conjuntos de datos , código empleado, métricas de rendimiento o sesgo, metadatos  y 
+===== PAGE 61 =====
+ 
+ 
+61 
+ 
+modelos que permitan facilitar el diseño de sistemas basados en  IA, garantizando la 
+rendición de cuentas, explicabilidad y la supervisión de riesgos conforme a la Ley.  
+ 
+En conjunto, este instrumento promoverá la transformación digital del Estado y el 
+fortalecimiento de la confianza de los ciudadanos en el uso de tecnologías digitales, 
+asegurando una adopción equitativa y responsable de la IA a nivel nacional. 
+ 
+Línea de acción 2.4 Gestionar la implementación del Centro Nacional de Innovación 
+Digital e Inteligencia Artificial  
+ 
+La PCM, a través de la SGTD, implementará el CNIDIA como un espacio de innovación y 
+experimentación en IA, mediante eventos y pruebas de concepto. Su función y operación 
+está estrechamente vinculado con la implementación de la Plataforma Nacional de 
+Inteligencia Artificial. 
+ 
+El CNIDIA actuará como una plataforma multisectorial de investigación, desarrollo, 
+formación y validación tecnológica, cuyas labores se desarrollarán de manera articulada 
+con el CND. Su finalidad es acelerar la adopción y experimentación de tecnologías 
+emergentes y disruptivas, incluyendo la IA; promoviendo con ello, la colaboración entre 
+entidades públicas, academia, sector privado, y  sociedad civil. En este marco, se 
+impulsará la implementación de pruebas tecnológicas de concepto. 
+ 
+Línea de acción 2.5 Promover un entorno seguro para poner a prueba soluciones 
+de IA y otras tecnologías emergentes 
+ 
+La PCM, a través de la SGTD, promoverá e impulsará la implementación de entornos de 
+experimentación y pruebas controladas “SANDBOX” tecnológicos y regulatorios para el 
+desarrollo, uso y despliegue de sistemas basados en IA 75, que permitirán probar 
+innovaciones en entornos controlados, evaluar su impacto ético, social y regulatorio, y 
+facilitar su escalamiento a soluciones reales.  
+ 
+ 
+75 Artículo 17 del Reglamento de la Ley N° 31814, Ley que promueve el uso de la inteligencia artificial en favor del desarrollo económico y social del 
+país.  
+ 
+ 
+===== PAGE 62 =====
+ 
+ 
+62 
+ 
+5.3. Eje estratégico 3: Marco ético y regulatorio de la inteligencia artificial 
+Este eje estratégico tiene el propósito de operacionalizar el Objetivo Específico 1 de la ENIA, 
+orientado a “Fortalecer la gobernanza de la inteligencia artificial en el Perú mediante la adopción 
+de estándares internacionales que promuevan el desarrollo de sistemas seguros, éticos y 
+transparentes”. 
+ 
+En concordancia con ello, el eje estratégico 3 se encuentra alineado con el Objetivo Prioritario 5: 
+“Consolidar la seguridad y confianza digital en la sociedad” de la PNTD. Asimismo, contribuye al 
+Objetivo Nacional 4 del PEDN al 2050, articulándose específicamente con el Objetivo Específico 
+4.4, orientado a garantizar el adecuado funcionamiento de la institucionalidad mediante el uso 
+intensivo de tecnologías digitales y datos76. 
+ 
+Su propósito es operacionalizar el marco legal vigente para promover un uso seguro y confiable 
+de la IA, aplicando estándares de seguridad basados en riesgos, garantizando la transparencia 
+y el respeto a los derechos fundamentales. Esto se realiza en estricta observancia del 
+ordenamiento jurídico vigente. 
+ 
+En consecuencia,  este Eje busca fortalecer la gobernanza de la IA, los mecanismos de 
+supervisión, fiscalización, y estandarización técnica que aseguren un desarrollo tecnológico 
+responsable. En este marco, se plantean las siguientes líneas de acción: 
+ 
+Línea de acción 3.1 Implementar la Norma Técnica Peruana ISO/IEC 42001 vigente  
+ 
+La SGTD promoverá la adopción obligatoria de la NTP - ISO/IEC 42001:2025 “Tecnología 
+de la información. Inteligencia artificial. Sistema de gestión ” vigente en las entidades 
+públicas que desarrollen o utilicen sistemas  basados en IA. Esta línea de acción tiene 
+como finalidad estandarizar la gobernanza interna de las organizaciones, estableciendo 
+controles para la gestión de riesgos, la transparencia y la mejora continua, garantizando 
+así un desarrollo ético y seguro conforme al ar tículo 28 del Reglamento de la Ley de 
+Inteligencia Artificial.  
+ 
+ 
+76 OE 4.4 del PEDN al 2050: “Garantizar un adecuado funcionamiento de la institucionalidad política, jurídica y social en el país, mediante el uso intensivo 
+de las tecnologías digitales y datos”. 
+===== PAGE 63 =====
+ 
+ 
+63 
+ 
+Asimismo, se articulará con el  INACAL para fomentar la acreditación de organismos de 
+certificación que validen el cumplimiento de este estándar. Concordante con ello, la SGTD 
+formulará lineamientos y medidas que permitan implementar los requisitos establecidos 
+por la NTP. 
+ 
+Asimismo, de manera articulada con el marco de seguridad y confianza digital , s e 
+reforzará la seguridad y protección de datos personales desde el diseño y se promoverá 
+una gestión de riesgos en las soluciones basadas en IA, conforme las normas técnicas 
+de seguridad de la información, desarrollo de software y gestión de riesgos. 
+ 
+Línea de acción 3.2 Elaborar y difundir normas técnicas y guías para el desarrollo, 
+implementación y uso de sistemas basados en inteligencia artificial 
+ 
+La ENIA considera que las normas técnicas y estándares contribuyen significativamente 
+con la gestión y la implementación responsable de sistemas basados en IA, tanto en las 
+entidades públicas como en las organizaciones del sector privado. 
+ 
+En esa línea, d e manera conjunta con el INACAL,  y tomando como referencia los 
+estándares internacionales se promoverá la adopción de las siguientes normas técnicas: 
+ 
+a) NTP - ISO/IEC 38507 . Tecnología de la información. Gobernanza de TI. 
+Implicaciones de gobernanza del uso de inteligencia artificial por las 
+organizaciones (1ª Edición), brinda orientación a los responsables del gobierno 
+de la IA en las organizaciones  para dirigir, supervisar y evaluar el uso actual y 
+futuro de la IA. 
+b) NTP - ISO/IEC 23894. Tecnología de la información. Inteligencia artificial. 
+Guía para la gestión de riesgos  (1ª Edición ), adopta la norma internacional 
+ISO/IEC 23894:2023 y proporciona un marco integral para identificar, analizar, 
+evaluar y tratar los riesgos durante todo el ciclo de vida de los sistemas basados 
+en IA. 
+c) NTP- ISO/IEC 42005 . Tecnología de la información. Inteligencia artificial. 
+Evaluación del impacto del sistema de IA (1ª Edición ), orienta a las 
+organizaciones en sus procesos para identificar, evaluar y documentar los 
+===== PAGE 64 =====
+ 
+ 
+64 
+ 
+impactos potenciales de los sistemas basados en IA a lo largo de su ciclo de vida, 
+fomentando la transparencia, la responsabilidad y la confianza. 
+d) NTP - ISO/IEC 42006 . Tecnología de la información. Inteligencia artificial.  
+Requisitos para los organismos que realizan auditoría y certificación de 
+sistemas de gestión de inteligencia artificial , se planea adoptar la norma 
+internacional ISO/IEC 42006:2025 con miras a establecer criterios necesarios para 
+asegurar la competencia de los organismos que auditan y certifican sistemas de 
+gestión bajo la norma ISO/IEC 42001. 
+ 
+Las precitadas normas tienen por finalidad orientar el gobierno y gestión de la IA en las 
+entidades públicas. Las organizaciones de sector privado podrán tomarlas como 
+referencia en cuanto los genera valor.   
+ 
+Línea de acción 3.3 Promover e incentivar la certificación en la NTP - ISO/IEC 42001 
+vigente 
+ 
+La ENIA impulsa la ampliación de la oferta de organismos acreditados para auditar y 
+certificar sistemas de gestión de IA, asegurando que el país cuente con capacidades 
+técnicas sólidas de supervisión y evaluación de la conformidad. Para ello, se promoverá 
+la acreditación de organismos evaluadores bajo la NTP-ISO/IEC 42001 vigente, a la par 
+que se implementará un mecanismo de incentivos y reconocimiento para fomentar que 
+las entidades públicas y privadas certifiquen sus sistemas de gestión de IA 
+ 
+La implementación de esta línea de acción se realiza en concordancia con el Reglamento 
+de la Ley de Inteligencia Artificial. Dicho marco normativo establece un modelo de gestión 
+basado en riesgos que exige, para los sistemas de alto riesgo, la realización de 
+evaluaciones de impacto, supervisión humana efectiva, trazabilidad y auditorías 
+periódicas, disponiendo además los linea mientos para la certificación y registro de 
+sistemas en el sector público conforme a la NTP  - ISO/IEC 42001:2025 y las normas 
+técnicas conexas sobre gestión de riesgos, calidad de datos y evaluación de impacto. 
+ 
+Línea de acción 3.4 Elaborar y difundir normas, lineamientos y marcos de referencia 
+para asegurar la interoperabilidad, seguridad, gobernanza de datos, escalabilidad 
+y uso ético de los datos y tecnologías digitales para el desarrollo, implementación 
+===== PAGE 65 =====
+ 
+ 
+65 
+ 
+y despliegue de sistemas basados en inteligencia artificial en los procesos y 
+servicios 
+ 
+La PCM, a través de la SGTD, emitirá normas, lineamientos y marcos de referencia para 
+asegurar la interoperabilidad, seguridad, gobernanza de datos, gestión de riesgos, 
+escalabilidad, uso ético de los datos y tecnologías digitales en el desarrollo, 
+implementación y despliegue de sistemas basados en inteligencia artificial en los 
+procesos y servicios de las entidades públicas. 
+ 
+Esta línea de acción tiene como finalidad promover la adopción de principios y códigos 
+que aseguren un uso ético de la inteligencia artificial buscando disponer de soluciones 
+basadas en inteligencia artificial centrada en la persona. 
+ 
+De otro lado, es necesario establecer marcos de referencia para evaluar objetivamente el 
+desempeño de las soluciones basadas en inteligencia artificial, usando indicadores 
+cuantitativos como cualitativos. 
+ 
+Asimismo, considerando que la calidad de datos usados para entrenar y desarrollar 
+soluciones basados en inteligencia artificial es fundamental para disponer de soluciones 
+centradas en las personas, la SGTD debe desarrollar lineamientos que permitan asegurar 
+la calidad de los datos de manera continua y sostenible. Dicho marco de referencia debe 
+incluir principios, requisitos y reglas para la recopilación, procesamiento, transferencia y 
+entrenamiento de conjuntos de datos para la inteligencia artificial.  
+ 
+Complementariamente a lo anterior, es importante que la SGTD pueda emitir 
+Lineamientos de seguridad, interoperabilidad y escalabilidad para las soluciones basadas 
+en inteligencia artificial establecidos por ISO, NIST y la OCDE.  En ese sentido, se 
+priorizarán las siguientes normas, marcos de referencia y lineamientos: 
+  
+a) Formular y aprobar marcos de referencia para la evaluación del desempeño de 
+soluciones basadas en IA implementadas en las entidades públicas. 
+b) Formular y aprobar Lineamientos para asegurar la gobernanza de datos en 
+soluciones basadas en IA. 
+c) Formular y aprobar Lineamientos para la evaluación de riesgos de la IA. 
+===== PAGE 66 =====
+ 
+ 
+66 
+ 
+d) Formular y aprobar la Arquitectura Digital para soluciones basadas en IA, la cual 
+incluye los estándares y protocolos que permitan asegurar que la infraestructura 
+digital, plataformas y servicios basados en IA  sean interoperables, seguras y 
+escalables. 
+e) Formular y aprobar Lineamientos para implementar entornos de experimentación 
+controlada para la adopción de tecnologías digitales incluyendo a la IA. 
+f) Formular y aprobar marcos de referencia de seguridad d igital para sistemas 
+basados en IA. 
+g) Formular y aprobar Lineamientos para la Evaluación de Impacto Ético en el 
+despliegue de soluciones basadas en IA. 
+h) Formular y aprobar Lineamientos para gestión de respuesta a  incidentes de 
+seguridad digital en el uso de IA. 
+i) Formular y aprobar marcos de referencia para asegurar el uso ético, transparencia 
+algorítmica y explicabilidad de las soluciones basadas en IA. 
+ 
+5.4. Eje estratégico 4: Participación ciudadana y colaboración en inteligencia artificial 
+Este eje estratégico tiene el propósito de operacionalizar el Objetivo Específico 4 de la ENIA, 
+orientado a “Consolidar al Perú en el uso estratégico de inteligencia artificial, fortaleciendo la 
+cooperación internacional, la innovación sostenible y la participación ciudadana en su 
+gobernanza”. 
+ 
+En concordancia con ello, el eje estratégico 4 se alinea con el Objetivo Prioritario 6: “Garantizar 
+el uso ético y adopción de las tecnologías exponenciales” de la PNTD.  
+ 
+Asimismo, contribuye al Objetivo Nacional 4 del PEDN al 2050, el cual busca garantizar una 
+sociedad democrática y un Estado efectivo al servicio de las personas, basándose en el diálogo 
+y la concertación nacional77. 
+ 
+La IA no reconoce fronteras; por tanto, su gobernanza requiere una visión colaborativa. Este eje 
+busca posicionar al Perú como un actor relevante en la Agenda global sobre la IA, fomentando 
+la cooperación internacional para la transferencia de conocimientos y la armonización regulatoria. 
+ 
+ 
+77 Objetivo Nacional 4 del PEDN al 2050: “Garantizar una sociedad justa, democrática, pacífica y un Estado efectivo al servicio de las personas, en base 
+al diálogo, la concertación nacional y el fortalecimiento de las instituciones ”. 
+===== PAGE 67 =====
+ 
+ 
+67 
+ 
+Simultáneamente, a nivel interno, se promueve un modelo de gobernanza participativa que 
+involucre a la sociedad civil, la academia y el sector privado en la supervisión de los sistemas de 
+IA, fortaleciendo la confianza digital y la cultura de uso responsable de la tecnología. 
+ 
+En este marco, se plantean las siguientes líneas de acción: 
+ 
+Línea de acción 4.1 Impulsar la cooperación internacional en inteligencia artificial 
+ 
+La PCM a través de la SGTD y en coordinación con el Ministerio de Relaciones Exteriores, 
+gestionara la adhesión y participación activa del Perú en los principales foros 
+internacionales sobre IA. Esta línea de acción no se limita a la participación en foros, sino 
+que busca instrumentalizar la cooperación técnica para cerrar las brechas de tecnología 
+y conocimiento en IA, fortalecer la infraestructura y el talento digital en el país.  
+ 
+Para ello, se priorizará la adhesión del Perú a estándares de alto nivel, como el “Convenio 
+Marco sobre Inteligencia Artificial, Derechos Humanos, Democracia y Estado de Derecho” 
+del Consejo de Europa, garantizando que la regulación nacional sea interoperable con los 
+mercados globales más exigentes. 
+ 
+Asimismo, se operacionalizará la cooperación mediante la suscripción de  acuerdos y 
+Memorandos de Entendimiento (Mo U) con países líderes y organismos multilaterales, 
+enfocados no solo en la regulación, sino en la transferencia de conocimiento para 
+proyectos de investigación aplicada que vinculen a universidades y empresas peruanas 
+con redes internacionales de innovación digital.  
+ 
+Línea de acción 4.2 Promover la participación ciudadana en el gobierno de la IA 
+ 
+La SGTD establecerá los canales necesarios para asegurar que la ciudadanía, la 
+sociedad civil, la academia y el sector privado tengan un rol activo y de vigilancia en el 
+ecosistema de IA. El objetivo es garantizar que las políticas y regulaciones tecnológicas 
+no sean verticales, sino que cuenten con legitimidad social y recojan las necesidades 
+reales de las personas afectadas por estas tecnologías. 
+ 
+===== PAGE 68 =====
+ 
+ 
+68 
+ 
+Para operacionalizar este enfoque participativo, la estrategia impulsa el despliegue de 
+iniciativas de sensibilización y alfabetización que empoderen a la población para una toma 
+de decisiones informada, ética y responsable frente a la tecnología. Para operativizar esta 
+línea de acción , se  propone institucionalizar un mecanismo de participación continua 
+mediante la plataforma digital "Participa Perú", garantizando no solo la recepción de 
+aportes en los procesos regulatorios, sino también el cierre del ciclo de retroalimentación 
+a través de respuestas institucionales claras. 
+ 
+Línea de acción 4.3 Promover una cultura digital para el uso ético, responsable y 
+seguro de la IA 
+ 
+Esta línea busca consolidar al Perú como una sociedad consciente de los impactos de la 
+tecnología, fomentando hábitos de consumo digital que prioricen la ética y la seguridad. 
+El objetivo es empoderar a l os ciudadanos para que interactúen con los sistemas de IA 
+de manera crítica, comprendiendo no solo sus beneficios, sino también sus riesgos 
+potenciales. 
+ 
+Para lograrlo, la ENIA se centra en desplegar sesiones de sensibilización y capacitación 
+en IA en el marco de la "Alianza por una Internet Segura". Estas iniciativas tienen la 
+finalidad de educar a la población con especial énfasis en niños, niñas, adolescentes y 
+sus familias sobre cómo prevenir el uso indebido de la tecnología, proteger su privacidad 
+y reconocer contenidos generados artificialmente que puedan afectar sus derechos o 
+seguridad. 
+ 
+VI. HOJA DE RUTA E IMPLEMENTACIÓN 
+ 
+La aplicación de esta hoja de ruta adopta un modelo de implementación escalable y diferenciado, 
+asegurando que las actividades y los plazos sean proporcionales a la madurez institucional y 
+tecnológica de las entidades, priorizando la asistencia técnica y los recursos hacia los gobiernos 
+regionales y locales para garantizar la apropiación territorial de la estrategia y el enfoque de “Todo 
+el Gobierno”. 
+ 
+ 
+===== PAGE 69 =====
+ 
+ 
+69 
+ 
+Eje estratégico 1: Desarrollo de talento y capacidades en inteligencia artificial  
+Objetivo 
+Específico 
+Líneas de acción Acciones Entidad responsable Indicador 
+Metas (los valores son acumulados al año) 
+2026 2027 2028 2029 2030 
+Fortalecer el 
+talento 
+humano 
+mediante el 
+desarrollo de 
+capacidades 
+digitales 
+orientadas al 
+uso de la 
+inteligencia 
+artificial 
+1.1 Fortalecer las 
+competencias de los 
+docentes de la 
+educación básica  
+1.1.1 Diseñar e implementar 
+acciones de capacitación 
+presenciales y virtuales dirigidas a 
+docentes para una adopción 
+responsable y aprovechamiento 
+pedagógico de la inteligencia 
+artificial. 
+MINEDU / DITE - 
+Dirección de Innovación 
+Tecnológica en 
+Educación 
+- Porcentaje de docentes capacitados en Inteligencia Artificial 
+por género respecto a la meta establecida por región. 
+2% 5% 8% 12% 15% 
+- Porcentaje de docentes capacitados con IA que promueven 
+su uso y aprovechamiento en el proceso de enseñanza 
+aprendizaje. 
+2% 5% 8% 12% 15% 
+1.1.2 Diseñar e implementar 
+recursos educativos digitales que 
+integren funcionalidades de 
+inteligencia artificial en el marco del 
+CNEB accesible a través de los 
+canales del Minedu. 
+- Porcentaje de recursos educativos diseñados e 
+implementados respecto a la meta establecida para el 
+periodo. 
+5% 10% 15% 20% 25% 
+1.2 Fortalecer las 
+capacidades de los 
+docentes de los centros 
+de educación técnico -
+productiva e institutos y 
+escuelas de educación 
+superior tecnológica y 
+artística en inteligencia 
+artificial 
+ 
+1.2.1 Elaborar el diagnóstico de 
+capacidades y necesidades 
+formativas en Inteligencia Artificial 
+Generativa. 
+MINEDU / DIGETSUPA - 
+Dirección General de 
+Educación Técnico-
+Productiva y Superior 
+Tecnológica y Artística 
+- Porcentaje de docentes evaluados en conocimiento de 
+Inteligencia Artificial Generativa 50% 100%    
+- Porcentaje de regiones que cuentan con diagnóstico 
+territorial de capacidades en Inteligencia Artificial Generativa 
+culminado. 
+50% 100%    
+1.2.2 Diseñar e implementar 
+programas de actualización 
+pedagógica en Inteligencia Artificial 
+Generativa. 
+- Número de programas formativos en Inteligencia Artificial 
+Generativa diseñados con enfoque territorial, adaptados a la 
+especialidad y necesidad del docente.  
+ 
+1 2 4 5 6 
+- Porcentaje de docentes de educación técnico-productiva y 
+superior tecnológica capacitados en el uso de Inteligencia 
+Artificial Generativa. 
+2% 5% 8% 12% 15% 
+1.2.3 Crear una comunidad de 
+práctica y red en Inteligencia Artificial 
+Generativa. 
+- Número de docentes participantes activos en la comunidad 
+de práctica en Inteligencia Artificial Generativa, distribuidos 
+por región y tipo de institución educativa. 
+100 250 450 700 1000 
+1.3 Fortalecer las 
+competencias de los 
+servidores públicos en 
+Inteligencia artificial 
+1.3.1 Diseñar y desarrollar acciones 
+de capacitación en inteligencia 
+artificial para servidores públicos, 
+orientadas a su aplicación en la 
+gestión pública. 
+ENAP/SERVIR 
+- Número de servidores públicos capacitados en Inteligencia 
+Artificial con constancia y/o certificación. 
+500 1500 3000 5000 8000 
+ 
+1.4.1 Desarrollar capacitaciones en 
+inteligencia artificial dirigidas a servidores 
+PCM / SGTD - SSPRD 
+- Número de funcionarios y servidores públicos capacitados 
+en inteligencia artificial en el marco del Programa de IA. 
+200 500 900 1400 2000 
+===== PAGE 70 =====
+ 
+ 
+70 
+ 
+1.4 Implementar el 
+Programa de 
+Inteligencia Artificial 
+públicos, orientadas a promover su uso 
+responsable, estratégico y ético en la 
+gestión pública. 
+ 
+1.4.2 Brindar asistencia técnica a las 
+entidades públicas en el diseño, desarrollo e 
+implementación de pruebas de concepto o 
+soluciones basadas en inteligencia artificial. 
+ 
+- Número de entidades públicas que reciben asistencia 
+técnica para el desarrollo de iniciativas o proyectos de 
+inteligencia artificial 
+5 10 20 30 40 
+ 
+1.4.3 Promover espacios de intercambio y 
+difusión del conocimiento sobre inteligencia 
+artificial, tales como foros, seminarios o 
+encuentros nacionales o de alcance 
+internacional 
+- Número de foros, seminarios o espacios de intercambio 
+realizados sobre inteligencia artificial con participación de 
+entidades públicas del Gobierno Nacional y actores del 
+ecosistema, como la academia, el sector privado y 
+organismos internacionales 
+2 3 4 5 6 
+ 
+ 
+ 
+  
+===== PAGE 71 =====
+ 
+ 
+71 
+ 
+Eje estratégico 2: Innovación y emprendimiento basado en inteligencia artificial 
+ 
+Objetivo  
+Específico 
+ 
+Líneas de acción  Acciones 
+Entidad 
+responsable 
+indicador 
+Metas (los valores son acumulados al año) 
+2026 2027 2028 2029 2030 
+Impulsar la 
+adopción 
+estratégica de la 
+inteligencia 
+artificial en el 
+Perú, 
+promoviendo la 
+innovación, el 
+emprendimiento 
+y el desarrollo 
+de soluciones 
+de impacto 
+ 
+2.1 Fomentar 
+proyectos de 
+innovación en los 
+diversos gremios y 
+sectores 
+productivos. 
+ 
+2.1.1 Promover proyectos de 
+innovación basados en IA en 
+sectores productivos. 
+ 
+PROINNÓVATE 
+- Número de proyectos de innovación tecnológica basados en IA 
+cofinanciados 
+ 
+0 5 15 28 43 
+ 
+2.1.2 Difundir los fondos 
+concursables de PROINNÓVATE 
+para promover el uso de la IA. 
+PROINNÓVATE 
+- Número de eventos de difusión sobre fondos concursables para 
+proyectos de IA realizados. 0 2 6 11 16 
+2.1.3 Fortalecer la oferta de 
+servicios de la Red de Centros de 
+Transformación Digital 
+Empresarial incorporando 
+soluciones basadas en IA. 
+ 
+PRODUCE 
+- Número de Centros adheridos a la Red de Centros de Transformación 
+Digital Empresarial que ofrecen al menos un servicio basado en IA. 
+ 
+9 23 44 76 124 
+- Número de micro y pequeñas empresas que incorporan soluciones de 
+IA en el marco de programas de transformación digital. 150 550 1350 2550 4750 
+PROINNÓVATE 
+- Número de micro y pequeñas empresas atendidas en programas de 
+transformación digital con IA. 3 6 9 12 18 
+2.1.4 Fortalecer el Modelo de 
+Madurez Digital Empresarial 
+incorporando, de forma 
+transversal, variables que 
+permitan evaluar las condiciones 
+que facilitan la adopción y el 
+aprovechamiento de IA en las 
+MYPEs. 
+ 
+PRODUCE 
+- Número de micro y pequeñas empresas evaluadas o auto 
+diagnosticadas mediante el Modelo de Madurez Digital Empresarial 
+actualizado, que incorpora variables relacionadas con la IA.  
+300 1000 2500 5000 8500 
+- Porcentaje de Centros adheridos a la Red de Centros de Transformación 
+Digital capacitados respecto a la aplicación del Modelo de Madurez 
+Digital Empresarial actualizado. 
+100%     
+2.1.5 Desarrollar espacios y/o 
+mecanismos de articulación entre 
+las organizaciones que 
+conforman la Red Nacional de 
+Laboratorios de Innovación 
+Digital y los Centros adheridos a 
+la Red de Centros de 
+Transformación Digital 
+Empresarial, con el propósito de 
+ 
+ 
+PRODUCE (en 
+coordinación 
+con SGTD-
+PCM) 
+- Número de espacios y/o mecanismos de articulación implementados 
+entre la Red Nacional de Laboratorios de Innovación Digital y los Centros 
+adheridos a la Red de Centros de Transformación Digital Empresarial 
+para promover la adopción estratégica de la IA. 
+1 3 6 10 15 
+===== PAGE 72 =====
+ 
+ 
+72 
+ 
+generar sinergias que impulsen la 
+adopción estratégica de la IA en 
+los gobiernos y en el sector 
+productivo. 
+ 
+ 
+ 
+2.2 Fomentar el 
+incremento de 
+proyectos de 
+investigación en 
+inteligencia artificial 
+ 
+ 
+2.2.1 Creación de un instrumento 
+de financiamiento para proyectos 
+de investigación y desarrollo en 
+IA, que pueden incluir modelos de 
+lenguajes multilingües u otros, 
+entrenados con datos locales 
+(institucional, regional, nacional). 
+ 
+  CONCYTEC 
+ 
+- Número de instrumentos de financiamiento para investigación en IA 
+publicados en el calendario del CONCYTEC 
+ 
+1 3 5 8 12 
+2.2.2 Promover proyectos de 
+investigación en IA basados en 
+cooperación internacional para 
+incentivar proyectos 
+colaborativos con otros países. 
+  CONCYTEC 
+- Número de convocatorias de investigación en IA con cooperación 
+internacional subvencionadas. 
+1 3 9 17 27 
+2.2.3 Subvención de proyectos 
+de soluciones con IA en el marco 
+de la CTI para resolver problemas 
+o desafíos prioritarios de 
+instituciones públicas, sectores, 
+gobiernos regionales o gobiernos 
+locales, a través de 
+convocatorias competitivas 
+nacionales, promo viendo el uso 
+ético de la IA para este fin. 
+   CONCYTEC 
+- Número de proyectos de soluciones con IA para el sector público 
+subvencionados 
+1 3 9 17 27 
+2.2.4 Subvención de proyectos 
+de soluciones con IA en el marco 
+de la CTI aplicada a demanda de 
+sectores productivos (empresas, 
+asociaciones) desarrollados con 
+otras empresas, universidades, 
+ministerios, instituciones públicas 
+o gobiernos regionales, a trav és 
+de convocatorias competitivas 
+nacionales, promoviendo el uso 
+ético de la IA para este fin. 
+ 
+  CONCYTEC 
+- Número de proyectos de investigación aplicada en IA para sectores 
+productivos subvencionados. 3 6 15 25 35 
+ 
+- Número de tecnologías o modelos de IA validados en entornos reales. 
+ 
+1 2 4 6 8 
+===== PAGE 73 =====
+ 
+ 
+73 
+ 
+2.2.5 Fortalecer la 
+implementación de la RNIE como 
+infraestructura de conectividad 
+avanzada que facilite el 
+desarrollo de investigación 
+científica, innovación tecnológica 
+e IA en el país. 
+CONCYTEC 
+- Porcentaje de proyectos subvencionados que emplean la RNIE y 
+generan prototipos tecnológicos respecto al total de proyectos 
+subvencionados. 
+10% 15% 25% 35% 50% 
+- Número de instituciones conectadas a la RNIE. 5 10 20 25 30 
+2.2.6 Promover el uso ético de la 
+IA en los procesos de 
+investigación. 
+CONCYTEC 
+- Número de investigadores que han recibido capacitación en el uso ético 
+de la IA para los procesos de investigación. 
+50 250 550 950 1450 
+2.2.7 Crear la red nacional de 
+investigadores en IA. 
+CONCYTEC - Número de investigadores que forman parte de la red nacional de IA. 30 60 100 150 250 
+ 
+2.3 Implementar la 
+Plataforma Nacional 
+de Inteligencia 
+Artificial  
+ 
+2.3.1 Desarrollar y mantener la 
+plataforma nacional de la IA en el 
+marco de la gobernanza de la 
+SGTD. 
+ 
+PCM – 
+SGTD/SSTSD 
+- Porcentaje de implementación de la plataforma nacional de IA. 30% 60% 100%   
+ 
+2.3.2 Implementar el módulo de 
+Casos de Uso para recopilar 
+experiencias y casos de IA en uso 
+dentro del sector público, 
+promoviendo la compartición de 
+mejores prácticas y resultados. 
+PCM – 
+SGTD/SSTSD 
+- Número de casos de uso de IA documentados y registrados en la 
+plataforma. 
+5 15 30 50 75 
+ 
+2.3.3 Desarrollar el módulo de 
+Transparencia Algorítmica, con 
+campos estandarizados para 
+registrar la información de cada 
+sistema de IA desplegado. 
+PCM – 
+SGTD/SSTSD 
+- Número de sistemas de IA registrados en la plataforma. 2 10 18 27 40 
+ 
+2.4 Gestionar la 
+implementación del 
+Centro Nacional de 
+Innovación Digital e 
+Inteligencia Artificial 
+2.4.1 Realizar eventos, talleres y 
+comunidades de práctica sobre el 
+uso y adopción de la IA, 
+interoperabilidad y tecnologías 
+emergentes, en coordinación con 
+el CNIDIA. 
+PCM – 
+SGTD/SSSID 
+- Número de eventos, talleres y/o espacios de comunidad de práctica 
+realizados. 
+5 10 17 24 35 
+ 
+PCM – 
+SGTD/SSSID 
+- Número de servidores públicos y ciudadanos participantes en los 
+eventos y talleres de innovación digital. 
+200 500 900 1400 2000 
+ 
+2.4.2 Desarrollar pruebas 
+tecnológicas de concepto y las 
+guías de buenas prácticas, para 
+PCM – 
+SGTD/SSSID 
+- Número de pruebas tecnológicas de concepto validadas. 2 4 6 8 10 
+===== PAGE 74 =====
+ 
+ 
+74 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+  
+ 
+validar soluciones IA y otras 
+tecnologías emergentes. - Porcentaje de pruebas de concepto que escalan a pilotos o casos de uso 
+registrados. 
+10% 20% 30% 40% 50% 
+ 
+- Número de instituciones públicas que participan en pruebas de 
+concepto. 
+2 5 8 12 15 
+ 
+2.5 Promover un 
+entorno seguro para 
+poner a prueba 
+soluciones de 
+inteligencia artificial y 
+otras tecnologías 
+emergentes 
+2.5.1 Implementar SANDBOX 
+tecnológicos y regulatorios para 
+el uso de la IA y otras tecnologías 
+emergentes. 
+PCM – 
+SGTD/SSPRD 
+- Número de proyectos de SANDBOXES regulatorios presentados por 
+desarrolladores de sistemas basados en IA.  
+5 12 20 30 40 
+- Porcentaje de proyectos basados en IA aprobados para la fase de 
+experimentación en el SANDBOX regulatorio. 20% 25% 30% 40% 50% 
+===== PAGE 75 =====
+ 
+ 
+75 
+ 
+Eje estratégico 3: Marco ético y regulatorio de la inteligencia artificial 
+ 
+78 La Dirección de Normalización del Instituto Nacional de Calidad  
+79 Dirección de Acreditación del Instituto Nacional de Calidad. 
+ 
+Objetivo 
+Específico 
+ 
+Líneas de acción Acciones 
+Entidad 
+responsable 
+Métrica / indicador 
+Metas (los valores son acumulados al año) 
+2026 2027 2028 2029 2030 
+Fortalecer la 
+gobernanza de la 
+inteligencia 
+artificial en el 
+Perú mediante la 
+adopción de 
+estándares 
+internacionales 
+que promuevan el 
+desarrollo de 
+sistemas seguros, 
+éticos y 
+transparentes 
+3.1 Implementar la 
+Norma Técnica 
+Peruana ISO/IEC 
+42001 vigente 
+3.1.1 Supervisar el uso de los 
+sistemas basados en la IA y que 
+tengan implementada la NTP -
+ISO/IEC 42001 vigente en 
+entidades públicas. 
+PCM – 
+SGTD/SSPRD 
+- Número de entidades que han implementado los requisitos de la NTP -
+ISO/IEC 42001 vigente. 5 15 30 50 80 
+3.1.2 Elaborar y aprobar la guía 
+nacional de orientación para la 
+implementación de la NTP -
+ISO/IEC 42001 vigente, aplicable 
+a entidades públicas. 
+DN78-INACAL 
+ 
+- Porcentaje de avance en la elaboración y publicación de la guía de 
+orientación para la implementación de la NTP-ISO/IEC 42001 vigente. 50% 100%    
+3.1.3 Ampliar el alcance del 
+esquema de acreditación de 
+Organismos de Certificación de 
+Sistemas de Gestión en la norma 
+NTP-ISO/IEC 42001 vigente, 
+incluyendo criterios de 
+competencia técnica en IA y 
+gestión de riesgos algorítmicos.  
+DA79-INACAL 
+ 
+- Número de organismos de certificación de sistemas de gestión que han 
+ampliado su alcance en la norma NTP- ISO/IEC 42001 vigente 1 2 3 4 5 
+3.1.4 Brindar orientación técnica 
+a los organismos de certificación 
+para su ampliación de alcance 
+en la NTP -ISO/IEC 42001 
+vigente. 
+DA-INACAL 
+- Número de organismos de certificación de sistemas de gestión que 
+reciben orientación técnica para la ampliación de alcance en la NTP -
+ISO/IEC 42001 vigente. 
+2 4 6 8 10 
+3.2  Elaborar y difundir 
+normas técnicas y 
+guías para el 
+desarrollo, 
+implementación y uso 
+de sistemas basados 
+en inteligencia artificial. 
+ 
+3.2.1 Elaborar y aprobar la NTP -
+ISO/IEC 38507 Tecnología de la 
+información. Gobernanza de TI. 
+Implicaciones de gobernanza del 
+uso de IA por las organizaciones. 
+1ª Edición, para orientar a los 
+responsables de la gobernanza 
+de la IA en las organizaciones. 
+PCM – 
+SGTD/SSPRD 
+- Porcentaje de avance en la elaboración y aprobación de la NTP-ISO/IEC 
+38507. 50% 100%    
+===== PAGE 76 =====
+ 
+ 
+76 
+ 
+3.2.2 Elaborar y aprobar la NTP-
+ISO/IEC 23894 Tecnología de la 
+información. Inteligencia 
+artificial. Orientación sobre 
+gestión de riesgos. 1ª Edición, 
+para proporcionar un marco para 
+identificar, analizar, evaluar y 
+tratar riesgos durante todo el 
+ciclo de vida de la IA. 
+DN-INACAL 
+- Porcentaje de avance en la elaboración y aprobación de la NTP-ISO/IEC 
+23894. 100%     
+3.2.3 Elaborar y aprobar la NTP -
+ISO/IEC 42005 Tecnología de la 
+información. Inteligencia artificial 
+(IA). Evaluación del impacto del 
+sistema de IA. 1ª Edición, para 
+fomentar la transparencia, la 
+responsabilidad y la confianza en 
+la IA al ayudar a las 
+organizaciones a identificar, 
+evaluar y documentar los 
+posibles impactos a lo largo del 
+ciclo de vida del sistema de IA. 
+DN-INACAL 
+- Porcentaje de avance en la elaboración y aprobación de la NTP-ISO/IEC 
+42005. 50% 100%    
+3.2.4 Elaborar y aprobar la NTP -
+ISO/IEC 42006 Tecnología de la 
+información. Inteligencia 
+artificial.  Requisitos para los 
+organismos que realizan 
+auditoría y certificación de 
+sistemas de gestión de 
+inteligencia artificial. 1ª Edición, 
+para establecer requi sitos 
+adicionales para los organismos 
+que auditan y certifican sistemas 
+de gestión de inteligencia 
+artificial según la norma ISO/IEC 
+42001 vigente. 
+DN-INACAL 
+- Porcentaje de avance en la elaboración y aprobación de la NTP-ISO/IEC 
+42006. 50% 100%    
+ 
+3.2.5 Difundir las Normas 
+Técnicas Peruanas que 
+contribuyen a fortalecer la 
+INACAL 
+- Número de eventos de difusión y capacitación realizados sobre las 
+Normas Técnicas Peruanas de IA. 1 2 4 6 9 
+===== PAGE 77 =====
+ 
+ 
+77 
+ 
+gobernanza y ciberseguridad de 
+la IA en el Perú. 
+3.3 Promover e 
+incentivar la 
+certificación en la NTP 
+- ISO/IEC 42001 
+vigente 
+3.3.1 Promover la acreditación 
+de los organismos evaluadores 
+para la auditoría y certificación 
+de sistemas de gestión de la IA 
+conforme a la NTP -ISO/IEC 
+42001 vigente y directrices 
+nacionales. 
+ 
+DA-INACAL 
+- Número de organismos de certificación acreditados para certificar 
+sistemas de IA conforme a la NTP-ISO/IEC 42001 vigente. 0 0 2 3 5 
+3.3.2 Implementar un 
+mecanismo de reconocimiento 
+de la implementación de 
+sistemas de gestión de la IA. 
+PCM – 
+SGTD/SSPRD 
+- Número de entidades públicas y organizaciones del sector privado que 
+obtienen reconocimiento por la certificación de sistemas de gestión de 
+IA. 
+10 20 30 40 50 
+3.4 Elaborar y difundir 
+normas, lineamientos y 
+marcos de referencia 
+para asegurar la 
+interoperabilidad, 
+seguridad, gobernanza 
+de datos, escalabilidad 
+y uso ético de los datos 
+y tecnologías digitales 
+para el desarrollo, 
+implementación y 
+despliegue de 
+sistemas b asados en 
+inteligencia artificial en 
+los procesos y 
+servicios 
+3.4.1 Formular y aprobar 
+marcos de referencia para la 
+evaluación del desempeño de 
+soluciones basadas en IA 
+implementadas en las 
+entidades públicas. 
+PCM – 
+SGTD/SSPRD 
+- Porcentaje de avance en la formulación y aprobación del marco 
+de referencia para la evaluación del desempeño de soluciones 
+basadas en IA implementadas en las entidades públicas. 
+50% 100%    
+3.4.2 Formular y aprobar 
+Lineamientos para asegurar 
+la gobernanza de datos en 
+soluciones basadas en IA. 
+- Porcentaje de avance en la formulación y aprobación de los  
+Lineamientos para asegurar la gobernanza de datos en 
+soluciones basadas en IA. 50% 100%    
+3.4.3 Formular y aprobar 
+Lineamientos para la 
+evaluación de riesgos de la 
+IA. 
+- Porcentaje de avance en la formulación y aprobación de los 
+Lineamientos para la evaluación de riesgos de la IA. 
+50% 100%    
+3.4.4 Formular y aprobar la 
+Arquitectura Digital para 
+soluciones basadas en IA , la 
+cual incluye los estándares y 
+protocolos que permitan 
+asegurar que la 
+infraestructura digital , 
+plataformas y servicios 
+basados en IA sean 
+- Porcentaje de avance en la formulación y aprobación de la 
+Arquitectura Digital para soluciones basadas en IA, la cual incluye 
+los estándares y protocolos que permitan asegurar que la 
+infraestructura digital, plataformas y servicios basados en IA sean 
+interoperables, seguras y escalables. 50% 100%    
+===== PAGE 78 =====
+ 
+ 
+78 
+ 
+ 
+  
+interoperables, seguras y 
+escalables. 
+ 
+3.4.5 Formular y aprobar 
+Lineamientos para 
+implementar entornos de 
+experimentación controlada 
+para l a adopción de 
+tecnologías digitales 
+incluyendo a la IA. 
+- Porcentaje de avance en la formulación y aprobación de los 
+Lineamientos para implementar entornos de experimentación 
+controlada para la adopción de tecnologías digitales incluyendo a 
+la IA. 50% 100%    
+3.4.6 Formular  y aprobar 
+marcos de referencia de 
+seguridad d igital para 
+sistemas basados en IA. 
+- Porcentaje de avance en la formulación y aprobación del marco 
+de referencia de seguridad digital para sistemas basados en IA. 
+50% 100%    
+3.4.7 Formular y aprobar 
+lineamientos para la 
+Evaluación de Impacto Ético 
+en el despliegue de 
+soluciones basadas en IA. 
+- Porcentaje de avance en la formulación y aprobación de los 
+Lineamientos para la Evaluación de Impacto Ético en el 
+despliegue de soluciones basadas en IA. 50% 100%    
+3.4.8 Formular y aprobar 
+Lineamientos para gestión de 
+respuesta a incidentes de 
+seguridad digital en el uso de 
+IA. 
+- Porcentaje de avance en la formulación y aprobación de los 
+Lineamientos para gestión de respuesta a incidentes de 
+seguridad digital en el uso de IA. 50% 100%    
+3.4.9 Formular y aprobar 
+marcos de referencia para 
+asegurar el uso ético, 
+transparencia algorítmica y 
+explicabilidad de las 
+soluciones basadas en IA. 
+- Porcentaje de avance en la formulación y aprobación del marco 
+de referencia para asegurar el uso ético, transparencia 
+algorítmica y explicabilidad de las soluciones basadas en IA. 
+50% 100%    
+===== PAGE 79 =====
+ 
+ 
+79 
+ 
+Eje estratégico 4: Participación ciudadana y colaboración en inteligencia artificial 
+ 
+ 
+Objetivo 
+Específico 
+ 
+Líneas de acción Acciones 
+Entidad 
+responsable 
+indicador 
+Metas (los valores son acumulados al año) 
+2026 2027 2028 2029 2030 
+ 
+Consolidar al 
+Perú en el uso 
+estratégico de 
+inteligencia 
+artificial, 
+fortaleciendo la 
+cooperación 
+internacional, la 
+innovación 
+sostenible y la 
+participación 
+ciudadana en su 
+gobernanza. 
+4.1 Impulsar la 
+cooperación 
+internacional en IA. 
+ 
+4.1.1 Identificar y priorizar 
+acuerdos internacionales en 
+materia de IA, con organismos 
+multilaterales y países aliados. 
+PCM – SGTD 
+/SSPRD -  
+- Número de acuerdos y/o marcos internacionales de cooperación en IA 
+suscritos o ratificados. 1 2 3 4 5 
+4.1.2 Incorporar los principios y 
+disposiciones de acuerdos 
+internacionales de IA 
+ampliamente reconocidos en 
+políticas y lineamientos 
+nacionales (ética, derechos 
+humanos, datos y/o seguridad). 
+PCM – SGTD 
+/SSPRD 
+- Número de principios o recomendaciones internacionales adoptadas 
+sobre IA en documentos técnicos nacionales. 1 2 3 4 5 
+4.1.3 Promover cooperación 
+técnica y proyectos conjuntos de 
+IA aplicada, con universidades, 
+empresas y centros de 
+investigación. 
+PCM – SGTD 
+/SSPRD 
+- Número de proyectos internacionales de investigación o innovación en 
+IA desarrollados. 2 4 6 8 10 
+- Número de acuerdos suscritos para promover la IA. 2 4 6 8 10 
+4.2 Promover la 
+participación 
+ciudadana en el 
+gobierno de la IA. 
+4.2.1 Desarrollar iniciativas de 
+sensibilización y alfabetización 
+ciudadana en IA. 
+PCM – 
+SGTD/SSSID 
+- Número de iniciativas de sensibilización y alfabetización ciudadana en 
+IA realizadas. 1 2 3 4 5 
+- Número de ciudadanos participantes y/o alcanzados por las iniciativas 
+de alfabetización en IA. 5000 15000 30000 50000 80000 
+4.2.2 Establecer un mecanismo 
+de participación continua, que 
+permita publicar respuestas 
+institucionales a los aportes 
+recibidos a través de la 
+plataforma “Participa Perú”. 
+PCM – 
+SGTD/SSSID 
+- Número de reportes anuales de retroalimentación ciudadana sobre IA 
+publicados. 1 2 3 4 5 
+4.3 Promover una 
+cultura digital para el 
+uso ético, responsable 
+y seguro de la IA. 
+4.3.1 Desarrollar sesiones de IA 
+en el marco de la Alianza por una 
+Internet Segura. 
+PCM – SGTD 
+/SSPRD 
+- Número de sesiones desarrolladas en el marco de la Alianza por una 
+Internet Segura vinculadas a la IA. 4 8 12 16 20 
+- Número de participantes en las sesiones de IA de la Alianza por una 
+Internet Segura. 2000 4000 6000 8000 10000 
+===== PAGE 80 =====
+ 
+ 
+80 
+ 
+6.1. Asignación de recursos 
+ 
+El despliegue de la ENIA podrá considerar los siguientes recursos financieros: 
+ 
+Recursos financieros: 
+ 
+Estimación presupuestaria general:  Se recomienda la asignación de un presupuesto 
+específico y formalizado para las iniciativas de IA, sustentado mediante la inclusión de los 
+proyectos e iniciativas en los Planes Estratégicos Institucionales (PEI) , Programas 
+Multianuales de Inversiones, y Planes Operativos Institucionales (POI) de cada entidad, 
+alineados con el Plan de Gobierno Digital  institucional. El costo total se estimará 
+anualmente con base a los presupuestos específicos de los proyectos vinculados al 
+desarrollo de soluciones basadas en IA. 
+ 
+Fuentes de financiamiento: 
+ 
+a. Presupuesto nacional:  Asignaciones dedicadas a la SGTD, CNIDIA y los 
+Ministerios/Entidades para infraestructura, licencias, personal y capacitación. 
+b. Cooperación internacional:  Alianzas con organizaciones como el DGCC de 
+Perú-Corea y otros organismos que fomentan el análisis y pensamiento 
+estratégico sobre el gobierno y gestión de la IA. 
+c. Inversión privada:  Fomento de modelos de negocio sostenibles para 
+infraestructuras enfocadas en IA, incentivando la inversión privada en el 
+ecosistema. 
+Fondos para innovación: Asignación de fondos para proyectos piloto de IA. 
+ 
+VII. SEGUIMIENTO Y EVALUACIÓN 
+ 
+La PCM, a través de la SGTD, es la entidad responsable de realizar el seguimiento y la 
+supervisión de carácter estratégico de la implementación de las acciones establecidas en la 
+ENIA. Los mecanismos de reporte, evaluación y mejora continua se configuran de la s iguiente 
+manera:  
+ 
+a. Frecuencia: Trimestral (reporte interno) y Anual (registro oficial). 
+===== PAGE 81 =====
+ 
+ 
+81 
+ 
+b. Responsables: La SGTD como ente rector, y el OIA de cada entidad. 
+c. Contenido: Informes sobre el progreso y cumplimiento de las acciones estratégicas. El 
+OIA reportará al Comité de Gobierno y Transformación Digital y a la SGTD.  
+ 
+Tablero Público de Indicadores 
+ 
+a. Frecuencia: Continua. 
+b. Responsables: SGTD. 
+c. Contenido: Implementación y mantenimiento de un Tablero Público de Indicadores 
+(DASHBOARD) para supervisar el avance semestral de los  Planes de Acción de 
+Inteligencia Artificial. 
+ 
+Revisión Estratégica Nacional (SGTD) 
+ 
+a. Frecuencia: Cada 2 años. 
+b. Responsable: SGTD en coordinación con las entidades clave. 
+c. Propósito: Evaluar la pertinencia de la ENIA en función de los avances tecnológicos, las 
+necesidades del país, las recomendaciones y declaraciones internacionales; en especial 
+manera, aquellas provenientes de la OCDE  y APEC. Permitirá la adaptación y el ajuste 
+de objetivos y acciones. Incluirá la validación independiente de los resultados alcanzados, 
+promoviendo la participación de organismos internacionales o entidades académicas 
+especializadas. 
+ 
+Retroalimentación continua (Ciudadanía y Ecosistema): 
+ 
+a. Frecuencia: Permanente. 
+b. Responsables: SGTD y Entidades Públicas. 
+c. Mecanismo: Establecer espacios de diálogo, articulación y recolección de aportes 
+utilizando plataformas de participación ciudadana para retroalimentar la gobernanza de 
+la IA. La vigilancia y el involucramiento de la sociedad civil, la academia y el sector privado 
+son fundamentales para identificar demandas tecnológicas, prevenir sesgos o riesgos 
+éticos y cocrear soluciones centradas en las personas. 
